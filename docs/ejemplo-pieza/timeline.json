@@ -1,0 +1,436 @@
+{
+  "frames": 1919,
+  "shots": [
+    {
+      "id": "hook",
+      "frame": 3
+    },
+    {
+      "id": "drawer",
+      "frame": 37
+    },
+    {
+      "id": "hook",
+      "frame": 84
+    },
+    {
+      "id": "friday",
+      "frame": 174
+    },
+    {
+      "id": "drawer",
+      "frame": 288
+    },
+    {
+      "id": "pockets",
+      "frame": 437
+    },
+    {
+      "id": "glass",
+      "frame": 630
+    },
+    {
+      "id": "locked",
+      "frame": 812
+    },
+    {
+      "id": "opposite",
+      "frame": 903
+    },
+    {
+      "id": "relay",
+      "frame": 1036
+    },
+    {
+      "id": "test",
+      "frame": 1218
+    },
+    {
+      "id": "two",
+      "frame": 1337
+    },
+    {
+      "id": "open",
+      "frame": 1503
+    },
+    {
+      "id": "bruno",
+      "frame": 1678
+    },
+    {
+      "id": "chat",
+      "frame": 1783
+    },
+    {
+      "id": "cta",
+      "frame": 1826
+    }
+  ],
+  "captions": [
+    {
+      "lines": [
+        "¿Cómo abre un barbero"
+      ],
+      "a": 3,
+      "b": 33
+    },
+    {
+      "lines": [
+        "si su llave de repuesto"
+      ],
+      "a": 33,
+      "b": 65
+    },
+    {
+      "lines": [
+        "está dentro"
+      ],
+      "a": 65,
+      "b": 85
+    },
+    {
+      "lines": [
+        "y ya tiene dos",
+        "clientes esperando?"
+      ],
+      "a": 86,
+      "b": 153
+    },
+    {
+      "lines": [
+        "El viernes, Bruno"
+      ],
+      "a": 176,
+      "b": 218
+    },
+    {
+      "lines": [
+        "le dejó su juego"
+      ],
+      "a": 218,
+      "b": 242
+    },
+    {
+      "lines": [
+        "al compañero",
+        "que cerraba."
+      ],
+      "a": 242,
+      "b": 283
+    },
+    {
+      "lines": [
+        "Dejó la copia"
+      ],
+      "a": 290,
+      "b": 309
+    },
+    {
+      "lines": [
+        "en el cajón",
+        "del mostrador."
+      ],
+      "a": 309,
+      "b": 354
+    },
+    {
+      "lines": [
+        "Ahí siempre sabía"
+      ],
+      "a": 363,
+      "b": 395
+    },
+    {
+      "lines": [
+        "dónde encontrarla."
+      ],
+      "a": 395,
+      "b": 430
+    },
+    {
+      "lines": [
+        "El lunes, su",
+        "compañero libraba."
+      ],
+      "a": 439,
+      "b": 506
+    },
+    {
+      "lines": [
+        "Bruno se palpó"
+      ],
+      "a": 515,
+      "b": 539
+    },
+    {
+      "lines": [
+        "el bolsillo",
+        "de la chaqueta,"
+      ],
+      "a": 539,
+      "b": 582
+    },
+    {
+      "lines": [
+        "luego el del pantalón."
+      ],
+      "a": 585,
+      "b": 624
+    },
+    {
+      "lines": [
+        "Desde la acera"
+      ],
+      "a": 632,
+      "b": 654
+    },
+    {
+      "lines": [
+        "se veía hasta el aro",
+        "dorado de la llave."
+      ],
+      "a": 654,
+      "b": 723
+    },
+    {
+      "lines": [
+        "Por suerte, sabía",
+        "exactamente dónde estaba."
+      ],
+      "a": 729,
+      "b": 808
+    },
+    {
+      "lines": [
+        "Por desgracia,"
+      ],
+      "a": 814,
+      "b": 836
+    },
+    {
+      "lines": [
+        "necesitaba abrir",
+        "para cogerla."
+      ],
+      "a": 836,
+      "b": 896
+    },
+    {
+      "lines": [
+        "En la barbería",
+        "de enfrente,"
+      ],
+      "a": 905,
+      "b": 946
+    },
+    {
+      "lines": [
+        "Leo trató el cambio",
+        "de turno"
+      ],
+      "a": 946,
+      "b": 988
+    },
+    {
+      "lines": [
+        "como un relevo."
+      ],
+      "a": 988,
+      "b": 1022
+    },
+    {
+      "lines": [
+        "En una carrera,"
+      ],
+      "a": 1038,
+      "b": 1066
+    },
+    {
+      "lines": [
+        "el testigo acaba"
+      ],
+      "a": 1068,
+      "b": 1098
+    },
+    {
+      "lines": [
+        "en la mano de quien",
+        "corre después."
+      ],
+      "a": 1098,
+      "b": 1153
+    },
+    {
+      "lines": [
+        "Con la llave, igual."
+      ],
+      "a": 1161,
+      "b": 1209
+    },
+    {
+      "lines": [
+        "Antes de despedirse",
+        "el viernes,"
+      ],
+      "a": 1220,
+      "b": 1270
+    },
+    {
+      "lines": [
+        "probaron los dos juegos"
+      ],
+      "a": 1271,
+      "b": 1305
+    },
+    {
+      "lines": [
+        "en la cerradura."
+      ],
+      "a": 1305,
+      "b": 1333
+    },
+    {
+      "lines": [
+        "Quien cerraba"
+      ],
+      "a": 1339,
+      "b": 1356
+    },
+    {
+      "lines": [
+        "se llevó uno."
+      ],
+      "a": 1356,
+      "b": 1385
+    },
+    {
+      "lines": [
+        "Leo, que abría el lunes,"
+      ],
+      "a": 1391,
+      "b": 1434
+    },
+    {
+      "lines": [
+        "salió con el otro",
+        "en el bolsillo."
+      ],
+      "a": 1435,
+      "b": 1491
+    },
+    {
+      "lines": [
+        "El lunes, su",
+        "primer cliente"
+      ],
+      "a": 1505,
+      "b": 1557
+    },
+    {
+      "lines": [
+        "apenas tuvo tiempo",
+        "de saludar."
+      ],
+      "a": 1557,
+      "b": 1611
+    },
+    {
+      "lines": [
+        "La persiana ya",
+        "estaba subiendo."
+      ],
+      "a": 1620,
+      "b": 1674
+    },
+    {
+      "lines": [
+        "Al otro lado",
+        "de la calle,"
+      ],
+      "a": 1680,
+      "b": 1715
+    },
+    {
+      "lines": [
+        "Bruno también había",
+        "abierto algo."
+      ],
+      "a": 1715,
+      "b": 1774
+    },
+    {
+      "lines": [
+        "El chat de",
+        "su compañero."
+      ],
+      "a": 1785,
+      "b": 1824
+    },
+    {
+      "lines": [
+        "Gestiona tus citas"
+      ],
+      "a": 1828,
+      "b": 1858
+    },
+    {
+      "lines": [
+        "y tu peluquería",
+        "con Trimfy."
+      ],
+      "a": 1858,
+      "b": 1908
+    }
+  ],
+  "events": [
+    [
+      "keys",
+      7.804545454545453
+    ],
+    [
+      "drawer",
+      10.538181818181817
+    ],
+    [
+      "fabric",
+      18.084545454545456
+    ],
+    [
+      "keys",
+      22.728181818181817
+    ],
+    [
+      "lock",
+      28.459090909090907
+    ],
+    [
+      "swish",
+      33.271818181818176
+    ],
+    [
+      "baton",
+      35.81545454545454
+    ],
+    [
+      "lock",
+      43.699999999999996
+    ],
+    [
+      "keys",
+      45.32545454545454
+    ],
+    [
+      "shutter",
+      52.21
+    ],
+    [
+      "tap",
+      59.71090909090909
+    ],
+    [
+      "resolve",
+      62.79363636363635
+    ]
+  ],
+  "rate": 1.1
+}

@@ -1,0 +1,6 @@
+[submodule ".agents/skills/cartoon-3d-short"]
+	path = .agents/skills/cartoon-3d-short
+	url = https://github.com/mromidev/claude-animated-shorts.git
+[submodule ".cache/youtube-agent-skill"]
+	path = .cache/youtube-agent-skill
+	url = https://github.com/Jakeschincariol/youtube-agent-skill.git

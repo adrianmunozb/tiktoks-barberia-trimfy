@@ -1,0 +1,14 @@
+{
+  "name": "tiktoks-barberia-trimfy",
+  "private": true,
+  "type": "module",
+  "description": "Producción de TikToks cartoon 3D para barberos con la skill cartoon-3d-short.",
+  "scripts": {
+    "preview": "node tools/render.mjs",
+    "render": "node tools/render.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.19.0",
+    "three": "^0.187.0"
+  }
+}
