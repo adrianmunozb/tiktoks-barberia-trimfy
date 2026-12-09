@@ -41,3 +41,5 @@ __pycache__/
 /assets/*
 !/assets/personajes/
 /assets/personajes/png/*/
+!/assets/movil-trimfy/
+/assets/movil-trimfy/png/frames/

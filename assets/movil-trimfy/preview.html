@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Móvil Trimfy · previsualización</title><style>body{margin:0;background:#222}</style></head>
+<body>
+<script type="module">
+import * as T from '/deps/three/build/three.module.js';
+import { createTrimfyPhone } from './movil.js';
+
+const W = 720, H = 1280;
+const gl = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+gl.setSize(W, H); gl.outputColorSpace = T.SRGBColorSpace; document.body.append(gl.domElement);
+const scene = new T.Scene();
+// cielo de día de la skill: #3e7fd2 arriba → #b8d0ec horizonte
+const sky = document.createElement('canvas'); sky.width = 4; sky.height = 256;
+const sg = sky.getContext('2d'), gr = sg.createLinearGradient(0, 0, 0, 256);
+gr.addColorStop(0, '#3e7fd2'); gr.addColorStop(1, '#b8d0ec'); sg.fillStyle = gr; sg.fillRect(0, 0, 4, 256);
+scene.background = new T.CanvasTexture(sky); scene.background.colorSpace = T.SRGBColorSpace;
+scene.add(new T.HemisphereLight(0xdfeaff, 0x8a7a70, 1.1));
+const sun = new T.DirectionalLight(0xfff1dc, 2.2); sun.position.set(-2, 4, 3); scene.add(sun);
+// mostrador de barbería sencillo detrás
+const wall = new T.Mesh(new T.PlaneGeometry(8, 5), new T.MeshLambertMaterial({ color: '#d9a86c' })); wall.position.set(0, 1.5, -1.6); scene.add(wall);
+const counter = new T.Mesh(new T.BoxGeometry(6, 0.9, 1), new T.MeshLambertMaterial({ color: '#8a5a34' })); counter.position.set(0, 0.45, -0.6); scene.add(counter);
+const top = new T.Mesh(new T.BoxGeometry(6.1, 0.06, 1.1), new T.MeshLambertMaterial({ color: '#efe6d6' })); top.position.set(0, 0.93, -0.6); scene.add(top);
+const phone = createTrimfyPhone(T, { height: 1.2 });
+phone.group.position.set(0, 1.55, 0.4); scene.add(phone.group);
+await phone.ready;
+const camera = new T.PerspectiveCamera(36, W / H, 0.05, 50);
+
+window.frame = (t) => {
+  const push = 1 - 0.06 * Math.min(1, t / 3); // empuje lento de cámara
+  camera.position.set(0.15, 1.65, 3.1 * push); camera.lookAt(0, 1.5, 0.3);
+  camera.rotateZ(-0.04);
+  phone.update(t); gl.render(scene, camera);
+  return gl.domElement.toDataURL('image/png');
+};
+window.ready = true;
+</script>
+</body></html>
