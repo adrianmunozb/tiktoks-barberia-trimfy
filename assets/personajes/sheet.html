@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Reparto VoiceStudio</title>
+<style>body{margin:0;background:#20242c}canvas{display:block;max-width:100%;margin:0 auto 24px}</style></head>
+<body>
+<script type="module">
+import { CAST, drawCharacter, headBox } from './personajes.js';
+
+const EXPRS = [['neutral', 'neutral'], ['smile', 'sonrisa'], ['laugh', 'risa'], ['shock', 'susto'], ['stern', 'serio'], ['nervous', 'nervios']];
+const INK = '#241726';
+
+/** personaje suelto en un lienzo transparente (600x1000 unidades × k) */
+const single = (c, opts, k = 2) => {
+  const cv = document.createElement('canvas'); cv.width = 600 * k; cv.height = 1000 * k;
+  const g = cv.getContext('2d'); g.setTransform(k, 0, 0, k, 0, 0); drawCharacter(g, c, opts); return cv;
+};
+const headCrop = (c, expr, k = 2) => {
+  const full = single(c, { expr, pose: 'stand' }, k), [x, y, w, h] = headBox(c);
+  const cv = document.createElement('canvas'); cv.width = Math.round(w * k); cv.height = Math.round(h * k);
+  cv.getContext('2d').drawImage(full, x * k, y * k, w * k, h * k, 0, 0, cv.width, cv.height); return cv;
+};
+
+const backdrop = (g, W, H) => {
+  const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#9fc9ef'); gr.addColorStop(0.55, '#d9e8f2'); gr.addColorStop(1, '#f3e6cf');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+};
+const text = (g, s, x, y, size, col = INK, weight = 900, align = 'center') => {
+  g.font = `${weight} ${size}px "Arial Black", Arial, sans-serif`; g.textAlign = align; g.fillStyle = col; g.fillText(s, x, y);
+};
+const card = (g, x, y, w, h) => {
+  g.save(); g.fillStyle = 'rgba(255,255,255,.55)'; g.strokeStyle = INK; g.lineWidth = 5;
+  g.beginPath(); g.roundRect(x, y, w, h, 28); g.fill(); g.stroke(); g.restore();
+};
+
+/** una celda: dos cuerpos (frente y 3/4) + fila de expresiones */
+const CW = 760, CH = 1010;
+const cell = (g, c, x, y) => {
+  card(g, x + 10, y + 10, CW - 20, CH - 20);
+  text(g, c.name, x + CW / 2, y + 78, 52);
+  text(g, c.rol, x + CW / 2, y + 120, 26, '#4b3a52', 700);
+  const s = 0.6, bw = 600 * s, bh = 1000 * s, by = y + 140;
+  g.drawImage(single(c, {}), x + CW / 2 - bw + 20, by, bw, bh);
+  g.drawImage(single(c, { facing: 1, expr: 'neutral' }), x + CW / 2 - 20, by, bw, bh);
+  text(g, 'frente', x + CW / 2 - bw / 2 + 20, by + bh + 22, 20, '#6b5a72', 700);
+  text(g, '3/4', x + CW / 2 + bw / 2 - 20, by + bh + 22, 20, '#6b5a72', 700);
+  const hs = 112, gap = 8, n = EXPRS.length, hx0 = x + (CW - n * hs - (n - 1) * gap) / 2, hy = by + bh + 40;
+  EXPRS.forEach(([e, lab], i) => {
+    const hx = hx0 + i * (hs + gap);
+    g.save(); g.fillStyle = 'rgba(255,255,255,.7)'; g.beginPath(); g.roundRect(hx, hy, hs, hs, 18); g.fill(); g.restore();
+    g.drawImage(headCrop(c, e), hx, hy, hs, hs);
+    text(g, lab, hx + hs / 2, hy + hs + 24, 18, '#6b5a72', 700);
+  });
+};
+
+const sheet = (title, list, cols) => {
+  const rows = Math.ceil(list.length / cols), W = cols * CW + 80, H = 230 + rows * CH + 60;
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
+  backdrop(g, W, H);
+  text(g, title, W / 2, 120, 92, '#fffdf6', 900); g.lineWidth = 0;
+  text(g, 'Estilo cartoon-3d-short · personajes 2D para mundo 3D · VoiceStudio', W / 2, 182, 32, '#2f3446', 700);
+  list.forEach((c, i) => cell(g, c, 40 + (i % cols) * CW, 220 + Math.floor(i / cols) * CH));
+  return cv;
+};
+
+window.build = () => {
+  const out = {};
+  const a = sheet('PELUQUEROS', CAST.barberos, 5), b = sheet('CLIENTES', CAST.clientes, 5);
+  document.body.append(a, b);
+  out['sheet-peluqueros.png'] = a.toDataURL('image/png');
+  out['sheet-clientes.png'] = b.toDataURL('image/png');
+  for (const [grp, list] of Object.entries(CAST)) for (const c of list) {
+    out[`${grp}/${c.id}-frente.png`] = single(c, {}).toDataURL('image/png');
+    out[`${grp}/${c.id}-34.png`] = single(c, { facing: 1 }).toDataURL('image/png');
+    out[`${grp}/${c.id}-34-izq.png`] = single(c, { facing: -1 }).toDataURL('image/png');
+    for (const [e] of EXPRS) out[`${grp}/caras/${c.id}-${e}.png`] = headCrop(c, e).toDataURL('image/png');
+  }
+  return out;
+};
+window.ready = true;
+</script>
+</body></html>

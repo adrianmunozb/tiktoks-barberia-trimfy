@@ -13,4 +13,4 @@ Código y textos de un TikTok ya publicado, sin vídeo, audio ni imágenes. Sirv
 | `mix.py` | Música y efectos sintetizados localmente, mezclados bajo la voz → `mix.wav` |
 | `verify.py`, `frame_audit.py`, `contact.py` | QA del MP4 final y hojas de contactos |
 
-Las normas del proyecto prohíben reutilizar personajes, decorados, escenas o sonidos de piezas anteriores. Cada TikTok nuevo se crea desde cero en `outputs/<slug>/` siguiendo la skill `cartoon-3d-short`.
+Los personajes salen del reparto fijo de `assets/personajes/` (adaptables al guion). Las normas prohíben reutilizar decorados, escenas o sonidos de piezas anteriores. Cada TikTok nuevo se crea desde cero en `outputs/<slug>/` siguiendo la skill `cartoon-3d-short`.

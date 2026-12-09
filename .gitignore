@@ -34,3 +34,9 @@ node_modules/
 __pycache__/
 *.pyc
 .env
+
+# Reparto fijo de personajes (los PNG sueltos se regeneran con render-sheet.mjs)
+!/assets/
+/assets/*
+!/assets/personajes/
+/assets/personajes/png/*/
