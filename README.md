@@ -6,7 +6,7 @@ Basta con abrir el repositorio con tu agente y pedirle: **«Haz un TikTok»**. L
 
 ## Qué hace el agente cuando le pides un TikTok
 
-1. **Tema.** Consulta [`REGISTRO-TIKTOKS.md`](REGISTRO-TIKTOKS.md) para no repetir y elige un guion de [`20-GUIONES-TIKTOK-BARBERIA-ERRORES-VS-ACIERTOS.md`](20-GUIONES-TIKTOK-BARBERIA-ERRORES-VS-ACIERTOS.md) o [`100-GUIONES-TIKTOK-BARBEROS-HOMBRES.md`](100-GUIONES-TIKTOK-BARBEROS-HOMBRES.md). Nada de barbas.
+1. **Tema.** Consulta [`REGISTRO-TIKTOKS.md`](REGISTRO-TIKTOKS.md) para no repetir y elige un guion de [`90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md`](90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md) (consejos para ganar más, reservas, cancelaciones, fidelización y tiempo libre), el único banco que se usa salvo que pidas otro. Nada de barbas.
 2. **Guion.** Lo adapta con la skill [`cartoon-3d-short`](.agents/skills/cartoon-3d-short/SKILL.md) siguiendo [`NORMAS-GUIONES.md`](NORMAS-GUIONES.md).
 3. **Hook.** Optimiza solo el gancho con `yt-script` (`.cache/youtube-agent-skill/skills/yt-script`).
 4. **Título y descripción.** Los prepara con `yt-seo` y los guarda en `<slug>.txt`.
@@ -51,6 +51,7 @@ NORMAS-GUIONES.md         Voz, CTA, subtítulos, miniatura, nitidez y entrega
 REGISTRO-TIKTOKS.md       Los tres últimos TikToks, para no repetir temas
 20-GUIONES-…md            Guiones «error vs. acierto» de barbería
 100-GUIONES-…md           100 guiones para barberos de clientes hombres
+90-GUIONES-…md            90 guiones de consejos de negocio (banco en uso)
 ENTREGA.example.md        Plantilla de la carpeta de entrega
 tools/render.mjs          Render headless de una pieza a MP4
 docs/ejemplo-pieza/       Pieza de referencia (solo código y texto)

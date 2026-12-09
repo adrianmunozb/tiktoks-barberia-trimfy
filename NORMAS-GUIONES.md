@@ -16,7 +16,7 @@ Crear los personajes, decorados, imágenes, animaciones, locuciones, música y e
 
 ## Público y temas
 
-- Salvo indicación contraria del usuario, elegir el guion de cada TikTok nuevo de [20-GUIONES-TIKTOK-BARBERIA-ERRORES-VS-ACIERTOS.md](20-GUIONES-TIKTOK-BARBERIA-ERRORES-VS-ACIERTOS.md) o de [100-GUIONES-TIKTOK-BARBEROS-HOMBRES.md](100-GUIONES-TIKTOK-BARBEROS-HOMBRES.md). Consultar antes el registro de TikToks para evitar temas repetidos y adaptar el guion elegido con `cartoon-3d-short`.
+- Salvo indicación contraria del usuario, elegir el guion de cada TikTok nuevo únicamente de [90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md](90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md). Los bancos de 20 y de 100 guiones solo se usan si el usuario lo pide. Consultar antes el registro de TikToks para evitar temas repetidos y adaptar el guion elegido con `cartoon-3d-short`.
 - Dirigir cada vídeo a peluqueros y barberos hombres que atienden a clientes hombres.
 - Excluir contenido sobre barbas en el guion y en las escenas, incluidos los servicios, ejemplos y chistes sobre ellas.
 
