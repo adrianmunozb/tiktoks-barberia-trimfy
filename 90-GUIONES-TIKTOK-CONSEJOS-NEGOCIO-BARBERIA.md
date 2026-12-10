@@ -1,8 +1,8 @@
 # 90 guiones de TikTok con consejos de negocio para barberos
 
-Fecha: 9 de diciembre de 2026.
+Fecha: 10 de diciembre de 2026 (reescritura completa).
 
-**Público:** peluqueros y barberos hombres que atienden a clientes hombres. La voz se dirige al barbero; los clientes aparecen como personajes. Sin contenido sobre barbas.
+**Qué es:** 90 consejos prácticos, uno por TikTok, para peluqueros y barberos hombres que atienden a clientes hombres. Sin contenido sobre barbas.
 
 **Bloques (18 guiones cada uno):**
 
@@ -10,2539 +10,2563 @@ Fecha: 9 de diciembre de 2026.
 2. [Conseguir más reservas](#bloque-2) (19–36)
 3. [Tener menos cancelaciones](#bloque-3) (37–54)
 4. [Fidelizar a los clientes](#bloque-4) (55–72)
-5. [Más tiempo libre sin perder dinero](#bloque-5) (73–90)
+5. [Marketing para atraer clientes](#bloque-5) (73–90)
 
-**Marco:** skill `cartoon-3d-short` y `NORMAS-GUIONES.md`. Cada locución sigue su estructura: gancho, escenario, escalada, remate, doble línea «Por suerte… / Por desgracia…», explicación con una analogía cotidiana, consecuencia y vuelta al inicio. Termina con un único CTA corto: «Gestiona tus citas y tu peluquería con Trimfy» (locutado «trimfai»). Antes de producir, optimizar solo el gancho con `yt-script` y preparar título y descripción con `yt-seo`.
+## Cómo están escritos
 
-**Reparto:** personajes fijos de `assets/personajes/`. Barberos: Don Ramón, Dani, Moha, Leo y Álvaro. Clientes: Javier, Pablo, Paco, Sergio, Iván, Nico, Rober, Kofi, Marcos y Raúl. Cada guion es una historia independiente; los roles pueden cambiar de una pieza a otra.
+La locución sigue la estructura de la skill `yt-script` y los ganchos están hechos con la skill [`hooks-video-corto`](.agents/skills/hooks-video-corto/SKILL.md): para cada guion se compararon cinco ángulos de su biblioteca de 78 plantillas y se quedó el que más puntuó en su rúbrica.
 
-**Naturaleza de las historias:** escenas ficticias originales, no casos reales, testimonios ni resultados garantizados. Las cifras, precios y horarios son elementos de la escena y solo usan aritmética simple. No se atribuyen funciones concretas, precios ni promesas de resultados a Trimfy. Los consejos sobre señales, pagos por adelantado, acuerdos de alquiler o mensajes a clientes deben aplicarse respetando la normativa de consumo y de protección de datos, y contactando solo con clientes que hayan dado su permiso.
+1. **Gancho.** Triple hook: una frase de 5 a 15 palabras, la imagen del primer plano (después de la miniatura), un texto en pantalla de 3 a 8 palabras y un recurso de audio. Las tres capas dicen la misma idea y se entienden sin sonido. Al lado del tipo de gancho va el número de plantilla de la biblioteca.
+2. **Zona de bloqueo.** Una a tres frases que, en los segundos 3 a 6, dan la razón o la prueba que sostiene el gancho. Sin presentaciones.
+3. **Pasos.** Una idea por paso, con un ejemplo concreto. Cada paso lleva lo que se ve **en pantalla**.
+4. **Resultado.** Entrega de forma explícita lo que prometió el gancho.
+5. **CTA.** Uno solo: «Gestiona tus citas y tu peluquería con Trimfy» (locutado «trimfai»), con el móvil 3D de Trimfy en pantalla.
 
-**Extensión:** locuciones de unas 130–170 palabras (55–70 s a ritmo natural). Ajustar planos a la locución grabada. Las indicaciones visuales no se locutan.
+**Reglas de claridad:** la voz habla en segunda persona al barbero; frases cortas; un consejo por vídeo; se entiende solo con el audio. Los personajes del reparto fijo (Don Ramón, Dani, Moha, Leo, Álvaro y los diez clientes) ilustran los pasos en el mundo cartoon 3D de `cartoon-3d-short`, que sigue siendo la base de producción visual, de sonido y de render.
+
+**Al producir una pieza:** conservar esta estructura de locución. El gancho de cada guion ya es el ganador de su comparación; si se quiere un test A/B, sacar otra apertura de una categoría distinta con `hooks-video-corto`. Después, título y descripción con `yt-seo`.
+
+**Rigor:** las cifras son ejemplos de cálculo con números redondos («si cobras quince euros…»), no estadísticas ni resultados garantizados. No se atribuyen funciones, precios ni resultados concretos a Trimfy. Los consejos sobre señales, pagos por adelantado, alquiler de puestos o mensajes a clientes deben aplicarse respetando la normativa de consumo y de protección de datos, y escribiendo solo a clientes que lo hayan autorizado.
+
+**Duración:** calculada a 150 palabras por minuto sobre la locución. Ajustar los planos a la voz grabada.
 
 **Antes de elegir uno:** consultar `REGISTRO-TIKTOKS.md` y descartar los que coincidan con los tres últimos TikToks.
 
 ## Índice
 
-| Nº | Título | Consejo |
-|---|---|---|
-| 01 | El euro que asustaba más que seis | Subir precios poco y a menudo, avisando con antelación |
-| 02 | El servicio que más trabajaba | Calcular cuánto deja cada servicio por hora |
-| 03 | La carta del medio | Ofrecer tres niveles de servicio |
-| 04 | La cera que se quedó en la estantería | Recomendar el producto usado en el corte, enseñando a aplicarlo |
-| 05 | El extra que llegaba con la chaqueta puesta | Ofrecer los extras antes de empezar |
-| 06 | El sábado al precio del martes | Tarifa distinta para las horas valle |
-| 07 | El bono que pagaba el alquiler | Bonos de cortes pagados por adelantado |
-| 08 | La cuota de Javier | Cuota mensual con cortes incluidos y límite claro |
-| 09 | Los repasos que se comían una tarde | Convertir los retoques gratis en un servicio corto |
-| 10 | El regalo que no eran calcetines | Tarjetas regalo para fechas señaladas |
-| 11 | Padre e hijo en el mismo hueco | Servicio conjunto padre e hijo |
-| 12 | El número que Álvaro nunca miraba | Medir el gasto medio y la frecuencia de visita |
-| 13 | La revista que nadie abría | Revisar los pequeños gastos recurrentes |
-| 14 | El rayo que se dibujaba gratis | Cobrar los diseños como extra |
-| 15 | El cliente sin efectivo | Aceptar tarjeta y pago con el móvil |
-| 16 | El jueves hasta las nueve | Mover horas muertas a cuando pueden los clientes |
-| 17 | Las canas que se iban a otro sitio | Ofrecer el servicio que tus clientes buscan fuera |
-| 18 | El sillón que trabajaba tres días | Alquilar el puesto que queda libre |
-| 19 | La barbería que no salía en el mapa | Completar la ficha de empresa en Google |
-| 20 | La reseña que se pedía en el espejo | Pedir la reseña en el momento justo |
-| 21 | El escaparate sin puerta | Enlace de reserva en la bio y en cada vídeo |
-| 22 | Las once de la noche | Reserva online fuera de horario |
-| 23 | El mensaje que contestó otra barbería | Respuesta automática con el enlace de reserva |
-| 24 | El cliente que traía clientes | Saber quién recomienda y agradecérselo |
-| 25 | La lista de los que querían antes | Lista de espera para los huecos de última hora |
-| 26 | El gimnasio de al lado | Alianzas con negocios vecinos |
-| 27 | Los huecos que nadie veía | Publicar los huecos libres la víspera |
-| 28 | Septiembre y los estudiantes nuevos | Captar a los recién llegados al barrio |
-| 29 | Diciembre lleno en noviembre | Anticipar los picos de temporada |
-| 30 | Los sesenta clientes dormidos | Reactivar a quien lleva tiempo sin venir |
-| 31 | El barbero de los rizos | Especializarse para que te busquen |
-| 32 | La pregunta que repetían todos | Convertir las preguntas frecuentes en vídeos |
-| 33 | La boda de cinco cabezas | Paquete para grupos y bodas |
-| 34 | El teléfono en mitad del degradado | No gestionar reservas mientras cortas |
-| 35 | La pizarra de la puerta | Anunciar en la puerta los huecos del día |
-| 36 | La hora de comer de la oficina | Corte exprés para el mediodía |
-| 37 | El olvido de Javier | Recordatorio el día antes |
-| 38 | La norma que solo conocía Álvaro | Política de cancelación clara y visible |
-| 39 | Las dos horas del platino vacío | Señal en los servicios largos |
-| 40 | Más fácil cancelar, menos plantones | Cancelar o cambiar en dos toques |
-| 41 | El sí que faltaba | Pedir confirmación activa |
-| 42 | La cita reservada en marzo | Reconfirmar las citas lejanas |
-| 43 | El cliente de los tres plantones | Pago por adelantado para quien falla siempre |
-| 44 | La cita que Sergio no podía cumplir | Preguntar a qué hora puede llegar de verdad |
-| 45 | El cliente que no encontró la entrada | Indicaciones de llegada para los nuevos |
-| 46 | El barbero que llegaba tarde | Ser puntual y avisar de tus retrasos |
-| 47 | El precio que llegó a la una de la madrugada | Precio total visible al reservar |
-| 48 | Cancelar o mover | Ofrecer dos fechas nuevas al cancelar |
-| 49 | Gracias por avisar | Agradecer a quien cancela con tiempo |
-| 50 | La cita que dependía del padre de Nico | Confirmar con el adulto en citas de menores |
-| 51 | El lunes a las nueve | Buscar en qué franjas se cancela más |
-| 52 | La hora apuntada en una servilleta | Confirmación escrita con día y hora |
-| 53 | El treinta y uno de diciembre | Pago al reservar en los días punta |
-| 54 | La cancelación con pregunta | Preguntar qué horario habría ido mejor |
-| 55 | El dos de Paco | Ficha con las preferencias de cada cliente |
-| 56 | El examen de Pablo | Recordar lo que el cliente te contó |
-| 57 | El corte que cambiaba de barbero | Mismo resultado con cualquier barbero |
-| 58 | La segunda visita | Seguimiento al cliente nuevo |
-| 59 | El año de Rober | Sorpresa no anunciada a los fieles |
-| 60 | El cumpleaños de Kofi | Felicitación con un detalle útil |
-| 61 | El «está bien» que no estaba bien | Preguntar algo concreto frente al espejo |
-| 62 | El sábado a toda prisa | No meter prisa al cliente en hora punta |
-| 63 | La oferta que ofendió a Paco | No premiar solo a los nuevos |
-| 64 | Las vacaciones que nadie avisó | Avisar de los cierres con antelación |
-| 65 | El cliente que heredó Leo | Presentar al nuevo barbero antes del cambio |
-| 66 | El grupo que todos silenciaban | Pocos mensajes y siempre útiles |
-| 67 | La toalla de Don Ramón | Un ritual propio y reconocible |
-| 68 | El enchufe de Raúl | Escuchar sugerencias y enseñar el cambio |
-| 69 | El primer degradado de Nico | Tratar al adolescente como cliente de verdad |
-| 70 | El precio que cambiaba según el barbero | Carta y precios iguales para todos |
-| 71 | Sergio se fue a la de enfrente | Preguntar con humildad al cliente perdido |
-| 72 | Los huecos de los de siempre | Guardar unos huecos para los habituales |
-| 73 | Menos cabezas, misma caja | Subir el precio para trabajar menos horas |
-| 74 | Las tareas que Leo podía hacer | Delegar lo que no es cortar |
-| 75 | El corte de treinta que duraba cuarenta | Ajustar la agenda a la duración real |
-| 76 | La cita con su hijo | Bloquear el tiempo personal en la agenda |
-| 77 | Las veinte llamadas de cada tarde | Automatizar recordatorios y confirmaciones |
-| 78 | La hora de contar monedas | Cobro sin efectivo y caja rápida |
-| 79 | La limpieza de las diez de la noche | Limpiar entre clientes |
-| 80 | La carta de veintidós servicios | Quitar los servicios que no compensan |
-| 81 | El sábado de cada uno | Turnos rotativos de sábado |
-| 82 | El favor de las nueve y media | Cobrar un plus fuera de horario o decir que no |
-| 83 | El viaje a la tienda de cada martes | Lista de mínimos y pedido fijo |
-| 84 | El trimestre de la caja de zapatos | Quince minutos de números cada semana |
-| 85 | Una tarde al mes para los vídeos | Grabar el contenido del mes de una vez |
-| 86 | Las tres horas de siesta sin clientes | Quitar las horas en las que nadie viene |
-| 87 | El miércoles de Álvaro | Una mañana fija para gestionar |
-| 88 | El móvil de la cena | Horario de mensajes y reserva online |
-| 89 | Los huecos de veinte minutos | Citas seguidas, sin huecos sueltos |
-| 90 | El cliente del descuento eterno | Dejar de regalar el tiempo al que siempre regatea |
+| Nº | Título | Bloque | Fórmula del gancho | Duración |
+|---|---|---|---|---|
+| 01 | [Sube el precio sin perder clientes](#01) | ganar más dinero | Errores (hooks #12) | ~54 s |
+| 02 | [Descubre qué servicio te paga peor](#02) | ganar más dinero | Curiosidad (hooks #4) | ~53 s |
+| 03 | [Ten tres opciones en tu carta](#03) | ganar más dinero | Contraintuitivo (hooks #22) | ~50 s |
+| 04 | [Vende el producto que usas en el corte](#04) | ganar más dinero | POV (hooks #33) | ~46 s |
+| 05 | [Ofrece los extras al principio, no al final](#05) | ganar más dinero | Errores (hooks #12) | ~40 s |
+| 06 | [Llena las horas flojas con una tarifa distinta](#06) | ganar más dinero | POV (hooks #35) | ~38 s |
+| 07 | [Vende bonos de cinco cortes](#07) | ganar más dinero | POV (hooks #31) | ~42 s |
+| 08 | [Prueba una cuota mensual](#08) | ganar más dinero | Curiosidad (hooks #1) | ~42 s |
+| 09 | [Deja de regalar los repasos de nuca](#09) | ganar más dinero | Errores (hooks #12) | ~34 s |
+| 10 | [Vende tarjetas regalo](#10) | ganar más dinero | Curiosidad (hooks #6) | ~40 s |
+| 11 | [Crea un servicio padre e hijo](#11) | ganar más dinero | POV (hooks #33) | ~44 s |
+| 12 | [Mira cuánto te deja cada cliente](#12) | ganar más dinero | Errores (hooks #12) | ~42 s |
+| 13 | [Cobra los diseños en el pelo](#13) | ganar más dinero | Errores (hooks #12) | ~44 s |
+| 14 | [Acepta tarjeta y pago con el móvil](#14) | ganar más dinero | Errores (hooks #12) | ~31 s |
+| 15 | [Abre cuando tus clientes pueden venir](#15) | ganar más dinero | Curiosidad (hooks #4) | ~44 s |
+| 16 | [Ofrece lo que tus clientes se hacen fuera](#16) | ganar más dinero | Curiosidad (hooks #4) | ~43 s |
+| 17 | [Alquila el sillón que tienes vacío](#17) | ganar más dinero | Errores (hooks #12) | ~33 s |
+| 18 | [Monta un paquete para bodas](#18) | ganar más dinero | Errores (hooks #12) | ~39 s |
+| 19 | [Arregla tu ficha de Google](#19) | más reservas | Errores (hooks #18) | ~44 s |
+| 20 | [Pide reseñas en el momento justo](#20) | más reservas | Curiosidad (hooks #6) | ~43 s |
+| 21 | [Pon el enlace de reserva en tus redes](#21) | más reservas | Contraintuitivo (hooks #24) | ~36 s |
+| 22 | [Deja que te reserven cuando estás cerrado](#22) | más reservas | POV (hooks #33) | ~36 s |
+| 23 | [Contesta antes que la competencia](#23) | más reservas | Errores (hooks #12) | ~41 s |
+| 24 | [Da las gracias a quien te recomienda](#24) | más reservas | Curiosidad (hooks #4) | ~33 s |
+| 25 | [Ten una lista de espera](#25) | más reservas | Curiosidad (hooks #1) | ~42 s |
+| 26 | [Aliarte con el negocio de al lado](#26) | más reservas | Curiosidad (hooks #9) | ~44 s |
+| 27 | [Publica tus huecos libres](#27) | más reservas | Contraintuitivo (hooks #28) | ~34 s |
+| 28 | [Llega primero a los nuevos del barrio](#28) | más reservas | POV (hooks #31) | ~42 s |
+| 29 | [Llena diciembre en noviembre](#29) | más reservas | Errores (hooks #12) | ~40 s |
+| 30 | [Recupera a los clientes que dejaron de venir](#30) | más reservas | Contraintuitivo (hooks #25) | ~40 s |
+| 31 | [Di en qué eres el mejor](#31) | más reservas | Contraintuitivo (hooks #28) | ~42 s |
+| 32 | [Graba las preguntas que te hacen en el sillón](#32) | más reservas | Curiosidad (hooks #6) | ~37 s |
+| 33 | [Dale a tu cliente algo para recomendarte](#33) | más reservas | POV (hooks #35) | ~35 s |
+| 34 | [No cojas el teléfono mientras cortas](#34) | más reservas | Errores (hooks #12) | ~43 s |
+| 35 | [Anuncia en la puerta los huecos de hoy](#35) | más reservas | Curiosidad (hooks #6) | ~36 s |
+| 36 | [Crea un corte exprés para la hora de comer](#36) | más reservas | POV (hooks #31) | ~35 s |
+| 37 | [Manda un recordatorio el día antes](#37) | menos cancelaciones | Contraintuitivo (hooks #28) | ~39 s |
+| 38 | [Explica tu norma de cancelación](#38) | menos cancelaciones | Curiosidad (hooks #4) | ~33 s |
+| 39 | [Pide una señal en los servicios largos](#39) | menos cancelaciones | Comparación (hooks #46) | ~41 s |
+| 40 | [Ponles fácil cancelar](#40) | menos cancelaciones | Contraintuitivo (hooks #21) | ~30 s |
+| 41 | [Pide que confirmen la cita](#41) | menos cancelaciones | Comparación (hooks #46) | ~42 s |
+| 42 | [Reconfirma las citas reservadas con meses de antelación](#42) | menos cancelaciones | Errores (hooks #12) | ~36 s |
+| 43 | [Pide pago por adelantado al que siempre falla](#43) | menos cancelaciones | Contraintuitivo (hooks #27) | ~39 s |
+| 44 | [Pregunta a qué hora puede llegar de verdad](#44) | menos cancelaciones | Errores (hooks #14) | ~33 s |
+| 45 | [Dile al cliente nuevo cómo llegar](#45) | menos cancelaciones | Curiosidad (hooks #4) | ~32 s |
+| 46 | [Empieza tú a la hora](#46) | menos cancelaciones | Contraintuitivo (hooks #24) | ~32 s |
+| 47 | [Enseña el precio antes de reservar](#47) | menos cancelaciones | Errores (hooks #12) | ~32 s |
+| 48 | [Convierte una cancelación en un cambio de cita](#48) | menos cancelaciones | Curiosidad (hooks #6) | ~42 s |
+| 49 | [Da las gracias al que avisa](#49) | menos cancelaciones | Errores (hooks #13) | ~36 s |
+| 50 | [Confirma con el padre las citas de los chavales](#50) | menos cancelaciones | POV (hooks #31) | ~40 s |
+| 51 | [Busca las horas en las que más te cancelan](#51) | menos cancelaciones | Curiosidad (hooks #4) | ~35 s |
+| 52 | [Apunta las citas por escrito](#52) | menos cancelaciones | POV (hooks #33) | ~37 s |
+| 53 | [Cobra al reservar en los días más pedidos](#53) | menos cancelaciones | POV (hooks #31) | ~43 s |
+| 54 | [Pregunta por qué cancelan](#54) | menos cancelaciones | Curiosidad (hooks #7) | ~33 s |
+| 55 | [Haz una ficha de cada cliente](#55) | fidelizar | Contraintuitivo (hooks #22) | ~38 s |
+| 56 | [Acuérdate de lo que te contó](#56) | fidelizar | Curiosidad (hooks #6) | ~36 s |
+| 57 | [Que el corte salga igual con cualquier barbero](#57) | fidelizar | Errores (hooks #12) | ~40 s |
+| 58 | [Escribe al cliente nuevo unos días después](#58) | fidelizar | Errores (hooks #12) | ~37 s |
+| 59 | [Sorprende a tus clientes de siempre](#59) | fidelizar | POV (hooks #33) | ~41 s |
+| 60 | [Felicita a tus clientes por su cumpleaños](#60) | fidelizar | Curiosidad (hooks #6) | ~35 s |
+| 61 | [Cambia el «¿todo bien?» por una pregunta concreta](#61) | fidelizar | Contraintuitivo (hooks #22) | ~40 s |
+| 62 | [No le metas prisa en hora punta](#62) | fidelizar | POV (hooks #33) | ~34 s |
+| 63 | [No premies solo a los nuevos](#63) | fidelizar | POV (hooks #33) | ~36 s |
+| 64 | [Avisa de tus vacaciones con tiempo](#64) | fidelizar | Errores (hooks #12) | ~43 s |
+| 65 | [Presenta al barbero nuevo antes de pasarle clientes](#65) | fidelizar | POV (hooks #33) | ~36 s |
+| 66 | [Manda pocos mensajes y que sean útiles](#66) | fidelizar | Errores (hooks #12) | ~30 s |
+| 67 | [Crea un detalle que solo tengas tú](#67) | fidelizar | Curiosidad (hooks #4) | ~36 s |
+| 68 | [Pregunta qué cambiarían y cámbialo](#68) | fidelizar | Curiosidad (hooks #6) | ~36 s |
+| 69 | [Trata al adolescente como a un cliente de verdad](#69) | fidelizar | Errores (hooks #15) | ~30 s |
+| 70 | [Cobra lo mismo, te corte quien te corte](#70) | fidelizar | Errores (hooks #12) | ~37 s |
+| 71 | [Pregunta al cliente que dejó de venir](#71) | fidelizar | Curiosidad (hooks #4) | ~41 s |
+| 72 | [Guarda huecos para tus clientes de siempre](#72) | fidelizar | Errores (hooks #12) | ~35 s |
+| 73 | [Graba el antes y el después](#73) | marketing | Comparación (hooks #45) | ~40 s |
+| 74 | [Sal tú en tus vídeos](#74) | marketing | Contraintuitivo (hooks #21) | ~34 s |
+| 75 | [Que tu escaparate se entienda en tres segundos](#75) | marketing | Curiosidad (hooks #4) | ~29 s |
+| 76 | [Enseña tus precios](#76) | marketing | Errores (hooks #12) | ~31 s |
+| 77 | [Enseña el corte terminado en el primer segundo](#77) | marketing | Errores (hooks #12) | ~30 s |
+| 78 | [Publica poco, pero cada semana](#78) | marketing | Contraintuitivo (hooks #22) | ~32 s |
+| 79 | [Di tu barrio en cada publicación](#79) | marketing | Errores (hooks #12) | ~34 s |
+| 80 | [Contesta a todas tus reseñas](#80) | marketing | Errores (hooks #12) | ~36 s |
+| 81 | [Prepara un rincón para la foto del cliente](#81) | marketing | Curiosidad (hooks #6) | ~32 s |
+| 82 | [Pon nombre a tus servicios](#82) | marketing | Comparación (hooks #46) | ~35 s |
+| 83 | [Haz un sorteo que te traiga vecinos](#83) | marketing | Contraintuitivo (hooks #21) | ~36 s |
+| 84 | [Patrocina al equipo del barrio](#84) | marketing | Curiosidad (hooks #9) | ~38 s |
+| 85 | [Usa el mismo nombre y los mismos colores en todo](#85) | marketing | Errores (hooks #12) | ~35 s |
+| 86 | [Cuenta por qué abriste tu barbería](#86) | marketing | Curiosidad (hooks #6) | ~34 s |
+| 87 | [Saluda en cinco segundos al que entra](#87) | marketing | Curiosidad (hooks #4) | ~36 s |
+| 88 | [Enseña el proceso, no solo el resultado](#88) | marketing | Contraintuitivo (hooks #28) | ~30 s |
+| 89 | [Ten precios y horario en tu WhatsApp](#89) | marketing | Errores (hooks #12) | ~34 s |
+| 90 | [Pregunta a cada cliente nuevo cómo te conoció](#90) | marketing | Errores (hooks #12) | ~31 s |
 
 <a id="bloque-1"></a>
 
 # Bloque 1 · Ganar más dinero
 
-## 01. El euro que asustaba más que seis
+<a id="01"></a>
 
-**Consejo:** subir precios poco y a menudo, avisando con antelación, en vez de dar un salto enorme tras años sin tocarlos.
+## 01. Sube el precio sin perder clientes
 
-### Locución
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~54 s (136 palabras)
 
-Don Ramón lleva ocho años cobrando lo mismo. Y un lunes decide arreglarlo todo de golpe.
+**Gancho.** Si llevas dos años cobrando lo mismo, cada corte te deja menos dinero.
+*En pantalla:* Dani mira su lista de precios descolorida mientras, a su lado, una factura de la luz crece hasta taparla. Texto: «Mismo precio, menos dinero». *Audio:* efecto de golpe seco cuando la factura crece.
 
-Pega un cartel en la puerta: el corte pasa de doce a dieciocho euros. Paco lo lee dos veces. Sergio hace la cuenta en voz alta. Javier saca el móvil y busca otra barbería.
+**Zona de bloqueo.** Tu alquiler, la luz y los productos sí han subido. Tu precio no. Y se puede subir sin que se te vaya nadie.
+*En pantalla:* Paco, tranquilo en el sillón, mientras la lista de precios se renueva.
 
-En una semana, Ramón tiene por fin el precio que necesitaba... y tres sillones vacíos para comprobarlo.
+**Paso 1.** Haz la cuenta. Suma lo que te cuesta abrir al mes: alquiler, luz, productos y tu sueldo. Divídelo entre los cortes que haces. Ese es tu precio mínimo.
+*En pantalla:* Dani con una calculadora gigante; las facturas entran en ella y sale un número.
 
-Por suerte, el precio nuevo es justo. Por desgracia, llega con ocho años de retraso, todos a la vez.
+**Paso 2.** Sube poco y a menudo. Un euro cada año se acepta mucho mejor que seis de golpe después de ocho años.
+*En pantalla:* Escalera de monedas: un peldaño corto frente a un salto enorme.
 
-Subir precios es como subir una escalera: un peldaño cada vez no cansa a nadie; ocho de un salto asustan a cualquiera.
+**Paso 3.** Avisa con un mes de antelación. Un cartel en el espejo y una frase al cobrar: «El mes que viene el corte pasa a dieciséis euros». Sin pedir perdón.
+*En pantalla:* Paco lee el aviso en el espejo y asiente.
 
-Al año siguiente, Ramón cambia de método. Cada enero revisa sus costes. Si hace falta, sube un euro y lo anuncia con un mes de antelación, en el espejo y al cobrar.
+**Resultado.** Cuando llega el precio nuevo, tu cliente ya lo sabe y le parece normal.
+*En pantalla:* Paco paga el precio nuevo sonriendo.
 
-Paco paga, sonríe y comenta: «Normal, todo sube».
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-El cartel nuevo ya no espanta a nadie. Solo informa.
+<a id="02"></a>
 
-Gestiona tus citas y tu peluquería con Trimfy.
+## 02. Descubre qué servicio te paga peor
 
-### Visuales
+**Objetivo:** ganar más dinero · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~53 s (132 palabras)
 
-Escalera gigante de monedas: Ramón intenta saltar ocho peldaños y cae entre clientes que se alejan → calendario de enero; sube un solo peldaño con calma → Paco aplaude junto al espejo con el aviso. Golpe de cámara en la caída.
+**Gancho.** Tu servicio que peor te paga por hora casi nunca es el más barato.
+*En pantalla:* Moha gira su libreta hacia cámara: una lista de servicios con un cronómetro al lado. Texto: «¿Qué servicio te paga peor?». *Audio:* efecto de tic de cronómetro al girar la libreta.
 
-## 02. El servicio que más trabajaba
+**Zona de bloqueo.** Lo que cuenta no es el precio, sino lo que ganas por hora. Y se calcula en un minuto.
+*En pantalla:* Kofi en el sillón; el cronómetro sigue corriendo sobre su cabeza.
 
-**Consejo:** dividir el precio de cada servicio entre su duración real para saber cuánto deja por hora.
+**Paso 1.** Apunta cuánto dura de verdad cada servicio, no lo que pone en tu agenda.
+*En pantalla:* Moha cronometra un corte y un servicio de rizos.
 
-### Locución
+**Paso 2.** Divide el precio entre los minutos y multiplícalo por sesenta. Un corte de veinte euros en media hora te da cuarenta euros la hora. Un servicio de veinticinco euros que dura una hora y cuarto te da solo veinte.
+*En pantalla:* Dos taxímetros sobre dos sillones: uno marca 40 €/h y el otro 20 €/h.
 
-El servicio favorito de los clientes de Moha le paga la mitad por hora que un corte normal.
+**Paso 3.** Al que salga más bajo, súbele el precio o acórtale el tiempo. Y si gastas producto caro, cóbralo aparte.
+*En pantalla:* La etiqueta del servicio de rizos cambia; el taxímetro sube.
 
-Moha cobra veinte euros por el corte y veinticinco por el corte con definición de rizos. Parece su mejor negocio. Hasta que mira el reloj: el corte dura media hora. El de rizos, una hora y cuarto, con producto incluido.
+**Resultado.** Ese es tu servicio más caro de verdad: el que más tiempo te quita. Ahora ya sabes cuál es.
+*En pantalla:* Kofi con sus rizos definidos y Moha satisfecho.
 
-Cada hora de corte deja cuarenta euros. Cada hora de rizos, veinte. Y todavía falta restar el producto.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Por suerte, los clientes están encantados. Por desgracia, la agenda está llena del servicio que menos rinde.
+<a id="03"></a>
 
-Un servicio es como un taxi: no importa solo el destino, también cuánto tiempo va el taxímetro encendido.
+## 03. Ten tres opciones en tu carta
 
-Moha divide cada precio entre su duración real. Ajusta el de rizos al tiempo que de verdad le ocupa y cobra el producto aparte.
+**Objetivo:** ganar más dinero · **Gancho:** Contraintuitivo (`hooks-video-corto` #22) · **Duración:** ~50 s (124 palabras)
 
-Kofi lo entiende a la primera: «Claro, es más de una hora de trabajo».
+**Gancho.** Si en tu carta solo pone «corte», nadie puede pagarte más aunque quiera.
+*En pantalla:* Álvaro frente a una carta con una sola línea, «Corte»; Javier la recorre con el dedo buscando algo más. Texto: «Una carta de una sola línea». *Audio:* medio segundo de silencio seco tras la frase.
 
-Ahora el servicio favorito de sus clientes también es uno de los suyos.
+**Zona de bloqueo.** Con tres opciones bien puestas, el que quiere más tiene dónde elegir. Y el corte de siempre sigue al precio de siempre.
+*En pantalla:* La carta se despliega en tres columnas.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 1.** La básica: el corte de siempre, al precio de siempre.
+*En pantalla:* Primera columna: tijeras.
 
-### Visuales
+**Paso 2.** La del medio: corte con lavado y peinado. Es la que vas a recomendar.
+*En pantalla:* Segunda columna iluminada; Álvaro la señala.
 
-Dos taxímetros sobre dos sillones: uno marca rápido, el otro se arrastra → Moha con calculadora y un reloj de arena enorme → los taxímetros se igualan; Kofi se mira los rizos y asiente.
+**Paso 3.** La completa: además, tratamiento de cuero cabelludo y masaje. Que sea la más cara aunque la pida poca gente.
+*En pantalla:* Tercera columna con una toalla caliente humeando.
 
-## 03. La carta del medio
+**Paso 4.** En cada una escribe qué incluye y cuánto dura. Si el cliente no lo entiende en tres segundos, elige la básica.
+*En pantalla:* Iconos de reloj y de lo que incluye cada opción.
 
-**Consejo:** ofrecer tres niveles de servicio que expliquen qué incluyen y cuánto duran.
+**Resultado.** No has subido ningún precio. Solo le has dado a tu cliente la opción de gastar más.
+*En pantalla:* Javier elige la del medio; Marcos, la completa.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Álvaro tiene un solo servicio: corte, quince euros. Y todos sus clientes piden... exactamente eso.
+<a id="04"></a>
 
-Javier querría algo más, pero no sabe qué pedir. Marcos se casa y buscaba un extra, pero no existe. Raúl pagaría por salir peinado para una reunión, pero nadie se lo ofrece.
+## 04. Vende el producto que usas en el corte
 
-Tres clientes con ganas de gastar más y una carta que solo sabe decir «quince».
+**Objetivo:** ganar más dinero · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~46 s (115 palabras)
 
-Una carta de servicios es como un menú de hamburguesería: si solo hay hamburguesa, nadie pide patatas.
+**Gancho.** POV: tu cliente se peina con cualquier gel y culpa a tu corte.
+*En pantalla:* Pablo, en su baño, con el pelo aplastado y un bote de gel enorme; corte a Leo en la barbería. Texto: «Tu corte no tiene la culpa». *Audio:* efecto de «chof» del gel al caer en la mano.
 
-Álvaro crea tres opciones. Corte. Corte con lavado y peinado. Y el completo, con lavado, peinado, tratamiento de cuero cabelludo y masaje. Cada una dice qué incluye y cuánto tarda.
+**Zona de bloqueo.** Tu corte aguanta. Lo que falla es el producto. Y quien mejor puede enseñarle cuál usar eres tú, mientras le peinas.
+*En pantalla:* Leo coge un bote de cera de la estantería.
 
-Marcos se lleva el completo para la boda. Javier, la del medio. Raúl, también.
+**Paso 1.** Peina al cliente con el producto que le recomendarías. No con el que tengas más a mano.
+*En pantalla:* Leo coge una cera mate concreta.
 
-Por suerte, el corte de siempre sigue ahí para quien lo quiere. Por desgracia para la carta vieja, esa semana casi nadie lo elige.
+**Paso 2.** Explícale mientras lo aplicas: «Esto es cera mate. Un poco en los dedos, de atrás hacia delante».
+*En pantalla:* Primer plano de los dedos de Leo con la cera.
 
-Álvaro no ha subido ningún precio. Solo ha dejado de esconder lo que ya sabía hacer.
+**Paso 3.** Ponle el bote en la mano para que lo toque y lo huela. Y dile el precio sin insistir.
+*En pantalla:* Pablo sostiene el bote.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Resultado.** No le has vendido un bote. Le has enseñado a repetir tu corte en casa. Por eso se lo lleva.
+*En pantalla:* Pablo peinándose en casa; el corte se mantiene. En la estantería de Leo aparece un hueco.
 
-### Visuales
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Carta de una sola línea que se encoge → tres clientes con bocadillos de pensamiento vacíos → la carta se despliega en tres columnas iluminadas; cada cliente señala la suya.
+<a id="05"></a>
 
-## 04. La cera que se quedó en la estantería
+## 05. Ofrece los extras al principio, no al final
 
-**Consejo:** recomendar el producto que has usado en el corte y enseñar a aplicarlo.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~40 s (100 palabras)
 
-### Locución
+**Gancho.** Si ofreces los extras al cobrar, estás perdiendo ventas sin darte cuenta.
+*En pantalla:* Sergio, de pie junto a la caja con la chaqueta puesta y las llaves en la mano, niega con la cabeza mientras Dani señala el lavacabezas. Texto: «Ofreces los extras tarde». *Audio:* tintineo de llaves justo cuando Sergio niega.
 
-Leo tiene una estantería llena de ceras. Y una capa de polvo encima de todas.
+**Zona de bloqueo.** Al cobrar, el cliente ya está pensando en irse. Hay un momento en que dice que sí casi sin pensar: cuando le pones la capa.
+*En pantalla:* Rebobinado rápido: Sergio vuelve al sillón y Dani le coloca la capa. Se congela la imagen con un brillo sobre la capa.
 
-Cada cliente sale con el pelo perfecto. Al día siguiente, Pablo se peina con el gel de su hermano y parece otra persona. Iván se pone lo primero que encuentra. Y los dos vuelven diciendo que el corte «no aguanta».
+**Paso 1.** Pregunta en concreto, con la capa recién puesta: «¿Te hago antes un lavado con masaje? Son diez minutos y cinco euros más».
+*En pantalla:* Dani ajusta la capa y señala el lavacabezas; Sergio asiente.
 
-El producto estaba a un metro. Nadie se lo enseñó.
+**Paso 2.** Di siempre el tiempo y el precio. Así el cliente decide en un segundo y sin miedo a sorpresas.
+*En pantalla:* Etiqueta flotante con «10 min · 5 €».
 
-Por suerte, el corte era bueno. Por desgracia, en casa nadie sabía repetirlo.
+**Resultado.** Mismo servicio y mismo precio. Solo has cambiado el momento en el que preguntas.
+*En pantalla:* Sergio relajado en el lavacabezas con los ojos cerrados.
 
-Vender en la barbería es como dar la receta después de la comida: si le ha gustado, el cliente quiere saber cómo repetirla.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo cambia una cosa. Mientras peina, explica: «Esto es una cera mate. Un poco en los dedos, de atrás hacia delante». Le pone el bote en la mano para que lo pruebe. Sin insistir.
+<a id="06"></a>
 
-Pablo se lleva la cera.
+## 06. Llena las horas flojas con una tarifa distinta
 
-Al día siguiente, el corte de Pablo aguanta... y en la estantería de Leo empiezan a aparecer huecos.
+**Objetivo:** ganar más dinero · **Gancho:** Identidad y POV (`hooks-video-corto` #35) · **Duración:** ~38 s (95 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** ¿Sábado a reventar y martes por la mañana vacío? Te sobran clientes donde no caben.
+*En pantalla:* Pantalla partida que gira: el sábado, cola en la puerta; el martes, Álvaro solo, barriendo. Texto: «Lleno el sábado, vacío el martes». *Audio:* efecto de whoosh en el giro de pantalla.
 
-### Visuales
+**Zona de bloqueo.** Algunos de tus clientes del sábado podrían venir el martes. Solo les falta una razón.
+*En pantalla:* Paco y Javier en la cola del sábado miran el reloj.
 
-Estantería con polvo y una telaraña → Pablo frente al espejo de casa con el pelo revuelto → Leo enseña la cera en los dedos; un bote desaparece de la estantería con un brillo.
+**Paso 1.** Mira qué horas se quedan vacías cada semana. Esas son tus horas flojas.
+*En pantalla:* Las casillas vacías se iluminan en azul.
 
-## 05. El extra que llegaba con la chaqueta puesta
+**Paso 2.** Pon en esas horas una tarifa un poco más baja. El sábado se queda como está.
+*En pantalla:* Dos etiquetas de precio: sábado igual, martes un poco más bajo.
 
-**Consejo:** ofrecer los extras al colocar la capa, no al cobrar.
+**Paso 3.** Cuéntaselo a quien puede elegir: jubilados, estudiantes y gente con turnos.
+*En pantalla:* Paco lee el aviso y hace la cuenta con los dedos.
 
-### Locución
+**Resultado.** El martes empieza a llenarse y el sábado deja sitio para quien solo puede venir ese día.
+*En pantalla:* Paco y dos amigos el martes; Javier entra el sábado en un hueco libre.
 
-Dani ofrece el lavado con masaje en el peor momento posible: cuando el cliente ya tiene la chaqueta puesta.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-«¿Te habría apetecido un lavado?». Sergio mira la puerta. Ya ha pagado, ya está de pie, ya piensa en el coche. «La próxima».
+<a id="07"></a>
 
-Y la próxima, lo mismo.
+## 07. Vende bonos de cinco cortes
 
-Ofrecer un extra al final es como ofrecer postre cuando el cliente ya ha pedido la cuenta.
+**Objetivo:** ganar más dinero · **Gancho:** Identidad y POV (`hooks-video-corto` #31) · **Duración:** ~42 s (104 palabras)
 
-Dani lo mueve al principio. Al colocar la capa, pregunta: «Vienes del tajo. ¿Te hago lavado con masaje de cuero cabelludo antes del corte? Son diez minutos y cinco euros más».
+**Gancho.** Si a principio de mes te cuesta pagar el alquiler aunque trabajes bien, guarda esto.
+*En pantalla:* Moha junto a la caja medio vacía, con el recibo del alquiler en la mano y el día 1 marcado en el calendario. Texto: «El alquiler llega el día uno». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Sergio cierra los ojos solo de imaginarlo. «Venga».
+**Zona de bloqueo.** Un bono de cinco cortes pagado por adelantado te mete hoy en caja el dinero de varias visitas. Y tu cliente ahorra.
+*En pantalla:* Iván deja un billete en el mostrador; aparecen cinco sellos.
 
-Por suerte, el masaje le deja como nuevo. Por desgracia para el coche, a Sergio ya no le corre ninguna prisa.
+**Paso 1.** Ofrece a tus habituales un bono de cinco cortes pagado por adelantado.
+*En pantalla:* Moha enseña la tarjeta a Iván.
 
-Mismo servicio, mismo precio. Solo ha cambiado el minuto en el que se pregunta.
+**Paso 2.** Ponle un pequeño descuento para que valga la pena y un plazo amplio para usarlo.
+*En pantalla:* Etiqueta con «5 cortes» y un calendario largo.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 3.** Apunta cada corte en el momento. Que el cliente vea cuántos le quedan.
+*En pantalla:* Iván tacha una casilla con un sonido de rotulador.
 
-### Visuales
+**Resultado.** Cobras hoy cinco cortes que antes entraban poco a poco. Y tu cliente tiene un motivo más para volver.
+*En pantalla:* La caja deja de temblar; Iván sale mirando las casillas que le quedan.
 
-Sergio con la chaqueta puesta y un pie fuera; la puerta se cierra con campanilla → rebobinado rápido hasta la capa → Sergio relajado en el lavacabezas; las llaves del coche olvidadas sobre el mostrador.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 06. El sábado al precio del martes
+<a id="08"></a>
 
-**Consejo:** crear una tarifa algo más baja para las horas flojas y mantener el precio de las horas punta.
+## 08. Prueba una cuota mensual
 
-### Locución
+**Objetivo:** ganar más dinero · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #1) · **Duración:** ~42 s (106 palabras)
 
-El sábado, la barbería de Álvaro rechaza a seis clientes. El martes por la mañana no entra nadie. Y los dos días cuestan exactamente lo mismo.
+**Gancho.** Hay barberos que saben el día uno cuánto van a cobrar ese mes.
+*En pantalla:* Dani gira el móvil hacia cámara: un calendario con el día 1 en verde y una cifra fija. Texto: «Cobrar fijo el día uno». *Audio:* efecto de «ding» al aparecer el día 1.
 
-Javier solo puede el sábado. Paco, que está jubilado, también viene el sábado, porque «es cuando hay ambiente». Los huecos del martes siguen tan limpios como el primer día.
+**Zona de bloqueo.** No es suerte: cobran una cuota mensual. Y bien montada, no regala ni una hora.
+*En pantalla:* Javier, con traje, entra sin mirar la cartera.
 
-Álvaro tiene clientes de sobra... justo donde no caben.
+**Paso 1.** Elige cuántos cortes incluye al mes. Por ejemplo, dos.
+*En pantalla:* Dos tijeras dentro de un mes de calendario.
 
-Las franjas son como los billetes de tren: el mismo asiento no cuesta igual un viernes por la tarde que un martes a mediodía.
+**Paso 2.** Ponle un precio que cubra tu tiempo aunque el cliente use todos los cortes. Haz la cuenta antes, no después.
+*En pantalla:* Dani hace la cuenta con la calculadora.
 
-Álvaro mantiene el precio del sábado y crea una tarifa de martes y miércoles por la mañana, un poco más baja. Se la cuenta a los clientes que pueden elegir.
+**Paso 3.** Ofrécesela a quien quiere ir siempre perfecto, como el que tiene reuniones o entrena a diario.
+*En pantalla:* Javier con traje recibe la tarjeta de socio.
 
-Paco hace la cuenta y se pasa al martes. Detrás de él, dos amigos del barrio.
+**Paso 4.** Guarda en tu agenda los huecos que van a necesitar tus socios.
+*En pantalla:* Casillas reservadas con un pequeño icono de estrella.
 
-Por suerte, el martes ya no está vacío. Por desgracia, Paco ha trasladado el ambiente... y la tertulia.
+**Resultado.** Tú sabes lo que entra cada mes y tu cliente nunca va despeinado.
+*En pantalla:* Javier entra en una reunión impecable.
 
-Y el sábado, por fin, hay sitio para Javier.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="09"></a>
 
-### Visuales
+## 09. Deja de regalar los repasos de nuca
 
-Calendario partido en dos: sábado desbordado, martes con telarañas → billetes de tren con precios distintos → Paco y sus amigos ocupan el martes; el sábado, Javier entra en un hueco libre.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~34 s (84 palabras)
 
-## 07. El bono que pagaba el alquiler
+**Gancho.** Los repasos de nuca gratis pueden costarte dos horas y media al mes.
+*En pantalla:* Tres cortes rápidos: Leo repasa una nuca, otra y otra; un reloj suma minutos en una esquina. Texto: «Repasos gratis: 2,5 h al mes». *Audio:* efecto de clic de máquina en cada corte.
 
-**Consejo:** ofrecer a los habituales un bono de varios cortes pagado por adelantado.
+**Zona de bloqueo.** Cinco minutos no parecen nada. Pero treinta repasos al mes son dos horas y media sin cobrar.
+*En pantalla:* El reloj se detiene en «2 h 30 min».
 
-### Locución
+**Paso 1.** Conviértelo en un servicio: repaso de nuca y contornos, diez minutos, con cita y un precio pequeño.
+*En pantalla:* Aparece una línea nueva en la carta.
 
-El día uno, Moha tiene que pagar el alquiler. Y su caja, como cada principio de mes, tiembla.
+**Paso 2.** Si quieres cuidar a tus clientes, déjalo incluido solo la semana después del corte.
+*En pantalla:* Calendario con una semana marcada como «incluido».
 
-Sus clientes vienen cuando pueden: uno a primeros, otro a final de mes, otro cuando se acuerda. El dinero entra a gotas y las facturas llegan de golpe.
+**Resultado.** Tus clientes siguen teniendo su repaso. Pero esas dos horas y media ahora se cobran.
+*En pantalla:* Iván reserva un repaso; las gotas caen en una hucha.
 
-Por suerte, los clientes acaban viniendo. Por desgracia, el casero no espera a que vengan.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Un bono de cortes es como el abono del gimnasio: el cliente paga antes y luego tiene un motivo más para volver.
+<a id="10"></a>
 
-Moha ofrece a sus habituales un bono de cinco cortes pagado por adelantado, con un pequeño descuento y un plazo amplio para usarlo.
+## 10. Vende tarjetas regalo
 
-Iván lo compra el primero. Kofi, el segundo. Sus nombres quedan apuntados con cinco casillas.
+**Objetivo:** ganar más dinero · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~40 s (100 palabras)
 
-El día uno siguiente, la caja ya no tiembla.
+**Gancho.** Hay clientes que te pagan antes de entrar por la puerta: los que regalan.
+*En pantalla:* Álvaro gira hacia cámara una tarjeta regalo con lazo; Javier la paga en la caja. Texto: «Cobrar antes de cortar». *Audio:* efecto de «ding» de caja registradora.
 
-Y cada vez que Iván tacha una casilla, ya está pensando en la siguiente.
+**Zona de bloqueo.** Quien regala un corte lo paga hoy. Y quien lo recibe, muchas veces, es un cliente nuevo.
+*En pantalla:* Pablo entra con la tarjeta regalo en la mano.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 1.** Prepara tarjetas regalo para un corte o para el servicio completo, con la fecha de caducidad bien visible.
+*En pantalla:* Dos tarjetas regalo junto a la caja de Álvaro.
 
-### Visuales
+**Paso 2.** Ponlas a la vista junto a la caja y anúncialas antes de Navidad y del Día del Padre.
+*En pantalla:* Calendario con Navidad y el 19 de marzo marcados.
 
-Caja registradora que tiembla ante un calendario con el día uno marcado → gotas de monedas frente a una ola de facturas → tarjetas de bono con cinco casillas; Iván tacha una con un trazo sonoro.
+**Paso 3.** Ofrécelas al cobrar: «Si quieres regalar un corte, tengo tarjetas».
+*En pantalla:* Javier compra dos.
 
-## 08. La cuota de Javier
+**Resultado.** Cobras el corte por adelantado y, muchas veces, entra un cliente que nunca había venido.
+*En pantalla:* El padre de Javier entra por primera vez con su tarjeta.
 
-**Consejo:** probar una cuota mensual con un número de cortes incluido y un límite claro.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Locución
+<a id="11"></a>
 
-Javier dice que vendrá cada dos semanas. Su historial dice que viene cada seis.
+## 11. Crea un servicio padre e hijo
 
-No es que no quiera. Es que entre reuniones se le olvida, y cuando se mira al espejo ya es tarde. Dani lo sabe porque su caja lo nota.
+**Objetivo:** ganar más dinero · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~44 s (110 palabras)
 
-En vez de esperar al olvido, Dani prueba algo distinto: una cuota mensual con dos cortes incluidos. Se cobra a principios de mes y el cliente reserva cuando quiere.
+**Gancho.** POV: cortas al padre el martes y a su hijo se lo lleva otra barbería.
+*En pantalla:* Sergio sale de la barbería de Dani; en la acera de enfrente, Nico entra en otra barbería. Texto: «Cortas al padre, pierdes al hijo». *Audio:* medio segundo de silencio seco tras la frase.
 
-Una cuota es como la tarifa del móvil: no cuentas cada llamada; ya sabes lo que pagas.
+**Zona de bloqueo.** El chaval aún no elige barbería: le lleva su padre. Si vienen juntos, os quedáis a los dos.
+*En pantalla:* Sergio y Nico, sentados en dos sillones contiguos.
 
-Antes de lanzarla, Dani hace sus cuentas: cuántos cortes caben por socio, cuántos huecos necesita guardar y qué precio cubre su tiempo. Así no regala horas.
+**Paso 1.** Crea un servicio padre e hijo: dos cortes a la misma hora, reservados de una vez.
+*En pantalla:* Una sola reserva con dos nombres.
 
-Javier se apunta. Como ya ha pagado, reserva.
+**Paso 2.** Si tienes dos sillones, que se corten a la vez. Si tienes uno, seguidos.
+*En pantalla:* Dani corta a Sergio y Leo corta a Nico en paralelo.
 
-Por suerte, Javier llega a todas las reuniones impecable. Por desgracia, su excusa del pelo ya no funciona.
+**Paso 3.** Ofrécelo al padre cuando venga: «La próxima vez, ¿te traes a tu hijo y os corto a los dos?».
+*En pantalla:* Sergio asiente con el pulgar arriba.
 
-Y Dani sabe, el día uno, cuánto va a entrar ese mes.
+**Resultado.** Al padre le ahorras un viaje. Tú ganas dos cortes en una franja y un cliente joven que se queda.
+*En pantalla:* Padre e hijo se miran en el mismo espejo y chocan la mano.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="12"></a>
 
-Calendario de Javier con cruces separadas por semanas vacías → tarifa de móvil gigante convertida en tarjeta de socio → Dani con la calculadora; dos cortes por mes encajan en la agenda como piezas.
+## 12. Mira cuánto te deja cada cliente
 
-## 09. Los repasos que se comían una tarde
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~42 s (104 palabras)
 
-**Consejo:** convertir los retoques gratis en un servicio corto, con cita y precio.
+**Gancho.** Si no sabes cuánto te deja cada cliente, no sabes si tu barbería mejora.
+*En pantalla:* Álvaro gira hacia cámara una libreta vacía con un gran interrogante. Texto: «¿Cuánto te deja cada cliente?». *Audio:* efecto de golpe seco al girar la libreta.
 
-### Locución
+**Zona de bloqueo.** Contar clientes solo te dice si has trabajado mucho. Con dos números a la semana sabes si ganas más.
+*En pantalla:* En la libreta aparecen dos casillas vacías.
 
-Leo lleva un mes regalando su trabajo. Cinco minutos cada vez.
+**Paso 1.** El gasto medio: divide lo que has cobrado en la semana entre los clientes que has atendido.
+*En pantalla:* La caja se divide entre una fila de clientes.
 
-Iván pasa entre corte y corte: «¿Me repasas la nuca?». Gratis. Luego Nico. Luego el amigo de Nico. Treinta repasos al mes de cinco minutos cada uno.
+**Paso 2.** La frecuencia: cada cuántas semanas vuelve un cliente habitual.
+*En pantalla:* Calendario con las visitas de Paco marcadas.
 
-Dos horas y media regaladas. Casi una tarde entera.
+**Paso 3.** Apúntalos cada lunes. Si sube el gasto medio, lo que has probado funciona. Si baja la frecuencia, algo está fallando.
+*En pantalla:* Dos flechas en la pizarra, una sube y otra baja.
 
-Por suerte, todos salen contentos. Por desgracia, Leo también sale... más tarde.
+**Resultado.** Contar clientes te dice si has trabajado mucho. Estos dos números te dicen si has ganado más.
+*En pantalla:* Álvaro deja el contador y señala la pizarra.
 
-Regalar repasos es como un grifo que gotea: una gota no es nada; la factura del agua, sí.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo crea un servicio nuevo: repaso de nuca y contornos, diez minutos, con cita y un precio pequeño. A quien se ha cortado esa misma semana, se lo deja incluido.
+<a id="13"></a>
 
-Iván no protesta. Reserva.
+## 13. Cobra los diseños en el pelo
 
-El amigo de Nico pregunta si «para los amigos» sigue siendo gratis. Leo le enseña la carta.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~44 s (109 palabras)
 
-Las dos horas y media vuelven a la agenda. Y esta vez, cobran.
+**Gancho.** Si haces dibujos en el pelo al precio del corte, regalas tu trabajo más difícil.
+*En pantalla:* Zoom out desde un rayo dibujado en la cabeza de Nico hasta Dani cobrando el precio de un corte normal. Texto: «El rayo, gratis». *Audio:* efecto de zumbido de la máquina.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Zona de bloqueo.** Esos minutos extra salen de tu agenda. Y se pueden cobrar sin que nadie se queje.
+*En pantalla:* Dani mira el reloj mientras termina el dibujo.
 
-### Visuales
+**Paso 1.** Mide cuánto tiempo te lleva cada diseño. Una raya sencilla, un par de minutos. Un dibujo, diez o más.
+*En pantalla:* Cronómetro junto a la máquina.
 
-Grifo goteando sobre un reloj; cada gota es un cliente → montaña de minutos que tapa la tarde → la carta nueva con el repaso; las gotas caen en una hucha.
+**Paso 2.** Deja la raya sencilla incluida. Y pon los diseños en la carta, con un precio según el tiempo.
+*En pantalla:* Línea nueva en la carta: «Diseños».
 
-## 10. El regalo que no eran calcetines
+**Paso 3.** Dilo antes de encender la máquina: «El rayo son tres euros más». Nunca al cobrar.
+*En pantalla:* Nico y su amigo leen la carta antes de sentarse.
 
-**Consejo:** vender tarjetas regalo y anunciarlas antes de Navidad y del Día del Padre.
+**Resultado.** El que quiere la raya sencilla la sigue teniendo. El que quiere el rayo lo paga sin problema.
+*En pantalla:* El rayo terminado brilla en la nuca del amigo de Nico.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Cada diciembre, el hermano de Pablo busca un regalo útil para él. Y cada diciembre acaba comprando calcetines.
+<a id="14"></a>
 
-Pablo necesita un corte. Su hermano quiere regalarle algo que use. La barbería de Álvaro está a dos calles... pero no vende nada que se pueda envolver.
+## 14. Acepta tarjeta y pago con el móvil
 
-Una tarjeta regalo es como una entrada de cine: no regalas una película; regalas el plan.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~31 s (78 palabras)
 
-Álvaro prepara tarjetas regalo para un corte o para el servicio completo, con la fecha de validez bien clara. Las deja junto a la caja y las anuncia en noviembre y antes del Día del Padre.
+**Gancho.** Un cartel de «solo efectivo» te quita clientes que nunca llegas a ver.
+*En pantalla:* Raúl se para ante la puerta de Don Ramón, lee «Solo efectivo», abre la cartera vacía y se va. Texto: «Solo efectivo = clientes perdidos». *Audio:* efecto de pasos que se alejan.
 
-El hermano de Pablo compra una. Javier compra dos: una para su padre y otra para su suegro.
+**Zona de bloqueo.** Mucha gente ya no lleva efectivo. Si lo ve en la puerta, ni entra ni pregunta. Y se arregla hoy.
+*En pantalla:* Raúl se pierde calle abajo; Don Ramón ni le ha visto.
 
-Por suerte, Pablo estrena corte en Navidad. Por desgracia, los calcetines se quedan sin dueño.
+**Paso 1.** Ponte un datáfono y acepta el pago con el móvil.
+*En pantalla:* Don Ramón coloca el datáfono en el mostrador.
 
-Y el padre de Javier, que nunca había pisado la barbería, reserva para enero.
+**Paso 2.** Que se vea desde fuera: una pegatina en la puerta con las formas de pago.
+*En pantalla:* Pegatina en el cristal de la entrada.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Resultado.** Sigues aceptando efectivo, pero ya no pierdes al que no lo lleva.
+*En pantalla:* Raúl entra, se corta y paga acercando el móvil; suena un pitido.
 
-### Visuales
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Montaña de calcetines envueltos bajo un árbol → escaparate de Álvaro con un sobre dorado → Pablo abre su tarjeta; un señor mayor entra por primera vez con la suya en la mano.
+<a id="15"></a>
 
-## 11. Padre e hijo en el mismo hueco
+## 15. Abre cuando tus clientes pueden venir
 
-**Consejo:** crear un servicio padre e hijo con dos cortes a la vez.
+**Objetivo:** ganar más dinero · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~44 s (110 palabras)
 
-### Locución
+**Gancho.** ¿A qué hora sale de trabajar tu cliente? Si cierras a esa hora, le echas.
+*En pantalla:* Un reloj marca las ocho; Sergio corre con ropa de obra y la persiana de Moha baja delante de él. Texto: «Cierras cuando él sale». *Audio:* efecto de ruido de persiana bajando.
 
-Sergio se corta el pelo un sábado. Su hijo Nico, el sábado siguiente. Dos viajes, dos esperas, dos citas.
+**Zona de bloqueo.** No hace falta trabajar más horas. Basta con moverlas de donde no viene nadie a donde te piden.
+*En pantalla:* Kofi, con la mochila de reparto, mira la persiana cerrada.
 
-Y el segundo sábado, Nico decide ir a otra barbería con un amigo.
+**Paso 1.** Busca tus horas muertas, en las que casi nunca entra nadie. Por ejemplo, el lunes por la mañana.
+*En pantalla:* Moha bosteza ante una calle vacía.
 
-Por suerte, Sergio sigue viniendo. Por desgracia, la mitad de la familia ya se corta en otra parte.
+**Paso 2.** Pregunta a tus clientes a qué hora les vendría bien venir.
+*En pantalla:* Sergio y Kofi responden con un reloj que marca las ocho.
 
-Una familia es como un pedido a domicilio: si puede llegar todo junto, nadie quiere pedir dos veces.
+**Paso 3.** Quita horas de donde no viene nadie y ponlas donde las piden. Por ejemplo, abre el lunes más tarde y cierra el jueves a las nueve.
+*En pantalla:* El bloque del lunes salta al jueves por la noche.
 
-Dani crea el servicio padre e hijo: dos cortes reservados en un solo paso, a la misma hora, uno con Dani y otro con Leo.
+**Resultado.** Mismas horas de trabajo, pero en el momento en que tus clientes pueden venir.
+*En pantalla:* Jueves a las ocho: Sergio y Kofi entran sin prisas.
 
-El sábado entran juntos. Salen juntos. Cada uno con su corte.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Sergio gana un sábado libre. Nico gana un padre que ahora pregunta qué es un degradado.
+<a id="16"></a>
 
-Y Dani suma dos cortes en una sola franja... y un cliente joven que ya no se escapa.
+## 16. Ofrece lo que tus clientes se hacen fuera
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** ganar más dinero · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~43 s (107 palabras)
 
-### Visuales
+**Gancho.** Tus clientes se gastan dinero fuera en algo que podrías hacer tú.
+*En pantalla:* Zoom out desde las canas de Javier hasta otro local, al otro lado de la calle, donde entra. Texto: «Lo que se hacen fuera». *Audio:* el audio arranca en la primera sílaba, sin respiración.
 
-Dos calendarios con dos viajes en coche → Nico se aleja con un amigo hacia otra puerta → dos sillones en paralelo; padre e hijo se miran en el mismo espejo y chocan la mano.
+**Zona de bloqueo.** Con una pregunta en el sillón sabes qué es. Y si se repite, ese dinero puede quedarse en tu caja.
+*En pantalla:* Álvaro le pone la capa a Javier y le pregunta.
 
-## 12. El número que Álvaro nunca miraba
+**Paso 1.** Pregunta en el sillón: «¿Te haces algo más en el pelo en otro sitio?». Por ejemplo, disimular las canas.
+*En pantalla:* Javier confiesa con cara de apuro.
 
-**Consejo:** apuntar cada semana cuánto deja de media cada cliente y cada cuánto vuelve.
+**Paso 2.** Si se repite la respuesta y es algo que puedes aprender bien, fórmate antes de ofrecerlo.
+*En pantalla:* Álvaro practica con un muñeco de prácticas.
 
-### Locución
+**Paso 3.** Ponlo en la carta, donde se vea durante la espera, con su tiempo y su precio.
+*En pantalla:* Línea nueva: «Camuflaje de canas».
 
-Álvaro sabe cuántos clientes tiene. Lo que no sabe es cuánto deja cada uno.
+**Resultado.** Tu cliente deja de ir a dos sitios. Y ese dinero se queda en tu caja.
+*En pantalla:* Javier lee la carta: «¿Esto lo hacéis aquí?».
 
-Cada noche cuenta cabezas: veinte, veintidós, dieciocho. Si son muchas, se va contento a casa. Pero el mes acaba igual de justo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Un día divide la caja entre los clientes. Dieciséis euros de media. Y su corte más barato cuesta quince.
+<a id="17"></a>
 
-Casi nadie se lleva nada más.
+## 17. Alquila el sillón que tienes vacío
 
-Por suerte, el problema no eran los clientes. Por desgracia, eran los números que nunca miraba.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~33 s (83 palabras)
 
-Contar cabezas sin mirar el gasto medio es como presumir de cuántas veces vas al súper sin mirar qué hay en la bolsa.
+**Gancho.** Un sillón vacío paga alquiler y luz igual, trabaje o no.
+*En pantalla:* El sillón vacío de Moha, con un contador de euros girando encima. Texto: «Tu sillón vacío también cuesta». *Audio:* efecto de tic-tic del contador.
 
-Álvaro empieza a apuntar dos números cada semana: lo que deja de media cada cliente y cada cuánto vuelve. Cuando sube uno, sabe qué ha funcionado. Cuando baja, sabe dónde mirar.
+**Zona de bloqueo.** Puedes ponerlo a trabajar sin cortar tú más: alquilándolo los días que no lo usas.
+*En pantalla:* Álvaro, con su maletín, se asoma a la puerta.
 
-Ahora, cuando cuenta cabezas, también sabe lo que hay dentro de la caja.
+**Paso 1.** Busca un barbero autónomo que quiera trabajar justo esos días.
+*En pantalla:* Moha entra con su maletín de herramientas.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Con tu gestor, haced un acuerdo por escrito: precio del puesto, horario y normas del local.
+*En pantalla:* Contrato sobre el mostrador y un apretón de manos.
 
-### Visuales
+**Paso 3.** Que traiga sus propios clientes y respete tu forma de trabajar.
+*En pantalla:* Kofi entra para cortarse con Moha.
 
-Álvaro cuenta cabezas con un contador de mano → bolsas de súper casi vacías → pizarra con dos números que suben; la caja se abre con un brillo.
+**Resultado.** El sillón que solo te costaba dinero ahora te paga un alquiler.
+*En pantalla:* El sillón trabaja; aparecen monedas en la caja de Álvaro.
 
-## 13. La revista que nadie abría
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** revisar cada trimestre los pequeños cargos recurrentes y cancelar lo que no se usa.
+<a id="18"></a>
 
-### Locución
+## 18. Monta un paquete para bodas
 
-Don Ramón trabaja más horas que nunca. Y cada mes le queda menos. El agujero no está en el sillón. Está en el extracto del banco.
+**Objetivo:** ganar más dinero · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~39 s (98 palabras)
 
-Paga dos servicios de música y solo usa uno. Una revista que nadie abre. Un pedido automático de productos que se acumulan en el almacén. Cada cargo es pequeño. Juntos, son varios cortes al mes.
+**Gancho.** Si un novio te pide cita para cinco, no le des cinco citas sueltas.
+*En pantalla:* Marcos entra con el traje en una funda y cuatro amigos detrás; la agenda se llena de huecos sueltos y desordenados. Texto: «Novio + 4 amigos». *Audio:* efecto de golpe seco al llenarse la agenda.
 
-Por suerte, ninguno es grave. Por desgracia, todos se cobran a la vez.
+**Zona de bloqueo.** Cinco citas sueltas son cinco mensajes y cinco posibles fallos. Un paquete cerrado se reserva y se cobra de una vez.
+*En pantalla:* Los huecos sueltos se juntan en un solo bloque.
 
-Los gastos pequeños son como los mosquitos: uno no molesta; veinte no te dejan dormir.
+**Paso 1.** Reserva una franja solo para el grupo, por ejemplo, la mañana de la boda.
+*En pantalla:* Agenda con la mañana bloqueada en dorado.
 
-Una tarde cada trimestre, Ramón saca los cargos del banco y se pregunta por cada uno: «¿Esto lo uso?». Cancela lo que no. Ajusta el pedido a lo que de verdad vende.
+**Paso 2.** Ponle un precio cerrado por todo el grupo y pide una señal al reservar.
+*En pantalla:* Etiqueta: «Pack novio + 4».
 
-Descubre que llevaba dos años pagando la revista.
+**Paso 3.** Ordena los cortes: el novio el último, para que llegue perfecto.
+*En pantalla:* Cinco cabezas en fila; Marcos al final.
 
-Este mes, Ramón trabaja las mismas horas. Y por fin le queda algo más.
+**Resultado.** El novio solo manda un mensaje. Y tú llenas una mañana entera con un precio cerrado.
+*En pantalla:* Los cinco salen juntos; Marcos con una flor en la solapa.
 
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Enjambre de mosquitos con forma de recibos alrededor de la cabeza de Ramón → almacén con cajas apiladas hasta el techo → Ramón tacha cargos y los mosquitos desaparecen uno a uno; la revista cae precintada a la papelera.
-
-## 14. El rayo que se dibujaba gratis
-
-**Consejo:** cobrar los diseños en el pelo como un extra con precio visible.
-
-### Locución
-
-Dani hace las mejores rayas del barrio. Y no cobra ni una.
-
-Nico pide una raya. Dani se la hace. Luego un amigo quiere dos. Luego otro trae la foto de un rayo. Cada diseño son diez minutos más de máquina y pulso. El precio sigue siendo el del corte.
-
-A final de mes, Dani hace la cuenta: sus diseños ocupan horas enteras que no aparecen en la caja.
-
-Un diseño en el pelo es como la dedicatoria de una tarta: si lleva más trabajo, se nota en el precio.
-
-Dani lo pone en su carta: raya sencilla, incluida; diseños, desde unos euros más según el tiempo. Y lo dice antes de encender la máquina.
-
-Nico se queda con su raya. Su amigo quiere el rayo y paga el extra sin pestañear.
-
-Por suerte, los chavales siguen viniendo. Por desgracia para el rayo, ya no es gratis.
-
-Y Dani por fin cobra las horas que dibujaba.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Primeros planos de la máquina trazando rayas → reloj que avanza sobre una tarta con dedicatoria → la carta con «Diseños» destacada; el rayo terminado brilla en la nuca del amigo.
-
-## 15. El cliente sin efectivo
-
-**Consejo:** aceptar tarjeta y pago con el móvil, y que se vea desde la puerta.
-
-### Locución
-
-Raúl tiene el pelo pidiendo corte, el móvil en la mano y ni un euro en la cartera. Por eso pasa de largo.
-
-En la puerta de Don Ramón cuelga un cartel: «Solo efectivo». Raúl lo lee, mira su cartera vacía y sigue caminando hasta la barbería de enfrente.
-
-Ramón no lo sabe. Desde dentro solo ve una calle tranquila.
-
-Por suerte, el efectivo nunca falla. Por desgracia, muchos clientes ya no lo llevan.
-
-Un cartel de «solo efectivo» es como un escalón muy alto en la entrada: no ves a quien no consigue subirlo.
-
-Ramón instala un datáfono y acepta el pago con el móvil. Lo pone a la vista, en la puerta y en la caja. El efectivo sigue siendo bienvenido.
-
-La semana siguiente, Raúl entra, se corta y paga acercando el móvil.
-
-Ahora, los clientes que pasaban de largo... entran.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Raúl abre una cartera vacía de la que sale una polilla → la puerta con un escalón gigante → el escalón baja hasta el suelo; Raúl acerca el móvil al datáfono con un pitido.
-
-## 16. El jueves hasta las nueve
-
-**Consejo:** mover horas que nadie usa a las franjas en las que tus clientes pueden venir.
-
-### Locución
-
-Sergio sale del tajo a las siete y media. La barbería de Moha cierra a las ocho.
-
-Llega corriendo, sudando, y se encuentra la persiana a medio bajar. Lo intenta el sábado: lleno. Al final, se corta cuando puede y donde puede.
-
-Mientras tanto, los lunes por la mañana Moha pasa tres horas mirando la calle.
-
-Por suerte, Moha tiene horas libres. Por desgracia, las tiene justo cuando sus clientes trabajan.
-
-Un horario es como un autobús: da igual que pase mucho si nunca pasa cuando sales de trabajar.
-
-Moha no suma horas: las cambia de sitio. Los lunes abre a mediodía y los jueves cierra a las nueve.
-
-El primer jueves, Sergio llega a las ocho, sin correr. Detrás de él, Kofi, que termina el reparto a esa hora.
-
-Mismas horas de trabajo. Dos clientes más cada jueves. Y nadie mira la calle los lunes por la mañana.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Sergio corre contra un reloj gigante y la persiana baja → Moha bosteza ante una calle vacía un lunes → bloques de horario se deslizan del lunes al jueves; luz cálida de tarde con Sergio y Kofi entrando.
-
-## 17. Las canas que se iban a otro sitio
-
-**Consejo:** detectar qué servicios buscan fuera tus clientes y, si te formas, ofrecerlos.
-
-### Locución
-
-Javier se corta con Álvaro cada tres semanas. Y cada mes y medio va a otro sitio a disimularse las canas.
-
-Álvaro no lo sabe. Javier no lo cuenta. Piensa que en una barbería «eso no se hace».
-
-Por suerte, Javier es fiel al corte. Por desgracia, el resto se lo hace otro.
-
-Un servicio que no ofreces es como un restaurante sin postres: el cliente termina la comida... y se va a la pastelería de al lado.
-
-Álvaro se forma, practica con cuidado y añade a la carta un camuflaje de canas para hombre, discreto y rápido. Lo pone donde se vea y lo explica a quien pregunta.
-
-Javier lo lee mientras espera. «¿Esto lo hacéis aquí?».
-
-Desde ese día, todo lo que Javier se hace en la cabeza pasa por el mismo sillón.
-
-Y en la oficina nadie sabe por qué parece más descansado.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Javier sale de la barbería y cruza en secreto a otro local con gafas de sol → restaurante sin postres y pastelería al lado → la carta de Álvaro con el servicio nuevo; Javier en la oficina, compañeros intrigados.
-
-## 18. El sillón que trabajaba tres días
-
-**Consejo:** alquilar el puesto que queda libre a un barbero autónomo, con un acuerdo por escrito.
-
-### Locución
-
-En la barbería de Álvaro hay un sillón que trabaja tres días a la semana. Los otros tres, descansa.
-
-Desde que se fue un compañero, ese sillón tiene horario de jubilado. Álvaro lo limpia, paga su parte de luz y alquiler... y lo mira vacío.
-
-Por suerte, el sillón no se queja. Por desgracia, tampoco paga nada.
-
-Un sillón vacío es como una habitación de hotel sin huésped: la noche pasa igual, duerma alguien o no.
-
-Álvaro busca a un barbero autónomo que quiere trabajar esos tres días. Con su gestor, preparan un acuerdo por escrito: precio del puesto, horario y normas del local.
-
-El lunes llega Moha con sus propios clientes de rizos.
-
-El sillón trabaja por fin la semana entera. Y Álvaro cobra por un puesto que antes solo le costaba dinero.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Sillón con antifaz durmiendo en la barbería → pasillo de hotel con una habitación oscura → apretón de manos con un contrato sobre el mostrador; el sillón se despierta cuando Moha se pone el delantal.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
 <a id="bloque-2"></a>
 
 # Bloque 2 · Conseguir más reservas
 
-## 19. La barbería que no salía en el mapa
+<a id="19"></a>
 
-**Consejo:** completar la ficha de empresa en Google con fotos reales, horario, servicios y enlace de reserva.
+## 19. Arregla tu ficha de Google
 
-### Locución
+**Objetivo:** más reservas · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #18) · **Duración:** ~44 s (110 palabras)
 
-Pablo acaba de mudarse al barrio. Busca «barbería cerca» en el móvil. Y la de Dani, que está a cien metros, casi no aparece.
+**Gancho.** Tres cosas de tu ficha de Google deciden si un vecino te reserva o no.
+*En pantalla:* Pablo gira el móvil hacia cámara: una ficha de Google sin fotos y con el horario en duda. Texto: «3 fallos en tu ficha de Google». *Audio:* efecto de «ding» al marcar cada fallo.
 
-Bueno, aparece. Sin fotos, sin horario y con un teléfono antiguo. Pablo pasa a la siguiente: fotos de cortes, horario y un botón para reservar.
+**Zona de bloqueo.** Quien busca «barbería cerca» decide en segundos. Si le falta una de estas tres, se va a la de al lado.
+*En pantalla:* Pablo desliza hacia otra barbería; Dani lo ve desde la puerta.
 
-Dani, mientras tanto, se pregunta por qué los nuevos del barrio no entran.
+**Paso 1.** Fotos reales: de tus cortes, del local por dentro y de la fachada, para que te encuentren al llegar.
+*En pantalla:* Fotos de degradados y de la fachada brotan de la chincheta.
 
-Por suerte, su barbería existe en el mapa. Por desgracia, parece cerrada.
+**Paso 2.** El horario de verdad, actualizado también en festivos. Si pone «abierto» y está cerrado, pierdes a ese cliente para siempre.
+*En pantalla:* Un reloj se corrige solo.
 
-Una ficha vacía es como un local con la persiana bajada: aunque estés dentro trabajando, desde fuera parece cerrado.
+**Paso 3.** Un enlace para reservar. Que pueda pedir cita sin llamar.
+*En pantalla:* Aparece un botón «Reservar» bajo la ficha.
 
-Dani reclama su ficha. Sube fotos reales de sus cortes y del local, pone el horario de verdad, los servicios con precio y el enlace para reservar.
+**Resultado.** Con esas tres cosas, quien busca «barbería cerca» ve un sitio abierto, real y fácil de reservar.
+*En pantalla:* Pablo, recién mudado, pulsa en la chincheta de Dani, ahora iluminada.
 
-Hasta se hace una foto en la fachada. Con su cara. Le cuesta más que el degradado más difícil.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-La semana siguiente, otro vecino nuevo busca «barbería cerca». Y esta vez, la persiana está subida.
+<a id="20"></a>
 
-Gestiona tus citas y tu peluquería con Trimfy.
+## 20. Pide reseñas en el momento justo
 
-### Visuales
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~43 s (107 palabras)
 
-Mapa 3D del barrio con chinchetas; la de Dani gris y apagada → Pablo pasa el dedo y elige otra → la chincheta de Dani se ilumina con fotos que brotan como globos; la persiana sube.
+**Gancho.** Hay un segundo exacto para pedir una reseña. Si pasa, ya no la escriben.
+*En pantalla:* Iván sonríe ante el espejo; la imagen se congela con un reloj encima. Texto: «El segundo de la reseña». *Audio:* medio segundo de silencio seco tras la frase.
 
-## 20. La reseña que se pedía en el espejo
+**Zona de bloqueo.** No es al cobrar ni cuando ya se ha ido. Es antes, y dura un instante.
+*En pantalla:* Leo, detrás de Iván, sostiene el espejo de mano.
 
-**Consejo:** pedir la reseña cuando el cliente se mira satisfecho y ponérselo fácil.
+**Paso 1.** El momento es cuando el cliente se mira en el espejo y sonríe. No al cobrar ni cuando ya se ha ido.
+*En pantalla:* Primer plano de la sonrisa de Iván.
 
-### Locución
+**Paso 2.** Pídela con una frase corta: «Si te ha gustado, ¿me dejas una reseña? Me ayuda mucho».
+*En pantalla:* Leo habla a Iván a través del espejo.
 
-Iván sale encantado con su corte. Se lo dice a Leo tres veces. Y no deja ni una reseña.
+**Paso 3.** Pónselo fácil: un código en el espejo que lleva directo a escribirla. Medio minuto.
+*En pantalla:* Iván escanea el código con el móvil.
 
-Leo nunca se la pide. Le da vergüenza. Piensa que, si el corte es bueno, la reseña llegará sola. Pero en internet su barbería tiene cuatro opiniones. La última, de hace un año.
+**Resultado.** Ese es el segundo: la sonrisa en el espejo. Pídela ahí y las reseñas llegan cada semana.
+*En pantalla:* Estrellas que se apilan en la ficha de la barbería.
 
-Por suerte, los clientes están contentos. Por desgracia, nadie fuera de la barbería lo sabe.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Una reseña es como una foto de grupo: todos quieren salir, pero alguien tiene que decir «¡patata!».
+<a id="21"></a>
 
-Leo elige el momento: cuando Iván se mira en el espejo y sonríe. «Si te ha gustado, ¿me dejas una reseña? Me ayuda mucho». Le enseña un código para hacerlo en medio minuto.
+## 21. Pon el enlace de reserva en tus redes
 
-Iván la escribe antes de levantarse.
+**Objetivo:** más reservas · **Gancho:** Contraintuitivo (`hooks-video-corto` #24) · **Duración:** ~36 s (89 palabras)
 
-Al mes, la barbería de Leo tiene reseñas nuevas cada semana. Y un problema nuevo: ahora tiene que contestarlas todas.
+**Gancho.** Si tus vídeos tienen visitas pero no citas, el problema no son los vídeos.
+*En pantalla:* Kofi gira el móvil: un vídeo con muchas visitas y, al lado, la agenda de Moha vacía. Texto: «Visitas sí, citas no». *Audio:* efecto de golpe seco al aparecer la agenda vacía.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Zona de bloqueo.** El problema está en tu perfil: es un escaparate sin puerta. Y la puerta se pone en un minuto.
+*En pantalla:* El perfil de Moha aparece como un escaparate sin puerta.
 
-### Visuales
+**Paso 1.** Pon el enlace de reserva en la biografía. Arriba del todo.
+*En pantalla:* El enlace aparece en la bio de Moha.
 
-Iván se mira y salen corazones del espejo → pantalla de móvil con cuatro reseñas polvorientas → Leo sujeta un cartelito con código; las estrellas se apilan como fichas.
+**Paso 2.** Dilo al final de cada vídeo: «Para reservar, el enlace está en mi perfil».
+*En pantalla:* Moha señala hacia arriba en el vídeo.
 
-## 21. El escaparate sin puerta
+**Paso 3.** Fija una publicación que explique en una frase cómo pedir cita.
+*En pantalla:* Una publicación fijada con una chincheta.
 
-**Consejo:** poner el enlace de reserva en la bio, mencionarlo en cada vídeo y fijar una publicación que explique cómo pedir cita.
+**Resultado.** Quien ve tu trabajo y le gusta ya sabe por dónde entrar.
+*En pantalla:* Se abre una puerta en el escaparate y Kofi entra en la agenda.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-El vídeo de Moha definiendo rizos tiene miles de visitas. Reservas: cero.
+<a id="22"></a>
 
-Kofi lo ve, le encanta y quiere cita. Busca cómo reservar. En la bio solo hay una frase motivadora. Escribe un mensaje privado. Moha lo lee tres días después.
+## 22. Deja que te reserven cuando estás cerrado
 
-Kofi ya se ha cortado en otro sitio.
+**Objetivo:** más reservas · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~36 s (91 palabras)
 
-Por suerte, a la gente le gusta el trabajo de Moha. Por desgracia, no sabe por dónde entrar.
+**Gancho.** POV: son las once de la noche, tu cliente quiere cita y tú has cerrado.
+*En pantalla:* Raúl, en el sofá de noche, con el móvil; la barbería de Don Ramón, con la persiana bajada. Texto: «Las 23:00 y quiere cita». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Un perfil sin enlace de reserva es como un escaparate precioso... sin puerta.
+**Zona de bloqueo.** Mañana estará trabajando y no te llamará. Por la tarde ya se le habrá olvidado. Esa cita se pierde.
+*En pantalla:* Raúl bosteza, deja el móvil y apaga la luz.
 
-Moha pone el enlace de reserva en la bio, lo menciona al final de cada vídeo y fija una publicación que explica cómo pedir cita.
+**Paso 1.** Activa la reserva online. Tú decides qué servicios, qué horas y cuánto margen dejas entre citas.
+*En pantalla:* Don Ramón configura la agenda en la tablet.
 
-El siguiente vídeo tiene menos visitas que el anterior. Y aun así, llena la agenda del jueves.
+**Paso 2.** Pon el enlace donde te busquen: en tu ficha de Google, en tus redes y en la puerta.
+*En pantalla:* El enlace aparece en tres sitios.
 
-La frase motivadora se ha quedado sin sitio. A nadie le importa.
+**Resultado.** Tu agenda sigue abierta aunque la persiana esté bajada. El cliente reserva cuando se acuerda.
+*En pantalla:* A las 23:10 se rellena una casilla de la agenda; Ramón duerme en su casa.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="23"></a>
 
-Escaparate gigante con forma de móvil y gente pegada al cristal sin puerta → Kofi da vueltas buscando la entrada → se abre una puerta en el escaparate; la gente entra en fila a la agenda del jueves.
+## 23. Contesta antes que la competencia
 
-## 22. Las once de la noche
+**Objetivo:** más reservas · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~41 s (102 palabras)
 
-**Consejo:** permitir que los clientes reserven online cuando la barbería está cerrada.
+**Gancho.** Un cliente escribe a tres barberías. Se queda con la primera que contesta.
+*En pantalla:* Marcos envía tres mensajes; tres móviles vibran en tres barberías; Dani sigue cortando sin mirar el suyo. Texto: «Gana quien contesta primero». *Audio:* efecto de tres vibraciones seguidas.
 
-### Locución
+**Zona de bloqueo.** Si tú contestas al cerrar, ya ha reservado en otra. Se puede responder al momento sin soltar la máquina.
+*En pantalla:* Marcos sonríe al primer mensaje que le llega, y no es el de Dani.
 
-A las once de la noche, Raúl por fin se acuerda de que necesita cortarse el pelo. La barbería de Don Ramón lleva tres horas cerrada.
+**Paso 1.** Prepara una respuesta automática: «Gracias por escribir. Aquí puedes ver los huecos y reservar», con tu enlace.
+*En pantalla:* La respuesta sale sola del móvil de Dani.
 
-Raúl no va a llamar mañana a las diez: estará en una reunión. Tampoco a las doce: estará en otra. Y a las ocho de la tarde se le habrá olvidado otra vez.
+**Paso 2.** Mira los mensajes en cada pausa entre clientes. No esperes al final del día.
+*En pantalla:* Dani mira el móvil al cambiar la capa.
 
-Por suerte, Raúl se acuerda. Por desgracia, se acuerda cuando nadie coge el teléfono.
+**Paso 3.** Para dudas de precio o de horario, ten respuestas guardadas y mándalas con un toque.
+*En pantalla:* Lista de respuestas rápidas en la pantalla.
 
-Reservar solo por teléfono es como tener una tienda que solo abre cuando tus clientes están trabajando.
+**Resultado.** El cliente recibe tu enlace en segundos y reserva antes de que contesten las otras dos.
+*En pantalla:* Carrera de sobres; el de Dani llega primero con un banderín.
 
-Ramón pone la reserva online. Elige qué servicios ofrece, en qué horas y cuánto margen deja entre citas. Su agenda sigue abierta aunque la persiana esté bajada.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Esa misma noche, a las once y diez, entra la primera reserva. Es de Raúl.
+<a id="24"></a>
 
-Ramón no se entera hasta la mañana. Estaba dormido. Que es justo donde tiene que estar a esa hora.
+## 24. Da las gracias a quien te recomienda
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~33 s (82 palabras)
 
-### Visuales
+**Gancho.** ¿Quién te ha traído más clientes este año? Seguramente no se lo has agradecido.
+*En pantalla:* Paco en la sala de espera, rodeado de clientes que le señalan; Álvaro corta sin fijarse. Texto: «Tu mejor anuncio tiene nombre». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Reloj de las 23:00; Raúl en la cama iluminado por el móvil → barbería con la persiana bajada y un teléfono que suena en la oscuridad → la agenda brilla tras la persiana y se rellena una casilla; Ramón ronca en su casa.
+**Zona de bloqueo.** Ese cliente es tu mejor anuncio, y gratis. Para encontrarlo solo necesitas una pregunta.
+*En pantalla:* Álvaro levanta la vista y ve a Paco.
 
-## 23. El mensaje que contestó otra barbería
+**Paso 1.** A cada cliente nuevo pregúntale: «¿Cómo nos has conocido?». Y apúntalo.
+*En pantalla:* Un cliente nuevo responde: «Me lo dijo Paco».
 
-**Consejo:** dejar una respuesta automática que agradezca el mensaje y envíe el enlace para reservar.
+**Paso 2.** Cuando la respuesta sea un nombre, dale las gracias a esa persona en su próxima visita.
+*En pantalla:* Álvaro estrecha la mano de Paco.
 
-### Locución
+**Paso 3.** Acompáñalo de un detalle pequeño: un lavado o un producto.
+*En pantalla:* Paco recibe un lavado con masaje.
 
-Marcos escribe a tres barberías a la vez: «¿Tenéis hueco el viernes?». La primera que conteste se lleva la cita.
+**Resultado.** El que recomienda se siente valorado. Y sigue recomendando.
+*En pantalla:* Paco sale y escribe a su cuñado.
 
-Dani lo lee entre dos cortes, pero tiene las manos ocupadas. «Luego contesto». Luego llega otro cliente. Luego la comida. A las cinco, contesta.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Marcos ya tiene cita en otro sitio. Desde hace tres horas.
+<a id="25"></a>
 
-Por suerte, Dani contestó. Por desgracia, llegó tercero a una carrera de uno.
+## 25. Ten una lista de espera
 
-Un mensaje sin responder es como un cliente esperando en la puerta mientras tú sigues cortando sin mirarle.
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #1) · **Duración:** ~42 s (105 palabras)
 
-Dani prepara una respuesta automática que agradece el mensaje y envía el enlace para elegir hora. Y revisa los mensajes en cada pausa entre clientes.
+**Gancho.** Una cancelación de última hora se puede llenar en minutos. Con una lista.
+*En pantalla:* El hueco de las cinco en la agenda de Leo se pone rojo y, segundos después, verde con el nombre de Iván. Texto: «Hueco lleno en minutos». *Audio:* efecto de «ding» al ponerse verde.
 
-El viernes siguiente, otro cliente escribe a tres barberías. Recibe el enlace en segundos y reserva con Dani.
+**Zona de bloqueo.** Sin lista, ese hueco se pierde. Con ella, avisas al primero que quería esa hora.
+*En pantalla:* Iván, en el gimnasio, lee un mensaje y sale corriendo.
 
-Las otras dos todavía están pensando qué contestar.
+**Paso 1.** Cuando un cliente quiere una hora que ya está ocupada, apúntale en la lista con su teléfono y su hora preferida.
+*En pantalla:* Leo apunta a Iván en la lista.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Cuando alguien cancele, avisa al primero de la lista con un mensaje corto: «Se ha liberado hoy a las once. ¿Te lo guardo?».
+*En pantalla:* El móvil de Iván vibra.
 
-### Visuales
+**Paso 3.** Si no contesta en unos minutos, pasa al siguiente.
+*En pantalla:* La flecha baja al siguiente nombre.
 
-Tres sobres despegan del móvil de Marcos como cohetes → Dani con la máquina en la mano y el móvil vibrando en la encimera → carrera de sobres de vuelta; el de Dani llega primero con un banderín.
+**Resultado.** Ese hueco ya no se pierde. Y el cliente que tenía prisa consigue su corte antes.
+*En pantalla:* Iván entra corriendo con la bolsa de deporte: «¡Voy!».
 
-## 24. El cliente que traía clientes
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** preguntar a cada cliente nuevo cómo te conoció y agradecérselo a quien le recomendó.
+<a id="26"></a>
 
-### Locución
+## 26. Aliarte con el negocio de al lado
 
-Paco ha mandado cinco amigos a la barbería de Álvaro este año. Álvaro no lo sabe.
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #9) · **Duración:** ~44 s (111 palabras)
 
-Los amigos de Paco llegan, se cortan y se van. Nadie pregunta quién les ha recomendado. Paco nunca recibe ni las gracias. Y un día, sin decir nada, deja de recomendar.
+**Gancho.** Mira lo que pasa cuando juntas tu barbería con el gimnasio de al lado.
+*En pantalla:* Zoom out desde la puerta de Dani hasta el gimnasio de al lado; Iván sale del gimnasio con la bolsa. Texto: «Barbería + gimnasio». *Audio:* entrada limpia de música, por debajo de la voz.
 
-Por suerte, Paco sigue viniendo. Por desgracia, ya no viene acompañado.
+**Zona de bloqueo.** Los mismos clientes pasan por las dos puertas. Un acuerdo sencillo te los trae sin pagar un anuncio.
+*En pantalla:* Iván mira el escaparate de Dani.
 
-Un cliente que recomienda es como un vecino que te riega las plantas: si nunca le das las gracias, un día dejará de hacerlo.
+**Paso 1.** Busca un negocio cercano con tus mismos clientes: un gimnasio, una tienda de ropa o un bar de la zona.
+*En pantalla:* Tres fachadas con un mismo tipo de cliente entrando.
 
-Álvaro empieza a preguntar a cada cliente nuevo: «¿Cómo nos conociste?». Cuando la respuesta es un nombre, se lo agradece a ese cliente en persona y le regala algo pequeño en su próxima visita: un lavado o un producto.
+**Paso 2.** Propón un intercambio: tú dejas tarjetas con tu enlace de reserva en su mostrador y recomiendas su negocio a tus clientes.
+*En pantalla:* Tarjetas de Dani en el mostrador del gimnasio.
 
-Paco recibe su primer lavado con masaje. Al salir, le escribe a su cuñado.
+**Paso 3.** Ofrece un detalle a sus clientes en su primera visita, para que tengan un motivo para probar.
+*En pantalla:* Tarjeta con «Socio del gimnasio: lavado de regalo».
 
-Ahora Álvaro sabe quién le trae clientes. Y el cuñado de Paco habla todavía más que Paco.
+**Resultado.** Te llegan clientes que pasaban por delante cada día y nunca habían entrado.
+*En pantalla:* Iván coge una tarjeta al salir de la ducha y reserva.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="27"></a>
 
-Paco con una regadera llenando de clientes las macetas de la barbería → las macetas se secan cuando Paco se va cabizbajo → Álvaro le da las gracias; aparecen brotes nuevos y entra el cuñado charlando.
+## 27. Publica tus huecos libres
 
-## 25. La lista de los que querían antes
+**Objetivo:** más reservas · **Gancho:** Contraintuitivo (`hooks-video-corto` #28) · **Duración:** ~34 s (85 palabras)
 
-**Consejo:** apuntar a los clientes que querían una hora antes y avisarles cuando alguien cancela.
+**Gancho.** Tus clientes creen que estás siempre lleno. Por eso no te piden cita.
+*En pantalla:* Rober mira de lejos la barbería de Moha y niega con la cabeza; dentro, dos sillones vacíos. Texto: «Parece lleno. No lo está». *Audio:* medio segundo de silencio seco tras la frase.
 
-### Locución
+**Zona de bloqueo.** Tu agenda tiene huecos que nadie ve. Enseñarlos cada tarde te lleva un minuto.
+*En pantalla:* Moha mira su agenda con huecos libres.
 
-El viernes a las once, una cancelación le deja a Leo una hora libre. A esa misma hora, Iván busca una cita urgente porque tiene una cena.
+**Paso 1.** Cada tarde, mira los huecos libres del día siguiente.
+*En pantalla:* Agenda con cuatro casillas iluminadas.
 
-Ninguno de los dos sabe que el otro existe.
+**Paso 2.** Publícalos en tus historias o en tu estado: «Mañana tengo hueco a las cuatro y a las seis».
+*En pantalla:* La historia de Moha con dos horas destacadas.
 
-Leo mira el hueco y piensa a quién llamar. No se acuerda de nadie. Iván se resigna a ir a la cena con el pelo como está.
+**Paso 3.** Pon el enlace para reservar en la misma publicación.
+*En pantalla:* Una pegatina de enlace sobre la historia.
 
-Por suerte, había un cliente para el hueco. Por desgracia, estaban a dos calles sin saberlo.
+**Resultado.** Los huecos que nadie veía se llenan, porque ahora tus clientes saben que existen.
+*En pantalla:* Kofi reserva el de las cuatro en el descanso del reparto; Rober, el de las seis.
 
-Una lista de espera es como el banquillo de un equipo: cuando alguien se lesiona, ya sabes quién sale al campo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo empieza a apuntar a los clientes que querían una hora antes de la que les dio. Cuando alguien cancela, avisa al primero de la lista.
+<a id="28"></a>
 
-El viernes siguiente, Iván recibe el aviso. Contesta en un minuto: «¡Voy!».
+## 28. Llega primero a los nuevos del barrio
 
-El hueco no se pierde. Iván llega a la cena recién cortado. Eso sí, todavía con la ropa de entrenar.
+**Objetivo:** más reservas · **Gancho:** Identidad y POV (`hooks-video-corto` #31) · **Duración:** ~42 s (106 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Si tu barbería está cerca de una universidad, septiembre es tu mes.
+*En pantalla:* Pablo llega con la maleta a una residencia; al lado, la barbería de Álvaro. Texto: «Septiembre: llegan los nuevos». *Audio:* efecto de ruedas de maleta sobre la acera.
 
-### Visuales
+**Zona de bloqueo.** El que acaba de llegar elige barbería una vez y suele quedarse. Si llegas tú primero, es la tuya.
+*En pantalla:* Pablo mira a su alrededor buscando dónde cortarse.
 
-Sillón vacío con un foco encima a las 11:00 → Iván a dos calles mirando su reflejo en un escaparate → banquillo con jugadores-clientes; Leo señala a Iván, que sale corriendo al campo-barbería.
+**Paso 1.** La última semana de agosto, deja tarjetas donde van los nuevos: residencias, copisterías y la tienda del barrio.
+*En pantalla:* Tarjetas que vuelan hacia la residencia.
 
-## 26. El gimnasio de al lado
+**Paso 2.** Ofrece un detalle en la primera visita al enseñar el carné de estudiante.
+*En pantalla:* Carné de estudiante junto a la tarjeta.
 
-**Consejo:** aliarte con un negocio vecino que tiene tu mismo público.
+**Paso 3.** Pon en la tarjeta el enlace para reservar. Así lo hace desde el móvil, sin buscarte.
+*En pantalla:* Código en la tarjeta escaneado por Pablo.
 
-### Locución
+**Resultado.** Llegas antes que el resto. Y quien prueba y le gusta, ya no busca otra barbería en todo el curso.
+*En pantalla:* Pablo trae a todo su piso a la barbería de Álvaro.
 
-Cada mañana pasan cientos de hombres por delante de la barbería de Dani. Ninguno entra. Todos van al gimnasio de al lado.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Iván sale de entrenar con el pelo pegado y piensa que ya se cortará «algún día». Dani le ve pasar cada mañana desde detrás del cristal.
+<a id="29"></a>
 
-Por suerte, los clientes están a cinco metros. Por desgracia, van en la otra dirección.
+## 29. Llena diciembre en noviembre
 
-Dos negocios vecinos que no se hablan son como dos mitades de un puente: cada una se queda mirando el río.
+**Objetivo:** más reservas · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~40 s (101 palabras)
 
-Dani habla con el dueño del gimnasio. Acuerdan un detalle para los socios en su primera visita a la barbería, y Dani deja en el mostrador del gimnasio tarjetas con su enlace de reserva. A cambio, recomienda el gimnasio a sus clientes.
+**Gancho.** Si esperas a diciembre para llenar diciembre, ya vas tarde.
+*En pantalla:* El calendario de diciembre de Don Ramón: los primeros días vacíos y los últimos desbordados de nombres. Texto: «Diciembre: vacío y luego desbordado». *Audio:* efecto de golpe seco al desbordarse los últimos días.
 
-Iván coge una tarjeta al salir de la ducha. Esa misma tarde, reserva.
+**Zona de bloqueo.** La primera semana te faltan clientes y la última te sobran. Se reparte avisando en noviembre.
+*En pantalla:* Don Ramón pasa la hoja del calendario hacia atrás, a noviembre.
 
-Dani no ha tenido que salir a buscar a nadie. Aunque ahora Iván le cuenta sus marcas de press de banca. Todas.
+**Paso 1.** En noviembre, avisa a tus clientes: «Diciembre se llena. Reserva ya tu corte para las fiestas».
+*En pantalla:* Aviso en el espejo y en un mensaje.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Propón dos citas: un corte a principios de mes y un repaso justo antes de las cenas.
+*En pantalla:* Dos marcas en el calendario de diciembre.
 
-### Visuales
+**Paso 3.** Deja huecos cortos de repaso los días 22 y 23, que es cuando todo el mundo los pide.
+*En pantalla:* Casillas pequeñas los días 22 y 23.
 
-Calle con una marea de deportistas que pasa de largo → dos medios puentes que no se tocan sobre un río → los puentes se unen con un apretón de manos; Iván cruza con su tarjeta y una toalla al hombro.
+**Resultado.** Diciembre se reparte entero. Y no tienes que decir que no a tus clientes de siempre.
+*En pantalla:* Don Ramón surfea la ola sobre una tabla con forma de peine.
 
-## 27. Los huecos que nadie veía
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** publicar cada tarde en historias y estados los huecos libres del día siguiente.
+<a id="30"></a>
 
-### Locución
+## 30. Recupera a los clientes que dejaron de venir
 
-El miércoles, la agenda de Moha tiene cuatro huecos libres. El miércoles por la noche, cuatro clientes suyos se quejan de que «nunca tiene sitio».
+**Objetivo:** más reservas · **Gancho:** Contraintuitivo (`hooks-video-corto` #25) · **Duración:** ~40 s (100 palabras)
 
-Desde fuera, la barbería parece siempre llena. Por eso nadie intenta reservar entre semana.
+**Gancho.** Todos te dicen que busques clientes nuevos. Antes, mira a los que dejaron de venir.
+*En pantalla:* Dani gira la agenda hacia cámara: una lista de nombres en gris, con Rober entre ellos. Texto: «Clientes que ya no vienen». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Por suerte, la barbería tiene fama de estar llena. Por desgracia, esa fama la está vaciando.
+**Zona de bloqueo.** Ya conocen tu trabajo. Recuperarlos puede costarte un solo mensaje.
+*En pantalla:* El nombre de Rober parpadea en la lista.
 
-Un hueco que nadie ve es como un asiento libre en un concierto: si nadie lo anuncia, la gente se queda fuera pensando que no hay entradas.
+**Paso 1.** Revisa quién lleva más de dos meses sin venir, solo entre los que aceptaron recibir avisos.
+*En pantalla:* Lista de nombres con fechas de la última visita.
 
-Cada tarde, Moha publica en sus historias y en su estado los huecos del día siguiente, con el enlace para reservar.
+**Paso 2.** Escribe uno a uno, con su nombre: «Hola, Rober, hace tiempo que no te veo. Esta semana tengo hueco si te viene bien».
+*En pantalla:* Dani escribe el mensaje.
 
-Kofi lo ve en el descanso del reparto. Reserva el de las cuatro. Rober, el de las seis.
+**Paso 3.** Sin descuentos agresivos ni presión. Solo que sepa que te acuerdas de él.
+*En pantalla:* La maceta de Rober se riega y florece.
 
-Ahora la barbería sí está llena. Y Moha tiene un problema nuevo: publicar cada tarde que ya no quedan huecos.
+**Resultado.** Esos clientes ya conocen tu trabajo. Recuperarlos es más rápido que convencer a uno nuevo.
+*En pantalla:* Rober entra por la puerta con su melena.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="31"></a>
 
-Agenda con cuatro huecos ocultos tras una cortina → sala de conciertos con butacas vacías y cola fuera → Moha descorre la cortina con el móvil; Kofi y Rober ocupan las butacas.
+## 31. Di en qué eres el mejor
 
-## 28. Septiembre y los estudiantes nuevos
+**Objetivo:** más reservas · **Gancho:** Contraintuitivo (`hooks-video-corto` #28) · **Duración:** ~42 s (104 palabras)
 
-**Consejo:** prepararte para cuando llegan vecinos nuevos al barrio, como los estudiantes al empezar el curso.
+**Gancho.** Cortar de todo no te hace más atractivo. Te hace igual que las demás.
+*En pantalla:* Cuatro fachadas iguales en la misma calle, todas con el cartel «Cortamos de todo». Texto: «Todas las barberías, iguales». *Audio:* efecto de clic al repetirse cada fachada.
 
-### Locución
+**Zona de bloqueo.** Cuando dices en qué eres el mejor, el que tiene ese pelo te busca a ti.
+*En pantalla:* El cartel de Moha cambia; Kofi se para delante.
 
-Cada septiembre llegan al barrio de Álvaro cientos de estudiantes nuevos. Ninguno sabe dónde cortarse el pelo.
+**Paso 1.** Piensa qué cortes te salen mejor y con cuáles disfrutas. Por ejemplo, rizos y texturas.
+*En pantalla:* Moha define unos rizos con mimo.
 
-Pablo es uno de ellos. Lleva el pelo del verano y una lista de cosas por hacer: matrícula, piso, supermercado... y barbería, la última.
+**Paso 2.** Dilo en todas partes: en el cartel, en tu perfil y en cada vídeo. «Especialista en rizos».
+*En pantalla:* El cartel cambia y aparece el rótulo.
 
-Álvaro espera a que lleguen solos. Para cuando Pablo se decide, su compañero de piso ya le ha llevado a otra.
+**Paso 3.** Sigue cortando de todo. Pero que se sepa por qué hay que venir a ti.
+*En pantalla:* Un cliente clásico sigue sentado en el sillón de al lado.
 
-Por suerte, los estudiantes necesitan barbero. Por desgracia, eligen el primero que encuentran.
+**Resultado.** El que tiene ese pelo te busca a ti y además trae a sus amigos con el mismo pelo.
+*En pantalla:* Una llave con forma de rizo abre la puerta; entran Kofi, su primo y dos compañeros.
 
-Un recién llegado es como alguien que prueba el primer bar de una ciudad nueva: si le gusta, ya no busca otro.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-La última semana de agosto, Álvaro deja tarjetas en la residencia y en la copistería, con un detalle para la primera visita presentando el carné de estudiante.
+<a id="32"></a>
 
-Pablo encuentra la tarjeta en la mesa del piso. Reserva esa misma tarde.
+## 32. Graba las preguntas que te hacen en el sillón
 
-Y a los dos meses, el que recomienda la barbería a todo el piso... es Pablo.
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~37 s (93 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Tus mejores ideas para vídeos te las dan tus clientes cada semana.
+*En pantalla:* Raúl hace una pregunta desde el sillón; el bocadillo de diálogo vuela hasta el móvil de Álvaro. Texto: «Tus clientes te dan los vídeos». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-### Visuales
+**Zona de bloqueo.** Son las preguntas que te hacen en el sillón. Cada una puede ser un vídeo que trae reservas.
+*En pantalla:* Los bocadillos de varias preguntas se apilan en el móvil.
 
-Maletas y cajas de mudanza llenando la calle → la lista de Pablo con «barbería» al final → tarjetas que vuelan hacia la residencia; Pablo guía a su piso entero hacia la puerta de Álvaro.
+**Paso 1.** Apunta durante una semana las preguntas que se repiten. Por ejemplo: «¿Qué corte me queda bien si tengo entradas?».
+*En pantalla:* Libreta con preguntas y rayitas de repetición.
 
-## 29. Diciembre lleno en noviembre
+**Paso 2.** Graba un vídeo corto por pregunta, con un cliente que te dé permiso.
+*En pantalla:* Álvaro explica con un cliente sentado.
 
-**Consejo:** avisar a los clientes antes de los picos de temporada y repartir las citas.
+**Paso 3.** Termina cada vídeo diciendo dónde reservar.
+*En pantalla:* El enlace de reserva aparece al final.
 
-### Locución
+**Resultado.** Quien tiene esa duda te encuentra, ve que sabes del tema y reserva desde el mismo vídeo.
+*En pantalla:* Raúl ve el vídeo en el autobús y reserva.
 
-El veintidós de diciembre, Don Ramón rechaza a quince clientes. El dos de diciembre tenía la agenda medio vacía.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Todos quieren ir guapos a la cena de empresa, a Nochebuena y a Nochevieja. Todos se acuerdan la misma semana. Y Ramón no puede cortar a dos a la vez.
+<a id="33"></a>
 
-Por suerte, Ramón tiene clientes de sobra. Por desgracia, todos caben en los mismos cinco días.
+## 33. Dale a tu cliente algo para recomendarte
 
-Un pico de demanda es como una ola: si la esperas, la surfeas; si te pilla de espaldas, te tira.
+**Objetivo:** más reservas · **Gancho:** Identidad y POV (`hooks-video-corto` #35) · **Duración:** ~35 s (88 palabras)
 
-En noviembre, Ramón avisa a sus clientes: «Diciembre se llena; reserva ya tu corte para las fiestas». Les propone cortarse a principios de mes y volver para un repaso justo antes de las cenas.
+**Gancho.** Tu cliente quiere recomendarte, pero no recuerda ni el nombre de tu barbería.
+*En pantalla:* En una cena, un amigo señala el corte de Javier; Javier se rasca la cabeza intentando recordar. Texto: «¿Cómo se llamaba?». *Audio:* medio segundo de silencio seco tras la frase.
 
-Paco reserva las dos citas de una vez. Javier, también.
+**Zona de bloqueo.** Pónselo fácil: con una tarjeta y una frase basta.
+*En pantalla:* Álvaro le da a Javier dos tarjetas.
 
-El veintidós, Ramón ya no rechaza a ningún cliente habitual. Eso sí, el dos de diciembre ya no le queda tiempo para el café.
+**Paso 1.** Haz tarjetas con tu nombre, tu dirección y un código para reservar.
+*En pantalla:* Tarjeta con el código de reserva.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Al cobrar, da dos: «Una para ti y otra por si alguien te pregunta dónde te cortas».
+*En pantalla:* Javier guarda las dos en la cartera.
 
-### Visuales
+**Paso 3.** Si quieres, añade un detalle para el amigo en su primera visita.
+*En pantalla:* La segunda tarjeta con «Primera visita: lavado de regalo».
 
-Ola gigante de clientes con gorros de Navidad que revuelca a Ramón → calendario de noviembre con un aviso en el espejo → Ramón surfea la ola sobre una tabla con forma de peine.
+**Resultado.** Cuando le pregunten por su corte, tu cliente no tiene que explicar nada. Solo saca la tarjeta.
+*En pantalla:* El amigo de Javier escanea la tarjeta y reserva.
 
-## 30. Los sesenta clientes dormidos
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** escribir con un mensaje personal a los clientes que llevan tiempo sin venir y aceptaron recibir avisos.
+<a id="34"></a>
 
-### Locución
+## 34. No cojas el teléfono mientras cortas
 
-En la agenda de Dani hay sesenta clientes que no vuelven desde el verano. Y Dani está buscando clientes nuevos.
+**Objetivo:** más reservas · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~43 s (107 palabras)
 
-Paga anuncios, cuelga carteles, reparte tarjetas. Mientras tanto, sesenta personas que ya conocen su trabajo ni se acuerdan de él.
+**Gancho.** Coger el teléfono en mitad de un degradado te hace perder dos clientes.
+*En pantalla:* Suena el teléfono, Dani suelta la máquina e Iván se queda con medio degradado. Texto: «Dos clientes perdidos». *Audio:* efecto de timbre de teléfono.
 
-Por suerte, esos clientes no se han enfadado. Por desgracia, tampoco se han acordado.
+**Zona de bloqueo.** Pierdes al que llama, porque no puedes atenderle bien, y al que está sentado, porque le dejas a medias.
+*En pantalla:* Iván mira la hora en el espejo.
 
-Un cliente dormido es como una planta sin regar: no está muerta; solo necesita agua.
+**Paso 1.** Graba un mensaje en el contestador: «Para reservar, entra en el enlace que te llega por mensaje», y envíale el enlace a quien llame.
+*En pantalla:* El teléfono suena y sale un sobre con el enlace.
 
-Dani revisa quién lleva más de dos meses sin venir entre los que aceptaron recibir avisos. Les escribe uno a uno, con su nombre: «Hola, Rober, hace tiempo que no te veo. Si quieres, esta semana tengo hueco». Sin descuentos agresivos. Sin presión.
+**Paso 2.** Pon ese mismo enlace en tus redes, en tu ficha de Google y en la puerta.
+*En pantalla:* El enlace en tres sitios.
 
-Rober contesta: «Me estoy dejando melena, pero necesito sanear las puntas». Reserva.
+**Paso 3.** Deja el teléfono para urgencias y devuelve las llamadas entre clientes.
+*En pantalla:* Dani devuelve una llamada con las manos libres.
 
-Al final de la semana, la agenda de Dani está llena. Y los carteles siguen en el cajón.
+**Resultado.** El que llama reserva solo, cuando quiere. Y el que está sentado tiene tu atención entera.
+*En pantalla:* El degradado de Iván se completa en una pasada limpia.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="35"></a>
 
-Invernadero de macetas mustias con la cara de clientes → Dani reparte folletos por la calle sin mirar atrás → riega las macetas con el móvil; la de Rober florece con una melena.
+## 35. Anuncia en la puerta los huecos de hoy
 
-## 31. El barbero de los rizos
+**Objetivo:** más reservas · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~36 s (89 palabras)
 
-**Consejo:** decir claramente en qué eres especialista para que te busquen por ello.
+**Gancho.** Cada día pasan por tu puerta hombres que necesitan un corte y no entran.
+*En pantalla:* Sergio pasa por delante de la barbería de Leo, se toca el pelo, duda y sigue andando. Texto: «Pasan y no entran». *Audio:* efecto de pasos que se alejan.
 
-### Locución
+**Zona de bloqueo.** No entran porque creen que estás lleno. Una pizarra en la puerta lo arregla.
+*En pantalla:* Leo, dentro, con el sillón libre.
 
-Moha corta de todo: degradados, clásicos, rizos, tupés. Y nadie le busca por nada en concreto.
+**Paso 1.** Cuelga una pizarra en la puerta, a la altura de los ojos.
+*En pantalla:* Leo cuelga la pizarra.
 
-En sus redes hay de todo un poco. Kofi pasa por delante y piensa que será una barbería más. Sigue buscando a alguien que entienda su pelo afro.
+**Paso 2.** Cada mañana, escribe los huecos libres: «Hoy, a las cinco y a las siete y media».
+*En pantalla:* Letras de tiza que se escriben solas.
 
-Por suerte, Moha sabe hacer de todo. Por desgracia, eso no lo diferencia de nadie.
+**Paso 3.** Debajo, un código para reservar. Y bórralos en cuanto se ocupen.
+*En pantalla:* Leo tacha «a las cinco».
 
-Un especialista es como una llave de la medida exacta: no abre todas las puertas, pero la suya la abre siempre.
+**Resultado.** El que pasa y necesita un corte ve que hoy hay sitio y entra.
+*En pantalla:* Sergio se detiene en seco y entra.
 
-Moha decide contarlo: lo suyo son los rizos y las texturas. Lo pone en el cartel, en su perfil y en cada vídeo. Sigue cortando de todo, pero ahora se sabe por qué ir a él.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Kofi lo ve y reserva al momento. Al mes trae a su primo y a dos compañeros del reparto.
+<a id="36"></a>
 
-Moha ya no compite con todas las barberías del barrio. Ahora tiene lista de espera de rizos.
+## 36. Crea un corte exprés para la hora de comer
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** más reservas · **Gancho:** Identidad y POV (`hooks-video-corto` #31) · **Duración:** ~35 s (88 palabras)
 
-### Visuales
+**Gancho.** Si tienes oficinas cerca, hay clientes que no vienen porque solo tienen una hora.
+*En pantalla:* Raúl gira su reloj de pulsera hacia cámara: de dos a tres, con su oficina detrás. Texto: «Una hora para comer». *Audio:* efecto de tic de reloj.
 
-Llavero gigante con cien llaves que no abren nada → Kofi frente a muchas puertas iguales → una llave con forma de rizo abre la puerta de Moha; entran Kofi, su primo y dos repartidores.
+**Zona de bloqueo.** Si le das un corte que quepa en esa hora, tu mediodía vacío se llena.
+*En pantalla:* Raúl mira hacia la calle donde está la barbería.
 
-## 32. La pregunta que repetían todos
+**Paso 1.** Crea un corte exprés de treinta minutos, sin lavado, solo a mediodía.
+*En pantalla:* Línea nueva en la carta: «Exprés de mediodía».
 
-**Consejo:** convertir las preguntas frecuentes de los clientes en vídeos cortos.
+**Paso 2.** Solo con cita y sin esperas. Esa es la clave: que salga a la hora exacta.
+*En pantalla:* Raúl entra a las dos en punto.
 
-### Locución
+**Paso 3.** Deja tarjetas en las oficinas de tu calle.
+*En pantalla:* Tarjetas en un mostrador de oficina.
 
-Cada semana, cinco clientes le hacen a Álvaro la misma pregunta: «¿Qué corte me queda bien si tengo entradas?».
+**Resultado.** Tu mediodía, que estaba vacío, se llena de gente que antes no tenía cuándo venir.
+*En pantalla:* Raúl vuelve a la oficina a las dos y media, cortado y con un bocadillo.
 
-Álvaro la responde en el sillón, con paciencia, cinco veces. Mientras tanto, en sus redes publica fotos del local vacío.
-
-Por suerte, Álvaro sabe la respuesta. Por desgracia, solo la oyen los que ya están sentados.
-
-Una pregunta que se repite es como un camino marcado en el césped: te dice por dónde quiere pasar la gente.
-
-Álvaro graba un vídeo corto respondiendo a esa pregunta, con un cliente que le da permiso. Luego otro sobre cómo peinar un remolino. Luego otro sobre cada cuánto cortarse.
-
-Raúl encuentra el de las entradas en el autobús. Se siente identificado y reserva desde el mismo vídeo.
-
-Álvaro ya tiene ideas para un año entero. Y en el sillón sigue oyendo la pregunta... aunque ahora empieza así: «Vi tu vídeo».
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Cinco bocadillos idénticos con un signo de interrogación sobre el sillón → césped con un sendero marcado por pisadas → Álvaro graba con el móvil en un trípode; Raúl en el autobús señala la pantalla.
-
-## 33. La boda de cinco cabezas
-
-**Consejo:** crear un paquete para grupos y bodas, con horario cerrado y precio cerrado.
-
-### Locución
-
-Marcos se casa el sábado y tiene que coordinar cinco cortes: el suyo, el de su padre, el de su hermano y los de dos amigos.
-
-Llama a la barbería de Dani: «A las diez puedo uno; a las doce, otro; el resto ya veremos». Marcos pasa la semana haciendo de secretario entre su familia y la agenda.
-
-Por suerte, todos quieren ir guapos. Por desgracia, cada uno puede a una hora distinta.
-
-Organizar un grupo sin un plan es como quedar a cenar con cinco amigos por mensajes sueltos: nunca coincidís.
-
-Dani crea un paquete para novios: la mañana reservada para el grupo, un precio cerrado, un orden de cortes y el novio el último, para llegar perfecto.
-
-Marcos solo envía un mensaje. El sábado, a las nueve, entran los cinco.
-
-Marcos llega al altar sin estrés. Su hermano, un poco molesto: él también quería ser el último.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Marcos con cinco teléfonos en las manos y un traje a medio poner → caos de flechas en un calendario → fila ordenada de cinco cabezas en los sillones; Marcos sale de último, con una flor en la solapa.
-
-## 34. El teléfono en mitad del degradado
-
-**Consejo:** dejar de gestionar reservas por teléfono mientras cortas y dar a los clientes una forma de reservar solos.
-
-### Locución
-
-Dani tiene la máquina a mitad de un degradado cuando suena el teléfono. Por tercera vez.
-
-Contesta sujetándolo con el hombro. Iván espera con media cabeza hecha. La persona del teléfono no sabe qué día le viene bien. Dani apunta en un papel con la mano libre. Iván mira el reloj.
-
-Al final, el que llama no reserva. Y el que está sentado se va con prisas.
-
-Por suerte, el teléfono no para. Por desgracia, el degradado sí.
-
-Atender reservas mientras cortas es como cocinar mientras haces de camarero: algo se acaba quemando.
-
-Dani deja un mensaje en el contestador y en sus redes con el enlace de reserva. El teléfono queda para lo urgente. Los clientes eligen su hora cuando quieren.
-
-El siguiente degradado sale perfecto. Y en silencio.
-
-Iván ya no espera con media cabeza. Dani echa de menos el sonido del teléfono. Durante dos días.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Dani con el teléfono en el hombro, un papel en la mano y la máquina en la otra → cocina en llamas con un camarero-barbero corriendo → el teléfono duerme en un cajón; el degradado se completa en una pasada limpia.
-
-## 35. La pizarra de la puerta
-
-**Consejo:** anunciar en la puerta los huecos libres del día.
-
-### Locución
-
-A las cinco, Leo tiene un hueco libre. A las cinco menos diez pasan por su puerta tres hombres que necesitan un corte.
-
-Ninguno entra. Desde fuera, la barbería parece llena y piensan que hay que reservar con días.
-
-Por suerte, había sitio. Por desgracia, solo lo sabía Leo.
-
-Un hueco libre que no se anuncia es como un taxi libre con la luz apagada: pasas por delante sin pararlo.
-
-Leo cuelga una pizarra en la puerta y la actualiza cada mañana: «Hoy, huecos a las 17:00 y a las 19:30». Debajo, un código para reservar.
-
-Sergio la ve a las cinco menos diez. Entra.
-
-El hueco de las cinco ya tiene dueño. Y Leo tiene una tarea nueva: acordarse de borrar la pizarra.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Tres peatones pasan ante la puerta como taxis con la luz apagada → Leo mira el reloj desde dentro → pizarra con letras de tiza que se escriben solas; Sergio se detiene en seco y entra.
-
-## 36. La hora de comer de la oficina
-
-**Consejo:** crear un corte exprés para el mediodía y darlo a conocer en las oficinas cercanas.
-
-### Locución
-
-Raúl tiene una hora para comer. La barbería de Álvaro está a cinco minutos de su oficina. Pero el corte dura cuarenta y cinco minutos, sin contar la espera.
-
-Raúl hace la cuenta: o come, o se corta. Siempre gana la comida.
-
-Por suerte, Raúl tiene hambre. Por desgracia para Álvaro, mucha.
-
-Una franja exprés es como el menú del día: sabes que entras, comes y vuelves a tiempo.
-
-Álvaro crea un corte exprés para el mediodía: con hora exacta, sin espera y treinta minutos justos, sin lavado. Deja tarjetas en las oficinas de la calle.
-
-Raúl reserva a las dos. A las dos y media vuelve a la oficina con el corte hecho y un bocadillo en la mano.
-
-El mediodía de Álvaro ya no está vacío. Y Raúl se ha quedado sin excusa para el pelo de los lunes.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Reloj de oficina dividido en dos mitades: plato o tijeras → Raúl elige el plato con resignación → reloj de cocina de 30 minutos que suena; Raúl corre a la oficina con bocadillo y corte nuevo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
 <a id="bloque-3"></a>
 
 # Bloque 3 · Tener menos cancelaciones
 
-## 37. El olvido de Javier
+<a id="37"></a>
 
-**Consejo:** enviar un recordatorio el día antes con la hora y una forma fácil de confirmar o cambiar.
+## 37. Manda un recordatorio el día antes
 
-### Locución
+**Objetivo:** menos cancelaciones · **Gancho:** Contraintuitivo (`hooks-video-corto` #28) · **Duración:** ~39 s (98 palabras)
 
-Javier no es un mal cliente. Es un cliente con tres reuniones, dos viajes y una cita en la barbería que se le ha borrado de la cabeza.
+**Gancho.** Muchos plantones no son mala fe. Son olvidos.
+*En pantalla:* Javier, en una reunión, mira el reloj y se da una palmada en la frente; en la barbería, un sillón vacío. Texto: «No es mala fe: es olvido». *Audio:* efecto de palmada en la frente.
 
-A las diez, el sillón de Don Ramón está vacío. A las diez y cuarto, también. Javier se acuerda a las doce, en un aeropuerto. Y le da tanta vergüenza que tarda dos meses en volver.
+**Zona de bloqueo.** Y un olvido se arregla con un mensaje. Pero tiene que ser este mensaje, a esta hora.
+*En pantalla:* Al móvil de Javier llega un mensaje.
 
-Por suerte, Javier no lo hizo a propósito. Por desgracia, el sillón vacío cuesta lo mismo.
+**Paso 1.** Envíalo el día antes, no una semana antes ni una hora antes.
+*En pantalla:* Calendario con la víspera marcada.
 
-Una cita sin recordatorio es como un táper al fondo de la nevera: nadie lo olvida queriendo, pero se olvida igual.
+**Paso 2.** Con lo justo: día, hora, servicio y dirección.
+*En pantalla:* Mensaje: «Mañana, martes, a las 10:00. Corte. Calle…».
 
-Ramón activa un recordatorio el día antes, con la hora y un botón para confirmar o cambiar la cita.
+**Paso 3.** Con un botón para confirmar y otro para cambiar la cita. Si no puede venir, que te lo diga con un toque.
+*En pantalla:* Dos botones: «Confirmo» y «Cambiar».
 
-Javier lo recibe en el taxi. Ve que no llega y cambia la cita al jueves. Con un toque.
+**Resultado.** El que se había olvidado se acuerda. Y el que no puede venir te avisa a tiempo para dar el hueco a otro.
+*En pantalla:* Javier, en un taxi, mueve la cita al jueves; el hueco del martes lo ocupa otro cliente.
 
-El hueco del martes lo ocupa otro cliente. Y Javier se ha quedado sin excusas.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="38"></a>
 
-### Visuales
+## 38. Explica tu norma de cancelación
 
-Cabeza de Javier como una agenda de la que salen volando hojas → táper perdido al fondo de una nevera enorme → Javier en el taxi; el móvil vibra y la cita salta al jueves como una ficha.
+**Objetivo:** menos cancelaciones · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~33 s (83 palabras)
 
-## 38. La norma que solo conocía Álvaro
+**Gancho.** ¿Tus clientes saben con cuánto tiempo tienen que avisar si no pueden venir?
+*En pantalla:* Pablo, con el móvil en la mano, duda delante de la barbería; en la puerta no hay ninguna norma escrita. Texto: «¿Cuándo hay que avisar?». *Audio:* medio segundo de silencio seco tras la frase.
 
-**Consejo:** escribir la política de cancelación en una línea y mostrarla al reservar, en el recordatorio y en el mostrador.
+**Zona de bloqueo.** Si no se lo has dicho, no lo saben. Basta con una línea, puesta en tres sitios.
+*En pantalla:* Álvaro escribe una línea en una tarjeta.
 
-### Locución
+**Paso 1.** La línea: «Si no puedes venir, avísanos con veinticuatro horas para dar tu hueco a otro».
+*En pantalla:* La frase sobre el espejo.
 
-Álvaro tiene una norma de cancelación muy clara. Tan clara que solo la conoce él.
+**Paso 2.** Que la vea al reservar.
+*En pantalla:* La frase en la pantalla de reserva.
 
-Cuando Pablo cancela una hora antes, Álvaro se enfada. Pablo no entiende por qué: nadie le dijo que hubiera un plazo. La siguiente vez, Pablo no cancela. Simplemente no va, para no discutir.
+**Paso 3.** Que la vea en el recordatorio y en el mostrador.
+*En pantalla:* La frase en el mensaje y en un cartelito junto a la caja.
 
-Por suerte, la norma existe. Por desgracia, vive en la cabeza de Álvaro.
+**Resultado.** Una norma que se conoce se respeta. Y tú ya no tienes que enfadarte.
+*En pantalla:* Pablo avisa el día antes; su hueco lo ocupa otro cliente.
 
-Una norma que no se cuenta es como una señal de tráfico tapada por un árbol: no puedes pedir que la respeten.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Álvaro la escribe en una línea: «Si no puedes venir, avísanos con veinticuatro horas para dar tu hueco a otro». La pone al reservar, en el recordatorio y en el mostrador.
+<a id="39"></a>
 
-Pablo la lee. La siguiente vez que no puede ir, avisa el día antes.
+## 39. Pide una señal en los servicios largos
 
-Su hueco le sirve a otro cliente. Y Álvaro ya no tiene motivo para enfadarse. Casi lo echa de menos.
+**Objetivo:** menos cancelaciones · **Gancho:** Prueba y comparación (`hooks-video-corto` #46) · **Duración:** ~41 s (102 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Un plantón en un corte te cuesta media hora. En una decoloración, la tarde.
+*En pantalla:* Pantalla partida: un reloj de media hora frente a un reloj de toda la tarde, con el producto preparado secándose. Texto: «Media hora vs. toda la tarde». *Audio:* efecto de golpe seco al partirse la pantalla.
 
-### Visuales
+**Zona de bloqueo.** Por eso los servicios largos se reservan con señal. Y bien explicada, el cliente lo entiende.
+*En pantalla:* Moha tira el producto preparado; Rober no ha venido.
 
-Álvaro con un bocadillo de pensamiento que contiene la norma, invisible para Pablo → señal de tráfico tapada por ramas → la norma aparece en el móvil, en el recordatorio y en el mostrador; Pablo asiente.
+**Paso 1.** Decide qué servicios la necesitan: los de más de una hora o los que te obligan a preparar producto.
+*En pantalla:* Carta con dos servicios marcados.
 
-## 39. Las dos horas del platino vacío
+**Paso 2.** Pide una parte del precio al reservar y descuéntala del total el día del servicio.
+*En pantalla:* Ticket con la señal restada.
 
-**Consejo:** pedir una señal al reservar los servicios largos y descontarla del precio final.
+**Paso 3.** Explica qué pasa si avisa con tiempo: se mueve la cita y la señal se mantiene.
+*En pantalla:* La reserva salta a otro día con la moneda encima.
 
-### Locución
+**Resultado.** El cliente que paga señal viene. Y si no puede, te avisa con tiempo.
+*En pantalla:* Rober con el pelo platino brillando bajo el foco del sillón de Moha.
 
-Rober reserva dos horas para decolorarse el pelo a platino. Moha compra el producto, aparta la tarde y rechaza a tres clientes. Rober no aparece.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Dos horas de sillón vacío. Producto preparado. Tres clientes que se fueron a otra barbería.
+<a id="40"></a>
 
-Por suerte, Rober está bien: se le alargó la noche de concierto. Por desgracia, eso no paga la tarde.
+## 40. Ponles fácil cancelar
 
-Una cita larga sin señal es como reservar una mesa para veinte sin dejar nada: si no viene nadie, pierdes la noche entera.
+**Objetivo:** menos cancelaciones · **Gancho:** Contraintuitivo (`hooks-video-corto` #21) · **Duración:** ~30 s (75 palabras)
 
-Moha empieza a pedir una señal al reservar los servicios largos, que se descuenta del precio final. Si el cliente avisa con tiempo, la cita se mueve sin perder la señal.
+**Gancho.** Ponerle fácil al cliente cancelar te quita plantones.
+*En pantalla:* Sergio gira el móvil hacia cámara: un botón grande que dice «Cambiar cita». Texto: «Fácil cancelar, menos plantones». *Audio:* efecto de clic del botón.
 
-Rober paga la señal la siguiente vez. Esa noche también hay concierto. Pero esta vez vuelve pronto a casa.
+**Zona de bloqueo.** Si para cancelar hay que llamarte, da apuro. El cliente no llama y no va.
+*En pantalla:* Sergio aparta el teléfono, incómodo, sin llamar.
 
-Y a las cinco en punto, está sentado en el sillón de Moha.
+**Paso 1.** Pon en la confirmación un enlace para cancelar o cambiar la cita en dos toques, sin llamar.
+*En pantalla:* Dos toques en la pantalla.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Así te enteras horas antes, no cuando el sillón ya está vacío.
+*En pantalla:* El hueco liberado vuela hacia la lista de espera.
 
-### Visuales
+**Resultado.** No cancelan más. Avisan antes. Y un hueco avisado se puede llenar; un plantón, no.
+*En pantalla:* Dani ocupa el hueco con otro cliente.
 
-Sillón vacío bajo un reloj que gira dos horas a toda velocidad → mesa para veinte con velas que se apagan → Rober sale del concierto mirando el reloj; al día siguiente, el pelo platino brilla bajo el foco.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 40. Más fácil cancelar, menos plantones
+<a id="41"></a>
 
-**Consejo:** permitir cancelar o cambiar la cita en dos toques, sin llamar ni dar explicaciones.
+## 41. Pide que confirmen la cita
 
-### Locución
+**Objetivo:** menos cancelaciones · **Gancho:** Prueba y comparación (`hooks-video-corto` #46) · **Duración:** ~42 s (104 palabras)
 
-Para cancelar una cita con Dani hay que llamarle. Por eso nadie cancela. Simplemente, no van.
+**Gancho.** Una cita reservada no es una cita confirmada. Y la diferencia se nota.
+*En pantalla:* La agenda de Leo con citas grises que, una a una, se vuelven verdes. Texto: «Reservada ≠ confirmada». *Audio:* efecto de «ding» por cada cita que se pone verde.
 
-Sergio sabe que no llegará. Pero llamar le da apuro: tendrá que dar explicaciones, igual Dani no lo coge... Al final, no llama. Y Dani le espera.
+**Zona de bloqueo.** La confirmada casi siempre se cumple. Pasar de una a otra cuesta un mensaje la víspera.
+*En pantalla:* Una cita sigue en gris.
 
-Por suerte, cancelar es difícil. Por desgracia, no presentarse es facilísimo.
+**Paso 1.** La víspera, pide que confirmen: «¿Nos vemos mañana a las cinco? Responde sí o no».
+*En pantalla:* Mensaje con dos respuestas posibles.
 
-Hacer difícil cancelar es como cerrar con llave la salida de emergencia: la gente no deja de irse; solo se va por la ventana.
+**Paso 2.** A quien no conteste, escríbele otra vez por la mañana.
+*En pantalla:* Segundo mensaje a primera hora.
 
-Dani pone en la confirmación un enlace para cancelar o cambiar la cita en dos toques, sin llamar y sin dar explicaciones.
+**Paso 3.** Si sigue sin responder y así lo dice tu norma, avisa de que el hueco puede pasar a la lista de espera.
+*En pantalla:* La ficha gris se acerca a la lista de espera.
 
-Esa semana recibe tres cancelaciones. Y ningún plantón. Las tres llegan con tiempo para dar el hueco a otro.
+**Resultado.** Sabes antes quién viene y quién no. Lo que está en la agenda es lo que entra por la puerta.
+*En pantalla:* Ocho fichas verdes; ocho clientes cruzan la puerta.
 
-Dani se entera antes. Y Sergio ya no tiene que inventarse ninguna excusa.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="42"></a>
 
-### Visuales
+## 42. Reconfirma las citas reservadas con meses de antelación
 
-Puerta de emergencia con un candado enorme; los clientes salen por la ventana → Sergio mirando el teléfono con sudor frío → dos toques en la pantalla; el hueco liberado vuela hacia otro cliente.
+**Objetivo:** menos cancelaciones · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~36 s (89 palabras)
 
-## 41. El sí que faltaba
+**Gancho.** Una cita reservada hace dos meses tiene muchas papeletas de fallar.
+*En pantalla:* Zoom out desde una cita en la agenda de Don Ramón hasta un calendario del que vuelan dos meses de hojas. Texto: «Reservada hace dos meses». *Audio:* efecto de hojas de calendario volando.
 
-**Consejo:** pedir confirmación la víspera y volver a escribir a quien no responde.
+**Zona de bloqueo.** En dos meses la vida de tu cliente cambia. Un mensaje extra lo soluciona.
+*En pantalla:* Paco, con maletas, mira el calendario.
 
-### Locución
+**Paso 1.** Para las citas reservadas con más de un mes de antelación, escribe una semana antes: «¿Sigue en pie tu cita del martes?».
+*En pantalla:* Mensaje enviado una semana antes.
 
-El martes, la agenda de Leo dice que tiene ocho clientes. El martes por la tarde, aparecen cinco.
+**Paso 2.** Si no puede, muévela en ese momento.
+*En pantalla:* Paco responde desde el pueblo: «¡Ni me acordaba! Pásamela a la semana siguiente».
 
-Los tres que faltan nunca dijeron que no. Tampoco dijeron que sí. Leo se entera a las seis, mirando la puerta.
+**Paso 3.** Y el día antes, el recordatorio de siempre.
+*En pantalla:* Segundo mensaje la víspera.
 
-Por suerte, cinco sí vinieron. Por desgracia, Leo había rechazado a otros tres por los que no vinieron.
+**Resultado.** Te enteras con una semana de margen, no con el sillón vacío. Y tienes tiempo de llenar el hueco.
+*En pantalla:* El hueco de mayo lo ocupa otro cliente.
 
-Una cita sin confirmar es como una invitación sin respuesta: cuentas con alguien que quizá ni la ha leído.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo pide confirmación la víspera. A quien no responde, le escribe otra vez por la mañana. Si sigue sin respuesta, le recuerda que, como dice su norma, el hueco puede pasar a la lista de espera.
+<a id="43"></a>
 
-El martes siguiente, dos clientes contestan que no pueden. Leo ofrece sus huecos a la lista.
+## 43. Pide pago por adelantado al que siempre falla
 
-Ocho en la agenda. Ocho en la puerta.
+**Objetivo:** menos cancelaciones · **Gancho:** Contraintuitivo (`hooks-video-corto` #27) · **Duración:** ~39 s (97 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Si el que siempre falla tiene el sábado a las once, el problema es tuyo.
+*En pantalla:* El sillón de Moha vacío el sábado a las once; fuera, una cola de clientes esperando. Texto: «Siempre falla. Siempre el sábado». *Audio:* medio segundo de silencio seco tras la frase.
 
-### Visuales
+**Zona de bloqueo.** Se arregla sin perderle: con una conversación tranquila y una condición clara.
+*En pantalla:* Kofi llega, ve la cola y se rasca la cabeza.
 
-Ocho fichas en la agenda; tres se vuelven transparentes al atardecer → tarjetas de invitación sin abrir apiladas → a la mañana siguiente las fichas se vuelven verdes o pasan a la lista; ocho clientes cruzan la puerta.
+**Paso 1.** Habla con él, tranquilo y en privado: «Me gusta verte por aquí, pero has faltado tres veces».
+*En pantalla:* Moha habla con calma; Kofi asiente.
 
-## 42. La cita reservada en marzo
+**Paso 2.** Dile cómo será a partir de ahora: «Para reservar, te pido el pago por adelantado».
+*En pantalla:* Kofi paga en el datáfono.
 
-**Consejo:** reconfirmar una semana antes las citas reservadas con más de un mes de antelación.
+**Paso 3.** Ofrécele horas que le encajen mejor, aunque no sean las más pedidas.
+*En pantalla:* Agenda con huecos entre semana resaltados.
 
-### Locución
+**Resultado.** Si de verdad quiere venir, viene. Y tu sábado a las once es para quien no falla.
+*En pantalla:* Kofi llega cinco minutos antes con un café.
 
-Paco reservó su cita en marzo. Para mayo. Y en mayo, Paco está en el pueblo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-La vida cambia en dos meses. Paco ni se acordaba de que tenía cita. Don Ramón tampoco sabía que se iba al pueblo.
+<a id="44"></a>
 
-Por suerte, Paco reservó con tiempo. Por desgracia, con demasiado tiempo para acordarse.
+## 44. Pregunta a qué hora puede llegar de verdad
 
-Una cita reservada hace meses es como un billete de avión comprado en enero: antes de ir al aeropuerto, conviene comprobar que el vuelo sigue en pie.
+**Objetivo:** menos cancelaciones · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #14) · **Duración:** ~33 s (83 palabras)
 
-Para las citas reservadas con más de un mes de antelación, Ramón envía un mensaje una semana antes: «¿Sigue en pie tu cita?». Y el recordatorio de siempre, el día antes.
+**Gancho.** Preguntas «¿te va bien a las siete?» y te dicen que sí por educación.
+*En pantalla:* Sergio, con el casco de obra, asiente al teléfono mientras su reloj marca que sale a las siete. Texto: «Dice que sí. No llega». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Paco responde desde el pueblo: «¡Ni me acordaba! Pásamela a la semana que viene».
+**Zona de bloqueo.** Aunque salga de trabajar a las siete. Cambia la pregunta y le das una hora que sí puede cumplir.
+*En pantalla:* Dani, al teléfono, tacha «19:00».
 
-El hueco de mayo lo ocupa otro cliente. Y Paco vuelve con todas las anécdotas del pueblo.
+**Paso 1.** Pregunta: «¿A qué hora sales y cuánto tardas en llegar?».
+*En pantalla:* Sergio cuenta con los dedos.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Suma un margen de diez minutos por si hay tráfico.
+*En pantalla:* Mapa con la ruta y un pequeño atasco.
 
-### Visuales
+**Paso 3.** Dale la primera hora libre después de esa suma.
+*En pantalla:* El reloj de la barbería se ajusta a las 20:00.
 
-Calendario que pasa hojas de marzo a mayo con viento → Paco en una plaza de pueblo con boina → panel de aeropuerto con «¿Sigue en pie?»; la cita se mueve una semana como un avión que cambia de puerta.
+**Resultado.** Le das una cita que puede cumplir. Y deja de cancelarla cada semana.
+*En pantalla:* Sergio llega puntual con el casco en la mano.
 
-## 43. El cliente de los tres plantones
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** hablar con quien falta a menudo y pedirle el pago por adelantado para sus próximas reservas.
+<a id="45"></a>
 
-### Locución
+## 45. Dile al cliente nuevo cómo llegar
 
-Kofi ha faltado a tres citas este año. Y Moha le sigue dando la mejor hora del sábado.
+**Objetivo:** menos cancelaciones · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~32 s (79 palabras)
 
-Cada vez que falta, Moha refunfuña. Pero cuando Kofi vuelve sonriendo, le da otra cita. El sábado a las once. La más pedida.
+**Gancho.** Algunos plantones son clientes nuevos que no encuentran tu puerta.
+*En pantalla:* Nico da vueltas por una calle con el móvil; la entrada de Leo está escondida en un patio. Texto: «No es plantón: se ha perdido». *Audio:* efecto de pasos dando vueltas.
 
-Por suerte, Kofi siempre vuelve. Por desgracia, nunca se sabe cuándo.
+**Zona de bloqueo.** Tres cosas en su confirmación lo arreglan. Y la primera es una foto.
+*En pantalla:* Leo hace una foto de su entrada desde la calle.
 
-Tratar igual al que siempre viene y al que siempre falta es como prestarle el coche al amigo que lo devuelve sin gasolina: el problema no es solo él; es que se lo sigues prestando.
+**Paso 1.** Una foto de la entrada, tal como se ve desde la calle.
+*En pantalla:* Foto de la floristería con la barbería detrás.
 
-Moha habla con Kofi, sin enfadarse: «Me gusta verte por aquí, pero a partir de ahora, para reservar, te pido el pago por adelantado». Y le ofrece huecos entre semana, que encajan mejor con su reparto.
+**Paso 2.** Cómo llegar desde la parada más cercana y dónde aparcar.
+*En pantalla:* Pequeño mapa con una flecha.
 
-Kofi lo acepta. Paga. Y viene.
+**Paso 3.** Un número al que escribir si se pierde.
+*En pantalla:* Número de teléfono debajo.
 
-El sábado a las once ya lo ocupa alguien que siempre aparece. Y Kofi ahora llega cinco minutos antes. A tomarse el café.
+**Resultado.** El cliente nuevo llega a la primera. Y tú no apuntas como plantón a alguien que quería venir.
+*En pantalla:* Una flecha luminosa guía a Nico hasta la puerta.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="46"></a>
 
-Tres sillas vacías con un globo deshinchado cada una → coche prestado que vuelve tosiendo sin gasolina → Moha y Kofi hablan en el mostrador; Kofi paga y llega temprano con un café.
+## 46. Empieza tú a la hora
 
-## 44. La cita que Sergio no podía cumplir
+**Objetivo:** menos cancelaciones · **Gancho:** Contraintuitivo (`hooks-video-corto` #24) · **Duración:** ~32 s (80 palabras)
 
-**Consejo:** preguntar a qué hora sale el cliente y cuánto tarda en llegar antes de darle la cita.
+**Gancho.** Si tus clientes llegan tarde, antes de culparlos, mira tu reloj.
+*En pantalla:* La cámara retrocede desde el reloj de Álvaro hasta Javier, que lleva un rato esperando en la sala. Texto: «¿Quién llega tarde?». *Audio:* medio segundo de silencio seco tras la frase.
 
-### Locución
+**Zona de bloqueo.** Cuando tú vas con retraso, ellos aprenden a ir tarde. Y a cancelar.
+*En pantalla:* Javier mira su reloj y suspira.
 
-Sergio reserva a las siete. Sale del tajo a las siete. Y cada semana cancela a las seis y media.
+**Paso 1.** Revisa cuánto tardas de verdad en cada servicio y ponlo así en la agenda.
+*En pantalla:* Álvaro cronometra un corte.
 
-Dani le ofreció esa hora. Sergio la aceptó por educación. Ninguno se preguntó si era posible.
+**Paso 2.** Deja unos minutos de margen entre citas para limpiar y cobrar.
+*En pantalla:* Pequeños huecos entre fichas de la agenda.
 
-Por suerte, Sergio siempre avisa. Por desgracia, siempre avisa de lo mismo.
+**Paso 3.** Si vas con retraso, avisa antes de que el cliente salga de casa.
+*En pantalla:* Mensaje: «Voy con 15 minutos de retraso».
 
-Dar una cita imposible es como aparcar en doble fila: desde el principio sabes que vas a tener que moverte.
+**Resultado.** Si empiezas a tu hora, tus clientes respetan la suya.
+*En pantalla:* Javier entra a las seis en punto y se sienta a las seis en punto.
 
-Dani cambia la pregunta. En vez de «¿te va bien a las siete?», pregunta: «¿A qué hora sales y cuánto tardas en llegar?». Sergio hace la cuenta: a las siete y media, como pronto.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Dani le da las ocho. El último hueco del día.
+<a id="47"></a>
 
-Sergio llega puntual, por primera vez. Con el casco en la mano y ganas de contar su día.
+## 47. Enseña el precio antes de reservar
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** menos cancelaciones · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~32 s (81 palabras)
 
-### Visuales
+**Gancho.** Si tu cliente ve el precio después de reservar, muchas veces cancela.
+*En pantalla:* Iván gira el móvil: la confirmación de su cita y, debajo, un precio que no esperaba. Texto: «Sorpresa: el precio». *Audio:* efecto de golpe seco al aparecer el precio.
 
-Dos relojes enfrentados, el del tajo y el de la barbería, marcando la misma hora → coche en doble fila con el intermitente → mapa con la ruta de Sergio; el reloj de la barbería se ajusta a las 20:00.
+**Zona de bloqueo.** Aunque el precio sea justo. Enséñalo desde el principio y la sorpresa desaparece.
+*En pantalla:* Iván duda con el dedo sobre «Cancelar».
 
-## 45. El cliente que no encontró la entrada
+**Paso 1.** Pon al lado de cada servicio su precio y su duración.
+*En pantalla:* Servicios con precio y reloj al lado.
 
-**Consejo:** enviar a los clientes nuevos una foto de la entrada e indicaciones para llegar.
+**Paso 2.** Si el cliente añade un extra, que vea el total antes de confirmar.
+*En pantalla:* El total se actualiza al añadir un lavado.
 
-### Locución
+**Paso 3.** Repite el precio en la confirmación.
+*En pantalla:* La confirmación con el total.
 
-Nico tiene su primera cita con Leo. Llega a la calle. Da tres vueltas. No encuentra la barbería. Y se va.
+**Resultado.** Nadie se lleva una sorpresa la noche antes. Y quien reserva ya sabe lo que va a pagar.
+*En pantalla:* Iván llega tranquilo a su cita.
 
-La barbería está en un patio interior, detrás de una floristería. Para los de siempre es obvio. Para un chaval de quince años mirando el móvil, es un laberinto.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo lo apunta como plantón. En realidad, era un cliente perdido.
+<a id="48"></a>
 
-Por suerte, Nico quería venir. Por desgracia, no encontró por dónde.
+## 48. Convierte una cancelación en un cambio de cita
 
-Mandar a un cliente nuevo sin indicaciones es como invitarle a tu casa sin decirle el piso: llega al portal y no sabe qué timbre tocar.
+**Objetivo:** menos cancelaciones · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~42 s (104 palabras)
 
-Leo añade a la confirmación de los clientes nuevos una foto de la entrada, cómo llegar desde la parada, dónde aparcar y un número para avisar.
+**Gancho.** Hay una frase que convierte un «no puedo ir» en una cita nueva.
+*En pantalla:* Don Ramón gira el móvil hacia cámara: un mensaje de Pablo que dice «No puedo ir mañana». Texto: «“No puedo ir” → cita nueva». *Audio:* efecto de vibración del mensaje.
 
-Nico reserva otra vez. Ve la foto de la floristería. Entra a la primera.
+**Zona de bloqueo.** Pero antes, la respuesta que da casi todo el mundo y que cierra la conversación.
+*En pantalla:* Don Ramón empieza a escribir.
 
-El florista se queda sin preguntarle si quiere rosas.
+**Paso 1.** «Vale, sin problema». Ahí acaba la conversación. Y el cliente puede tardar semanas en volver a escribir.
+*En pantalla:* El mensaje se aleja flotando hacia el vacío.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Contesta con dos opciones concretas: «Sin problema. ¿Te va mejor el jueves a las cinco o el sábado a las diez?».
+*En pantalla:* Dos botones con fecha.
 
-### Visuales
+**Paso 3.** Dos opciones, no «¿cuándo te viene bien?». Elegir entre dos es fácil. Pensar una fecha, no.
+*En pantalla:* Pablo pulsa el sábado sin pensarlo.
 
-Vista cenital: Nico da vueltas a una manzana como en un laberinto → portal con veinte timbres sin nombre → foto de la entrada en su móvil; una flecha luminosa le guía entre las flores hasta la puerta.
+**Resultado.** La cancelación se queda en un cambio de fecha. Y no pierdes al cliente.
+*En pantalla:* Pablo aparece en el sillón el sábado.
 
-## 46. El barbero que llegaba tarde
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** ser puntual, dejar margen entre citas y avisar antes si vas con retraso.
+<a id="49"></a>
 
-### Locución
+## 49. Da las gracias al que avisa
 
-Álvaro se queja de que sus clientes no respetan las citas. Sus clientes se quejan de que Álvaro nunca empieza a su hora.
+**Objetivo:** menos cancelaciones · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #13) · **Duración:** ~36 s (89 palabras)
 
-Javier reservó a las seis. Le atienden a las seis y veinte. La vez siguiente llega a las seis y veinte. La siguiente, cancela: total, «siempre va con retraso».
+**Gancho.** Si resoplas cuando un cliente cancela, la próxima vez no avisará. No vendrá.
+*En pantalla:* Dani resopla con el móvil en la mano; al otro lado, Iván guarda el móvil sin escribir. Texto: «Al que avisa no se le castiga». *Audio:* efecto de resoplido.
 
-Por suerte, Álvaro tiene muchos clientes. Por desgracia, todos han aprendido su horario de verdad.
+**Zona de bloqueo.** Un aviso a tiempo es un hueco que puedes llenar. Por eso hay que premiarlo.
+*En pantalla:* Raúl ocupa el hueco que dejó Iván.
 
-La puntualidad es como un pacto: si una parte se lo salta, la otra deja de cumplirlo.
+**Paso 1.** Al que avisa con tiempo, contéstale con un gracias: «Gracias por avisar con tiempo, así se lo doy a otro».
+*En pantalla:* Dani escribe sonriendo.
 
-Álvaro revisa sus tiempos. Calcula cuánto tarda de verdad en cada servicio y deja diez minutos de margen entre citas. Si se retrasa, avisa antes de que el cliente salga de casa.
+**Paso 2.** Ofrécele otra cita en el mismo mensaje.
+*En pantalla:* «¿Te busco otro hueco?».
 
-Javier entra a las seis en punto. A las seis en punto, se sienta.
+**Paso 3.** Guarda el tono serio para el que no avisa.
+*En pantalla:* Dos carpetas: «Avisó» y «No avisó».
 
-Ahora todos llegan a su hora. Lo único que se ha perdido es la tertulia de la sala de espera.
+**Resultado.** Tus clientes aprenden que avisar está bien visto. Y cada aviso es un hueco que puedes llenar.
+*En pantalla:* El hueco de Raúl pasa a Iván como un pase de balón.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="50"></a>
 
-Dos relojes que se persiguen y se adelantan sin parar → apretón de manos que se rompe → Álvaro ajusta la agenda con espacios; los dos relojes se sincronizan con un clic.
+## 50. Confirma con el padre las citas de los chavales
 
-## 47. El precio que llegó a la una de la madrugada
+**Objetivo:** menos cancelaciones · **Gancho:** Identidad y POV (`hooks-video-corto` #31) · **Duración:** ~40 s (99 palabras)
 
-**Consejo:** mostrar el precio y la duración de cada servicio al reservar, con el total antes de confirmar.
+**Gancho.** Si cortas a adolescentes, su cita no depende de ellos. Depende de quien los lleva.
+*En pantalla:* Nico en el sofá con la consola; su padre, Sergio, revisa una agenda familiar llena. Texto: «Su cita la decide su padre». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-### Locución
+**Zona de bloqueo.** Si el padre no sabe nada de la cita, nadie la mueve a tiempo. Avisa también al adulto.
+*En pantalla:* Sergio mira a Nico: «¿Tú tenías barbero hoy?».
 
-Iván reserva corte con lavado y peinado para la boda de un amigo. La noche antes pregunta el precio. Y cancela.
+**Paso 1.** Cuando el cliente sea menor, pide el contacto del padre o del adulto que le acompaña.
+*En pantalla:* Ficha de Nico con el contacto de Sergio.
 
-No era carísimo. Pero tampoco era lo que imaginaba. Y a la una de la madrugada, con los nervios de la boda, prefirió no arriesgar.
+**Paso 2.** Envía la confirmación y el recordatorio también a ese adulto.
+*En pantalla:* El móvil de Sergio vibra.
 
-Leo se queda con la mañana libre y sin entender nada.
+**Paso 3.** Si hay un choque de planes, que lo mueva él a tiempo.
+*En pantalla:* Sergio mira el calendario: «El sábado hay partido; mejor el viernes».
 
-Por suerte, Iván avisó. Por desgracia, avisó a la una de la madrugada.
+**Resultado.** La cita se cambia antes de perderse. Y no esperas a un chaval que está en el campo de fútbol.
+*En pantalla:* Padre e hijo llegan el viernes en el coche familiar.
 
-Un precio que se descubre tarde es como una cuenta de restaurante sin carta: aunque sea justa, sienta como una sorpresa.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Leo pone el precio y la duración al lado de cada servicio, en la reserva y en la confirmación. Si el cliente añade algo, ve el total antes de confirmar.
+<a id="51"></a>
 
-El siguiente invitado reserva el mismo servicio. Sabe el precio desde el primer minuto. Y la noche antes solo pregunta si tiene que venir con el pelo lavado.
+## 51. Busca las horas en las que más te cancelan
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** menos cancelaciones · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~35 s (87 palabras)
 
-### Visuales
+**Gancho.** Tus cancelaciones seguramente se repiten el mismo día y a la misma hora.
+*En pantalla:* Álvaro gira hacia cámara un calendario con cruces rojas amontonadas los lunes a primera hora. Texto: «Siempre el mismo hueco». *Audio:* efecto de golpe seco por cada cruz.
 
-Iván en la cama a la 1:00 con el móvil iluminándole la cara de susto → ticket de restaurante que se desenrolla hasta el suelo → la carta con precios claros; el total aparece antes del botón de confirmar.
+**Zona de bloqueo.** Si encuentras ese patrón, no tienes que cambiar de clientes. Solo esa hora.
+*En pantalla:* Raúl, dormido el lunes por la mañana.
 
-## 48. Cancelar o mover
+**Paso 1.** Marca cada cancelación y cada plantón en un calendario.
+*En pantalla:* Calendario lleno de cruces rojas.
 
-**Consejo:** cuando alguien cancela, ofrecerle en el momento dos fechas concretas.
+**Paso 2.** Busca dónde se amontonan. Por ejemplo, el lunes a primera hora.
+*En pantalla:* Las cruces se agrupan los lunes a las nueve.
 
-### Locución
+**Paso 3.** Cambia cómo das esa hora: resérvala para quien pide cita ese mismo día o la víspera, y ofrécesela a tu lista de espera.
+*En pantalla:* La casilla del lunes a las nueve se vuelve «de última hora».
 
-Cuando Pablo escribe «no puedo ir mañana», Don Ramón contesta: «Vale, sin problema». Y ahí termina la conversación. Pablo desaparece seis semanas.
+**Resultado.** No cambias a tus clientes. Cambias la hora que fallaba.
+*En pantalla:* Lunes, 9:00: Raúl entra de camino a la oficina.
 
-No estaba enfadado. Estaba de exámenes. Y nadie le propuso otra fecha.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Por suerte, la cancelación fue educada. Por desgracia, también fue la última noticia de Pablo en mes y medio.
+<a id="52"></a>
 
-Una cancelación sin fecha nueva es como un partido aplazado sin calendario: puede no jugarse nunca.
+## 52. Apunta las citas por escrito
 
-Ramón cambia la respuesta: «Vale, sin problema. ¿Te va mejor el jueves a las cinco o el sábado a las diez?». Dos opciones concretas. Una respuesta fácil.
+**Objetivo:** menos cancelaciones · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~37 s (93 palabras)
 
-Pablo elige el sábado. Aprueba el examen el viernes. Y el sábado se sienta con el pelo de época de exámenes.
+**Gancho.** POV: tu cliente jura que la cita era a las cinco. Tu papel dice cuatro.
+*En pantalla:* Paco señala su reloj; Don Ramón le enseña una libreta llena de tachones. Texto: «¿Las cuatro o las cinco?». *Audio:* medio segundo de silencio seco tras la frase.
 
-La cancelación se ha quedado en un cambio de fecha. Y Ramón tiene trabajo extra con ese pelo.
+**Zona de bloqueo.** Pasa cada semana cuando las citas se apuntan de palabra. Se acaba si los dos tenéis lo mismo por escrito.
+*En pantalla:* La libreta tachada se cae al suelo.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 1.** Registra cada cita en tu agenda en el momento, nunca «luego lo apunto».
+*En pantalla:* Ramón apunta en la agenda mientras habla.
 
-### Visuales
+**Paso 2.** Envía al cliente una confirmación con día, hora y servicio.
+*En pantalla:* Mensaje: «Jueves, 17:00. Corte».
 
-Mensaje «Vale, sin problema» que se aleja flotando hacia el vacío → marcador de estadio con «Aplazado» y sin fecha → dos botones con fecha; Pablo pulsa uno y aparece en el sillón despeinado.
+**Paso 3.** Si hay dudas, los dos miráis el mismo mensaje.
+*En pantalla:* Paco enseña el móvil a Ramón.
 
-## 49. Gracias por avisar
+**Resultado.** Se acaban los «yo creía que era a las cinco». Cada uno sabe cuándo tiene que estar.
+*En pantalla:* Paco enseña orgulloso la confirmación en la barra del bar.
 
-**Consejo:** agradecer a quien cancela con tiempo y ofrecerle otra cita.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Locución
+<a id="53"></a>
 
-Cada vez que alguien cancela, Dani resopla. Y sus clientes lo notan.
+## 53. Cobra al reservar en los días más pedidos
 
-Raúl avisó con dos días de antelación y recibió un «ok» seco. La siguiente vez que no pudo ir, pensó: «Mejor no digo nada». Y no dijo nada.
+**Objetivo:** menos cancelaciones · **Gancho:** Identidad y POV (`hooks-video-corto` #31) · **Duración:** ~43 s (107 palabras)
 
-Por suerte, Raúl avisó la primera vez. Por desgracia, aprendió que avisar no merecía la pena.
+**Gancho.** Si tu Nochevieja se llena en una hora y luego fallan tres, guarda esto.
+*En pantalla:* La agenda del 31 de diciembre de Dani se llena de golpe y luego se vacían tres huecos. Texto: «Lleno… y fallan tres». *Audio:* efecto de golpe seco por cada hueco que se vacía.
 
-Castigar al que avisa es como regañar a un niño por decir la verdad: aprende a callarse.
+**Zona de bloqueo.** En los días más pedidos, la cita se paga al reservar. Así desaparecen las reservas «por si acaso».
+*En pantalla:* Javier, con gorro de fiesta, reserva y paga.
 
-Dani cambia el tono. A quien avisa con tiempo le responde: «Gracias por avisar con tiempo; así se lo doy a otro. ¿Te busco otro hueco?».
+**Paso 1.** Elige tus días más pedidos: Nochevieja, la víspera de Reyes o las fiestas de tu pueblo.
+*En pantalla:* Calendario con tres fechas marcadas.
 
-Raúl vuelve a avisar la siguiente vez. Su hueco lo ocupa Iván, de la lista de espera.
+**Paso 2.** Avisa con semanas de antelación de que esas citas se pagan al reservar.
+*En pantalla:* Aviso en el espejo en noviembre.
 
-Dani ya no resopla con los que avisan. Y los que no avisan son cada vez menos.
+**Paso 3.** Pon una fecha límite: si avisa antes de esa fecha, la cita se mueve o se devuelve el dinero.
+*En pantalla:* Una línea roja en el día 28.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Resultado.** Desaparecen las reservas «por si acaso». Y el día más pedido del año lo llenan quienes vienen de verdad.
+*En pantalla:* Sillones llenos a medianoche; Javier con su ticket pagado.
 
-### Visuales
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Dani resopla y sale una nube que tapa el móvil → Raúl se queda en silencio con la boca cerrada con cremallera → Dani sonríe; el hueco de Raúl pasa a Iván como un pase de balón.
+<a id="54"></a>
 
-## 50. La cita que dependía del padre de Nico
+## 54. Pregunta por qué cancelan
 
-**Consejo:** en las citas de menores, enviar también la confirmación al adulto que les acompaña.
+**Objetivo:** menos cancelaciones · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #7) · **Duración:** ~33 s (83 palabras)
 
-### Locución
+**Gancho.** ¿Por qué te cancelan? Si no lo preguntas, sigues ofreciendo las horas que fallan.
+*En pantalla:* Moha frente a su agenda, con un interrogante sobre cada cancelación. Texto: «¿Por qué cancelan?». *Audio:* medio segundo de silencio seco tras la frase.
 
-Nico reserva su corte para el sábado a las diez. Tiene quince años. No tiene ni idea de que el sábado a las diez juega un partido.
+**Zona de bloqueo.** La respuesta te la da el propio cliente, con una sola pregunta.
+*En pantalla:* Raúl escribe una respuesta corta.
 
-Su padre, sí. Pero nadie le preguntó.
+**Paso 1.** Cuando alguien cancele, pregunta: «¿Qué horario te habría venido mejor?».
+*En pantalla:* La pregunta enviada.
 
-El sábado, Leo espera. Nico está en el campo de fútbol.
+**Paso 2.** Apunta las respuestas durante un mes.
+*En pantalla:* Tarjetas con respuestas que se apilan.
 
-Por suerte, Nico quiere cortarse. Por desgracia, su agenda la lleva otro.
+**Paso 3.** Si se repite una, ábrela. Por ejemplo: «Antes de entrar a trabajar» significa abrir dos días a las ocho.
+*En pantalla:* Las tarjetas forman la palabra «ANTES»; la persiana sube a las 8:00.
 
-Reservar con un adolescente sin avisar a quien le acompaña es como planear un viaje sin preguntar al conductor.
+**Resultado.** Ofreces las horas que tus clientes pueden cumplir. Y esas citas no se cancelan.
+*En pantalla:* Raúl entra a las ocho con traje y café.
 
-Cuando el cliente es menor, Leo pide también el contacto del padre o del adulto que le acompaña, y le envía a él la confirmación y el recordatorio.
-
-Sergio, el padre de Nico, mira el calendario familiar: «El sábado no, hay partido. Mejor el viernes por la tarde».
-
-La cita se mueve antes de perderse. Ahora el problema de Nico es otro: pedirle a su padre que no le cuente a Leo los goles que falló.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Nico reserva con el móvil mientras su padre sostiene un calendario lleno de balones → sillón vacío frente a un campo de fútbol → coche familiar con Sergio al volante y Nico en el asiento de al lado, rumbo a la barbería el viernes.
-
-## 51. El lunes a las nueve
-
-**Consejo:** revisar en qué días y horas se cancela más y cambiar cómo se ofrecen esas franjas.
-
-### Locución
-
-Cada lunes a las nueve, la barbería de Álvaro tiene un plantón. Cada lunes. Con clientes distintos.
-
-Álvaro culpa a los clientes. Pero cuando revisa las cancelaciones de los últimos tres meses, el problema no es quién falla. Es cuándo. Quien reserva el viernes para el lunes a primera hora, el lunes se lo piensa.
-
-Por suerte, los clientes no son el problema. Por desgracia, la hora sí.
-
-Las cancelaciones son como las goteras: se arreglan buscando de dónde cae el agua, no secando el suelo cada mañana.
-
-Álvaro deja el lunes a las nueve para quien reserva ese mismo día o la víspera, y avisa a su lista de espera. A quien reserva con días de antelación, le ofrece mejor el mediodía.
-
-El lunes siguiente, a las nueve, entra Raúl. Iba de camino a la oficina y vio el hueco.
-
-El lunes ya empieza con caja.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Gota que cae siempre en el mismo sillón cada lunes → Álvaro sube al tejado con una linterna y encuentra la gotera en el calendario → Raúl entra con maletín a las 9:00 bajo un rayo de sol.
-
-## 52. La hora apuntada en una servilleta
-
-**Consejo:** registrar cada cita y enviar al cliente la confirmación por escrito con día, hora y servicio.
-
-### Locución
-
-Paco jura que su cita era a las cinco. Don Ramón jura que era a las cuatro. La servilleta donde la apuntaron dice: «Jueves, 4 o 5».
-
-Cada semana hay un malentendido así. Uno llega una hora tarde. Otro va el día equivocado. Ramón lo cuenta como plantón. Paco, como un despiste del barbero.
-
-Por suerte, los dos tienen buena memoria. Por desgracia, cada uno recuerda una cosa distinta.
-
-Una cita de palabra es como jugar al teléfono escacharrado: cada uno acaba con una versión distinta.
-
-Ramón deja las servilletas. Cada cita queda registrada y el cliente recibe la confirmación por escrito, con día, hora y servicio.
-
-Paco la enseña orgulloso en el bar: «Jueves, a las cinco. Lo pone aquí».
-
-Por fin coinciden. Ramón solo ha perdido su colección de servilletas.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Servilleta arrugada con números tachados entre Paco y Ramón, que tiran cada uno de un extremo → fila de personajes susurrándose al oído → mensaje de confirmación nítido; Paco lo enseña en la barra del bar.
-
-## 53. El treinta y uno de diciembre
-
-**Consejo:** cobrar las citas de los días de máxima demanda al reservar, con una fecha límite para mover o devolver.
-
-### Locución
-
-El treinta y uno de diciembre, la agenda de Dani se llena en una hora. Y cada año, tres de esas citas no se presentan.
-
-Quien reservó «por si acaso» encontró otro hueco antes, se fue de viaje o se le olvidó entre turrones. En el día más pedido del año, Dani se queda con tres huecos vacíos y una cola de clientes a los que no pudo atender.
-
-Por suerte, el treinta y uno se llena. Por desgracia, se llena de «por si acaso».
-
-En los días punta, una cita es como una entrada para la final: si no la pagas, cualquiera la guarda por si acaso.
-
-En noviembre, Dani avisa: las citas del treinta y uno se pagan al reservar. Si avisas antes del veintiocho, se mueven o se devuelven.
-
-Javier paga el primero.
-
-El treinta y uno no falla nadie. Los que reservaban «por si acaso» ahora tienen que decidir de verdad.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Agenda que se llena en segundos con fuegos artificiales → tres sillones vacíos con gorritos de Nochevieja → entradas de final de fútbol convertidas en citas; Javier recoge la primera; sillones llenos a medianoche.
-
-## 54. La cancelación con pregunta
-
-**Consejo:** preguntar al que cancela qué hora le habría ido mejor y abrir los horarios que se repiten.
-
-### Locución
-
-Esta semana, Moha ha recibido cinco cancelaciones. Todas con la misma frase: «Al final no me cuadra».
-
-Moha piensa que sus clientes son informales. Pero nunca les pregunta qué les habría cuadrado.
-
-Por suerte, avisan. Por desgracia, no dicen por qué.
-
-Una cancelación sin preguntar es como un plato que vuelve a la cocina sin que nadie pregunte qué le pasaba.
-
-Moha añade una pregunta corta a cada cancelación: «¿Qué horario te habría ido mejor?». Las respuestas se repiten: «Antes de entrar a trabajar».
-
-Moha abre los martes y los jueves a las ocho de la mañana.
-
-Raúl reserva el martes a las ocho. Y no cancela.
-
-Llega a la oficina recién cortado. Moha madruga dos días a la semana. Pero son sus huecos más llenos.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Platos que vuelven a la cocina con la comida intacta → Moha lee las respuestas en tarjetas que forman la palabra «ANTES» → amanecer en la barbería a las 8:00; Raúl entra con traje y café.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
 <a id="bloque-4"></a>
 
 # Bloque 4 · Fidelizar a los clientes
 
-## 55. El dos de Paco
+<a id="55"></a>
 
-**Consejo:** llevar una ficha de cada cliente con su número de máquina, cómo le gusta el corte y el producto, y leerla antes de empezar.
+## 55. Haz una ficha de cada cliente
 
-### Locución
+**Objetivo:** fidelizar · **Gancho:** Contraintuitivo (`hooks-video-corto` #22) · **Duración:** ~38 s (95 palabras)
 
-Paco lleva veinte años cortándose el pelo en la misma barbería. Y cada vez tiene que explicar cómo lo quiere.
+**Gancho.** Tu cliente no debería tener que explicarte su corte nunca más.
+*En pantalla:* Paco, en el sillón, explica con las manos por enésima vez cómo lo quiere; Leo asiente. Texto: «Siempre explicando lo mismo». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-Don Ramón se acuerda. Pero cuando le atiende Leo, Paco empieza de cero: el dos a los lados, tijera arriba, la raya a la izquierda, nada de gomina.
+**Zona de bloqueo.** Ni aunque le atienda otro barbero. Para eso sirve una ficha con cuatro datos.
+*En pantalla:* Leo abre una ficha en blanco.
 
-Al tercer corte con Leo, Paco pregunta cuándo vuelve Ramón.
+**Paso 1.** Apunta el número de máquina en los lados y en la nuca.
+*En pantalla:* «Lados: 2».
 
-Por suerte, Ramón tiene buena memoria. Por desgracia, la memoria de Ramón no se puede prestar.
+**Paso 2.** Apunta cómo le gusta arriba: largo, con tijera, hacia dónde va la raya.
+*En pantalla:* «Arriba: tijera. Raya a la izquierda».
 
-Un cliente que tiene que repetirse es como un amigo que, cada vez que llama, tiene que decir quién es.
+**Paso 3.** Apunta el producto que usa y lo que no le gusta.
+*En pantalla:* «Sin gomina».
 
-Ramón y Leo hacen una ficha para cada cliente: número de máquina, cómo le gusta la parte de arriba, el producto y alguna nota útil. La leen antes de que se siente.
+**Paso 4.** Léela antes de que se siente. No a mitad del corte.
+*En pantalla:* Leo lee la ficha mientras Paco cuelga el abrigo.
 
-Paco se sienta con Leo. Leo dice: «El dos a los lados, la raya a la izquierda y sin gomina, ¿verdad?».
+**Resultado.** El cliente se sienta y tú ya sabes lo que quiere. Eso hace que vuelva.
+*En pantalla:* Leo: «El dos a los lados y la raya a la izquierda, ¿verdad?». Paco se queda boquiabierto.
 
-Paco se queda mudo. Durante tres segundos. Luego se pone a hablar del fútbol.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="56"></a>
 
-### Visuales
+## 56. Acuérdate de lo que te contó
 
-Paco recita su lista mientras un rollo de papel le sale de la boca → teléfono con una pantalla que pregunta «¿Quién eres?» → Leo lee una ficha que brilla; Paco se queda con la boca abierta.
+**Objetivo:** fidelizar · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~36 s (90 palabras)
 
-## 56. El examen de Pablo
+**Gancho.** Una línea en la ficha del cliente le hace volver más que un descuento.
+*En pantalla:* Dani gira la ficha de Pablo hacia cámara: «Examen de estadística». Texto: «Más que un descuento». *Audio:* efecto de «ding» al girar la ficha.
 
-**Consejo:** apuntar algo que el cliente te contó por voluntad propia y preguntarle por ello en su siguiente visita.
+**Zona de bloqueo.** Es lo que te contó la última vez. Y se apunta en diez segundos.
+*En pantalla:* Pablo entra con sus apuntes bajo el brazo.
 
-### Locución
+**Paso 1.** Si el cliente te cuenta algo importante, como un examen, una mudanza o un viaje, apúntalo en su ficha. Solo lo que él te contó.
+*En pantalla:* Dani escribe: «Examen de estadística».
 
-Hace un mes, Pablo le contó a Dani que tenía el examen más difícil de la carrera. Hoy vuelve. Y Dani le pregunta si quiere lo de siempre.
+**Paso 2.** Léelo antes de llamarle al sillón.
+*En pantalla:* Dani mira la ficha.
 
-Pablo dice que sí. Pero sale un poco desinflado. No esperaba una fiesta. Solo una pregunta.
+**Paso 3.** Pregúntale por ello: «¿Qué tal el examen de estadística?».
+*En pantalla:* Pablo sonríe: «¡Un ocho!».
 
-Por suerte, el corte sale perfecto. Por desgracia, Pablo se va sintiéndose un número más.
+**Resultado.** Un descuento lo da cualquiera. Acordarse de él, no. Por eso vuelve.
+*En pantalla:* Un «8» gigante que Pablo levanta como un trofeo.
 
-Recordar a un cliente es como saludar a un vecino por su nombre: no cuesta nada, pero cambia cómo te mira.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Dani añade una línea a la ficha de cada cliente: algo que contó por sí mismo y que merece una pregunta la próxima vez. La lee antes de llamarle al sillón.
+<a id="57"></a>
 
-Cuando Pablo vuelve, Dani le pregunta: «¿Aprobaste el de estadística?». Pablo sonríe: «Con un ocho».
+## 57. Que el corte salga igual con cualquier barbero
 
-Desde entonces, sus clientes le cuentan tantas cosas que la ficha se le queda corta.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~40 s (99 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Si tu cliente solo quiere cortarse contigo, cuando te vas de vacaciones se va.
+*En pantalla:* Iván, ante la barbería con el cartel «Vacaciones»; después, entra en otra. Texto: «Tú de vacaciones, él a otra». *Audio:* efecto de persiana bajando.
 
-### Visuales
+**Zona de bloqueo.** La solución es que el corte salga igual lo haga quien lo haga en tu equipo.
+*En pantalla:* Moha y Álvaro, delante del mismo cliente.
 
-Pablo con un libro de estadística enorme bajo el brazo → Pablo se va encogiéndose como un globo pinchado → Dani lee la ficha; aparece un «8» gigante y Pablo lo levanta como un trofeo.
+**Paso 1.** Reúnete media hora con tu equipo y poned nombre a vuestros cortes más pedidos.
+*En pantalla:* Álvaro y Moha ante una pizarra.
 
-## 57. El corte que cambiaba de barbero
+**Paso 2.** Apuntad las medidas de cada uno. Qué significa «corto por los lados»: ¿un uno o un tres?
+*En pantalla:* «Corto por los lados = 1».
 
-**Consejo:** poner nombre y medidas a los cortes más pedidos para que salgan igual con cualquier barbero del equipo.
+**Paso 3.** Guardad en la ficha de cada cliente qué corte lleva y con qué medidas.
+*En pantalla:* La ficha de Iván con el nombre del corte.
 
-### Locución
+**Resultado.** Tu cliente sale igual con cualquiera de vosotros. Y no se va cuando tú no estás.
+*En pantalla:* Iván sale de la barbería de Moha con el mismo corte que con Álvaro.
 
-Iván se corta un mes con Álvaro y al siguiente con Moha. Y cada mes parece que lleva un corte distinto.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-No es que uno lo haga mal. Cada uno entiende de forma distinta «corto por los lados». A uno le sale un uno; al otro, un tres. Iván ya no sabe qué pedir ni a quién.
+<a id="58"></a>
 
-Al final, solo reserva cuando está Álvaro. Y cuando Álvaro se va de vacaciones, Iván se va a otra barbería.
+## 58. Escribe al cliente nuevo unos días después
 
-Por suerte, Iván tiene un barbero favorito. Por desgracia, ese barbero también necesita vacaciones.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~37 s (93 palabras)
 
-Un equipo sin un estándar es como una pizzería donde cada cocinero hace la masa a su manera.
+**Gancho.** Si no haces nada para que el cliente nuevo vuelva, muchos no vuelven.
+*En pantalla:* Nico sale de la barbería de Leo y, en la acera, duda entre dos barberías. Texto: «¿Vuelve o no vuelve?». *Audio:* medio segundo de silencio seco tras la frase.
 
-Álvaro y Moha se sientan media hora. Ponen nombre y medidas a sus cortes más pedidos y los apuntan en la ficha de cada cliente.
+**Zona de bloqueo.** Bastan tres cosas. Y la última es un mensaje unos días después.
+*En pantalla:* Leo, desde la puerta, despide a Nico.
 
-En agosto, Iván se corta con Moha. Sale igual que con Álvaro.
+**Paso 1.** En la primera visita, pregúntale qué quiere conseguir con su pelo.
+*En pantalla:* Nico enseña una foto en el móvil.
 
-Y Álvaro, por fin, se va de vacaciones sin perder a nadie.
+**Paso 2.** Al terminar, explícale qué le has hecho y cómo peinarlo en casa.
+*En pantalla:* Leo le enseña cómo aplicar la cera.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 3.** Unos días después, si te dio permiso, escríbele: «¿Qué tal el corte? Si algo no te convence, pásate y te lo repaso».
+*En pantalla:* El móvil de Nico vibra.
 
-### Visuales
+**Resultado.** El cliente nuevo siente que te importa cómo le queda. Y eso le hace volver.
+*En pantalla:* Nico contesta con una foto y al mes vuelve con dos amigos.
 
-Iván con dos cabezas distintas en dos espejos paralelos → pizzería con dos pizzas de formas imposibles → pizarra con los cortes y sus medidas; Álvaro en una hamaca mientras Iván sale idéntico.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 58. La segunda visita
+<a id="59"></a>
 
-**Consejo:** cuidar la primera visita y escribir unos días después al cliente nuevo para saber qué tal le ha quedado.
+## 59. Sorprende a tus clientes de siempre
 
-### Locución
+**Objetivo:** fidelizar · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~41 s (102 palabras)
 
-Cada mes, Leo recibe diez clientes nuevos. Al mes siguiente, solo vuelven tres.
+**Gancho.** Si tratas igual al que viene hace años que al que llegó ayer, lo nota.
+*En pantalla:* Rober, en el sillón, ve que el cliente nuevo recibe el mismo trato que él; detrás, un calendario de años. Texto: «Años viniendo. Mismo trato». *Audio:* medio segundo de silencio seco tras la frase.
 
-No se van enfadados. Simplemente, la primera vez era una prueba. Y nadie les dio un motivo para repetir.
+**Zona de bloqueo.** Un detalle sorpresa, de vez en cuando, cambia cómo se siente. Y cuesta poco.
+*En pantalla:* Moha prepara algo detrás del mostrador.
 
-Por suerte, los nuevos llegan. Por desgracia, siguen siendo nuevos todo el tiempo.
+**Paso 1.** Elige un momento, por ejemplo, cuando un cliente cumpla un año viniendo.
+*En pantalla:* Ficha de Rober: «Cliente desde hace un año».
 
-Un cliente nuevo es como un fichaje en su primer partido: si nadie le pasa el balón, deja de pedirlo.
+**Paso 2.** Regálale algo pequeño ese día: un tratamiento, un lavado o un producto.
+*En pantalla:* Moha prepara una toalla caliente.
 
-Leo cuida la primera visita. Pregunta qué quiere conseguir el cliente, le explica qué ha hecho y cómo peinarlo en casa. Y unos días después, si el cliente le dio permiso, le escribe: «¿Qué tal el corte? Si algo no te convence, pásate y te lo repaso».
+**Paso 3.** No lo anuncies antes. Díselo en el sillón: «Hoy el tratamiento va por la casa. Llevas un año con nosotros».
+*En pantalla:* Rober se queda sin palabras.
 
-Nico contesta con una foto: «En clase me han preguntado dónde me lo hago».
+**Resultado.** El detalle cuesta poco. Pero tu cliente siente que lo ves. Y eso no se lo da la barbería de enfrente.
+*En pantalla:* Rober levanta los cuernos del rock; su banda asoma por la puerta.
 
-Al mes siguiente vuelve. Y no viene solo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="60"></a>
 
-### Visuales
+## 60. Felicita a tus clientes por su cumpleaños
 
-Puerta giratoria por la que entran y salen clientes sin parar → fichaje en un campo de fútbol levantando la mano sin que nadie le pase → Leo le escribe a Nico; Nico entra con dos amigos.
+**Objetivo:** fidelizar · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~35 s (88 palabras)
 
-## 59. El año de Rober
+**Gancho.** Hay una fecha al año en la que tu cliente quiere ir guapo seguro.
+*En pantalla:* Zoom out desde una tarta con velas hasta Kofi mirándose el pelo en un reflejo. Texto: «Su día para ir guapo». *Audio:* efecto de soplido de velas.
 
-**Consejo:** sorprender a los clientes fieles con un detalle sin anunciarlo antes.
+**Zona de bloqueo.** Su cumpleaños. Se puede aprovechar con un mensaje al año, sin ser pesado.
+*En pantalla:* Dani anota una fecha en la ficha de Kofi.
 
-### Locución
+**Paso 1.** Pregunta la fecha de cumpleaños solo a quien quiera recibir avisos.
+*En pantalla:* Ficha de Kofi con la casilla de avisos marcada.
 
-Rober lleva un año yendo cada mes a la barbería de Moha. Y Moha le trata igual que al chaval que entró ayer por primera vez.
+**Paso 2.** Una semana antes, escríbele: «Este mes es tu cumpleaños. Si te cortas antes de la fiesta, el lavado va de nuestra cuenta».
+*En pantalla:* Mensaje que vuela hacia Kofi.
 
-Nadie ha notado que Rober nunca falla.
+**Paso 3.** Un mensaje al año. Nada más.
+*En pantalla:* Calendario con un solo icono de tarta.
 
-Por suerte, Rober es fiel. Por desgracia, la fidelidad no se ve si nadie la mira.
+**Resultado.** Tu cliente se siente recordado y tiene un motivo para venir justo esa semana.
+*En pantalla:* Kofi llega a la fiesta con el afro perfecto.
 
-Un cliente fiel sin reconocimiento es como un fan que va a todos los conciertos y nunca le dejan pasar al camerino.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Moha no hace una tarjeta de sellos. Hace algo más sencillo: cuando un cliente cumple un año viniendo, le sorprende con un tratamiento de cuero cabelludo, sin anunciarlo antes.
+<a id="61"></a>
 
-Rober se sienta para sanear su melena. Moha le dice: «Hoy, el tratamiento va por la casa. Llevas un año con nosotros».
+## 61. Cambia el «¿todo bien?» por una pregunta concreta
 
-Rober no sabe qué contestar. Algo raro en un rockero.
+**Objetivo:** fidelizar · **Gancho:** Contraintuitivo (`hooks-video-corto` #22) · **Duración:** ~40 s (100 palabras)
 
-El detalle cuesta poco. Pero Rober se lo cuenta a toda su banda. Y ahora la banda entera quiere cumplir un año en la barbería.
+**Gancho.** Preguntar «¿todo bien?» al terminar no sirve. Todos dicen que sí, aunque no vuelvan.
+*En pantalla:* Javier dice «sí, sí» sonriendo y, ya en la calle, se toca el pelo descontento. Texto: «“¿Todo bien?” no sirve». *Audio:* efecto de golpe seco al cerrarse la puerta.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Zona de bloqueo.** Haz una pregunta que se pueda contestar de verdad, con el espejo en la mano.
+*En pantalla:* Álvaro coge el espejo de mano.
 
-### Visuales
+**Paso 1.** Enséñale la nuca y los lados con el espejo de mano.
+*En pantalla:* El espejo gira alrededor de la cabeza de Javier.
 
-Calendario con doce cruces y la cara de Rober en cada mes → puerta de camerino cerrada con un fan esperando → foco de concierto sobre el sillón; Rober con los cuernos de rock levantados y su banda en la puerta.
+**Paso 2.** Pregunta por una cosa concreta: «Arriba, ¿lo ves de largo como querías o la próxima vez lo dejo más largo?».
+*En pantalla:* Javier duda y luego señala arriba.
 
-## 60. El cumpleaños de Kofi
+**Paso 3.** Apunta la respuesta en su ficha para la próxima vez.
+*En pantalla:* La ficha se actualiza con un clic.
 
-**Consejo:** felicitar a los clientes que te dieron su fecha y permiso, con un detalle para usar ese mes.
+**Resultado.** Te enteras de lo que no le ha gustado antes de que se vaya. Y la próxima vez sale como él quiere.
+*En pantalla:* Javier vuelve un mes después y sonríe de verdad.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Kofi celebra su cumpleaños el sábado. El viernes se corta el pelo. En la barbería que le escribió para felicitarle.
+<a id="62"></a>
 
-No es la de Dani, donde va cada mes. Dani ni sabía que era su cumpleaños.
+## 62. No le metas prisa en hora punta
 
-Por suerte, Kofi se cortó para la fiesta. Por desgracia para Dani, en otro sillón.
+**Objetivo:** fidelizar · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~34 s (86 palabras)
 
-Un cumpleaños es como una invitación que llega sola: solo hay que saber leer la fecha.
+**Gancho.** Si los sábados cortas mirando la puerta, tus clientes de siempre lo notan.
+*En pantalla:* La cámara retrocede desde los ojos de Don Ramón, clavados en la puerta, hasta Paco, tenso en el sillón. Texto: «Cortar mirando la puerta». *Audio:* medio segundo de silencio seco tras la frase.
 
-Dani empieza a preguntar la fecha de cumpleaños a los clientes que quieren recibir avisos. Una semana antes, les escribe: «Este mes es tu cumpleaños. Si te cortas antes de la fiesta, el lavado va de nuestra cuenta».
+**Zona de bloqueo.** Y algunos empiezan a probar otra barbería. Se evita organizando el sábado para que nadie sienta prisa.
+*En pantalla:* La cola de la puerta se difumina.
 
-Al año siguiente, Kofi recibe el mensaje de Dani el lunes. El viernes está en su sillón.
+**Paso 1.** Deja cinco minutos entre clientes en las horas punta.
+*En pantalla:* Huecos pequeños entre citas del sábado.
 
-Kofi llega a la fiesta con el afro perfecto. Y esta vez, la que no sabe nada es la otra barbería.
+**Paso 2.** Pasa los servicios largos a días más tranquilos.
+*En pantalla:* Una ficha larga salta del sábado al martes.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 3.** Si vas justo, no metas clientes sin cita en medio. Ofréceles otra hora.
+*En pantalla:* Ramón señala la agenda a un cliente en la puerta.
 
-### Visuales
+**Resultado.** Puede que hagas un corte menos el sábado. Pero no pierdes a tus clientes de toda la vida.
+*En pantalla:* Paco charla con Ramón con calma.
 
-Tarta con velas reflejada en un espejo de otra barbería → Dani mira su agenda sin ninguna vela → sobre de felicitación que vuela hasta Kofi; fiesta con globos y el afro brillando.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 61. El «está bien» que no estaba bien
+<a id="63"></a>
 
-**Consejo:** enseñar el resultado con el espejo de mano y hacer una pregunta concreta antes de cobrar.
+## 63. No premies solo a los nuevos
 
-### Locución
+**Objetivo:** fidelizar · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~36 s (91 palabras)
 
-Javier se mira en el espejo y dice: «Está bien». Álvaro le cobra contento. Javier no vuelve.
+**Gancho.** Tu cliente de siempre lee «primer corte a mitad de precio» y piensa: «¿Y yo?».
+*En pantalla:* Paco, frente al cartel de oferta de Don Ramón, frunce el ceño. Texto: «¿Y yo qué?». *Audio:* medio segundo de silencio seco tras la frase.
 
-«Está bien» no significaba «me encanta». Significaba «no tengo tiempo de discutir». La parte de arriba había quedado demasiado corta, pero Javier tenía una reunión.
+**Zona de bloqueo.** Puedes atraer clientes nuevos sin que los de siempre se sientan olvidados.
+*En pantalla:* Don Ramón descuelga el cartel.
 
-Por suerte, Javier fue educado. Por desgracia, la educación no le trajo de vuelta.
+**Paso 1.** Cambia el gran descuento por un detalle pequeño para el nuevo, como un lavado o un producto.
+*En pantalla:* Cartel nuevo: «Primera visita: lavado de regalo».
 
-Preguntar «¿todo bien?» es como preguntar «¿te ha gustado la comida?» con el camarero delante: todo el mundo dice que sí.
+**Paso 2.** Premia también a quien ya viene. Si trae a un amigo, regalo para los dos.
+*En pantalla:* Paco y su vecino con una toalla cada uno.
 
-Álvaro cambia la pregunta. Con el espejo de mano, enseña la nuca y los lados, y pregunta algo concreto: «Arriba, ¿lo ves de largo como querías, o te quito más o te lo dejo más largo la próxima vez?».
+**Paso 3.** Si haces una promoción, avisa primero a tus habituales.
+*En pantalla:* Mensaje a los clientes de siempre antes de colgar el cartel.
 
-El siguiente cliente que dice «está bien» se lo piensa: «Bueno... la próxima, un poco más largo arriba». Álvaro lo apunta en su ficha.
+**Resultado.** El nuevo se siente bienvenido y el de siempre, valorado. Y ninguno se va molesto.
+*En pantalla:* Paco y su vecino brindan con café en el bar.
 
-Y esta vez, la próxima existe.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="64"></a>
 
-### Visuales
+## 64. Avisa de tus vacaciones con tiempo
 
-Javier sonríe forzado; en su bocadillo de pensamiento, un pelo encogido → camarero con una bandeja y un comensal con el pulgar arriba y gesto de dolor → espejo de mano que gira; la ficha se actualiza con un clic.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~43 s (107 palabras)
 
-## 62. El sábado a toda prisa
+**Gancho.** Cierras sin avisar, tu cliente se corta en otro sitio… y le gusta.
+*En pantalla:* Sergio ante la persiana de Dani con el cartel «Cerrado por vacaciones»; después sale sonriendo de otra barbería. Texto: «Cerrado sin avisar». *Audio:* efecto de persiana bajando.
 
-**Consejo:** planificar la agenda del sábado para no meter prisa al cliente en las horas punta.
+**Zona de bloqueo.** Si avisas con tiempo, se corta antes de que te vayas y vuelve cuando vuelves.
+*En pantalla:* Dani cuelga un cartel en el espejo un mes antes.
 
-### Locución
+**Paso 1.** Avisa con al menos un mes: en el espejo, en el mostrador y en tus redes.
+*En pantalla:* Aviso en tres sitios.
 
-Paco lleva años viniendo los sábados. Y últimamente siente que le cortan con prisa.
+**Paso 2.** Manda un mensaje a tus clientes con las fechas: «Cerramos del 5 al 25 de agosto».
+*En pantalla:* Mensaje enviado.
 
-Don Ramón tiene la sala llena. Corta mirando la puerta. Se salta el lavado. Despide a Paco con la capa todavía en la mano del siguiente.
+**Paso 3.** Abre ya las citas de justo antes y de la vuelta: «Si quieres cortarte antes de irme o al volver, ya puedes reservar».
+*En pantalla:* Casillas del día 4 y del 26 que se llenan.
 
-Paco no dice nada. Pero el sábado siguiente prueba otra barbería, una más tranquila.
+**Resultado.** Te vas tranquilo, vuelves con la agenda llena y ningún cliente tiene que buscar otra barbería.
+*En pantalla:* Dani vuelve moreno; Sergio está en la puerta el día 26.
 
-Por suerte, el sábado está lleno. Por desgracia, Paco ya no se siente invitado. Se siente en una cadena de montaje.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Atender con prisas en hora punta es como un restaurante que te retira el plato antes de terminar: no importa lo buena que estuviera la comida.
+<a id="65"></a>
 
-Ramón revisa su sábado. Deja cinco minutos entre clientes, quita los servicios largos de las horas punta y no acepta clientes sin cita cuando ya va justo.
+## 65. Presenta al barbero nuevo antes de pasarle clientes
 
-Paco vuelve a su sábado de siempre. Esta vez nadie le mira la puerta.
+**Objetivo:** fidelizar · **Gancho:** Identidad y POV (`hooks-video-corto` #33) · **Duración:** ~36 s (89 palabras)
 
-Ramón corta un cliente menos cada sábado. Pero ha dejado de perder clientes de toda la vida.
+**Gancho.** POV: llegas a tu barbería de siempre y te dicen «hoy te atiende otro».
+*En pantalla:* Javier, tenso en el sillón, mira a Leo de reojo; Álvaro, al fondo, cobra a otro cliente. Texto: «Hoy te atiende otro». *Audio:* medio segundo de silencio seco tras la frase.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Zona de bloqueo.** El corte puede salir perfecto y aun así lo pasa mal. El cambio se hace avisando antes.
+*En pantalla:* Álvaro se acerca y presenta a Leo.
 
-### Visuales
+**Paso 1.** Avísale al reservar: «Esta vez te atiende Leo, que trabaja conmigo».
+*En pantalla:* Mensaje de confirmación con la foto de Leo.
 
-Cinta transportadora de clientes atravesando el sillón → camarero que se lleva el plato con el tenedor de Paco todavía dentro → la cinta se detiene; Ramón y Paco charlan con calma mientras el reloj avanza despacio.
+**Paso 2.** Ese día, preséntaselo en persona y cuéntale a Leo, delante del cliente, lo que pone en su ficha.
+*En pantalla:* Apretón de manos entre Javier y Leo.
 
-## 63. La oferta que ofendió a Paco
+**Paso 3.** Acércate al final a ver el resultado.
+*En pantalla:* Álvaro mira el corte y asiente.
 
-**Consejo:** no dar a los nuevos ventajas que humillan a los fieles; premiar también a quien ya viene.
+**Resultado.** El cliente no siente que le han cambiado de barbero. Siente que tiene dos.
+*En pantalla:* A la vez siguiente, Javier reserva directamente con Leo.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Don Ramón cuelga un cartel: «Primer corte, a mitad de precio». Paco, que lleva veinte años pagando el precio completo, lo lee dos veces.
+<a id="66"></a>
 
-Esa tarde, Paco paga lo de siempre y ve entrar a un chaval nuevo que paga la mitad. No dice nada. En casa, sí.
+## 66. Manda pocos mensajes y que sean útiles
 
-Por suerte, el cartel atrae a gente nueva. Por desgracia, también espanta a la de siempre.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~30 s (74 palabras)
 
-Premiar solo al recién llegado es como dar el mejor trozo de tarta al invitado que acaba de entrar, delante del que lleva toda la tarde ayudando en la cocina.
+**Gancho.** Si mandas mensajes cada día, te silencian. Y no verán el importante.
+*En pantalla:* Kofi gira el móvil y pulsa «Silenciar» en el chat de la barbería de Moha. Texto: «Te han silenciado el chat». *Audio:* efecto de clic de silenciar.
 
-Ramón cambia el cartel. El primer corte ya no va a mitad de precio: los nuevos reciben un pequeño detalle. Y cuando un cliente de siempre trae a alguien, se llevan un lavado gratis los dos.
+**Zona de bloqueo.** Tres reglas hacen que lean cada mensaje que les mandas.
+*En pantalla:* Moha borra un mensaje sin enviarlo.
 
-Paco trae a su vecino. Salen los dos con el lavado y la sonrisa.
+**Paso 1.** Solo a quien se ha apuntado.
+*En pantalla:* Lista con casillas de permiso marcadas.
 
-Paco vuelve a hablar bien de la barbería. En voz muy alta. En el bar.
+**Paso 2.** Como mucho, uno a la semana.
+*En pantalla:* Calendario con un solo sobre por semana.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 3.** Siempre útil: huecos que se han liberado, cierres por vacaciones o un consejo de peinado. Nada de «buenos días».
+*En pantalla:* Mensaje: «Hueco libre el jueves a las seis».
 
-### Visuales
+**Resultado.** Tus clientes leen tus mensajes porque saben que cuando escribes, es por algo.
+*En pantalla:* Kofi lee el aviso y reserva.
 
-Cartel enorme con «50 %» que proyecta sombra sobre Paco → tarta repartida: el trozo grande al recién llegado y una miga a Paco → cartel nuevo; Paco y su vecino brindan con café en la barra del bar.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 64. Las vacaciones que nadie avisó
+<a id="67"></a>
 
-**Consejo:** avisar de los cierres con semanas de antelación y abrir ya las citas de antes y de la vuelta.
+## 67. Crea un detalle que solo tengas tú
 
-### Locución
+**Objetivo:** fidelizar · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~36 s (90 palabras)
 
-Sergio llega a la barbería de Dani un lunes de agosto. Persiana bajada. Un folio pegado: «Cerrado por vacaciones hasta el 25».
+**Gancho.** ¿Qué tiene tu barbería que no tenga la de enfrente?
+*En pantalla:* Dos barberías idénticas, una frente a otra; Raúl, en medio de la calle, duda. Texto: «¿Por qué tú y no la de enfrente?». *Audio:* medio segundo de silencio seco tras la frase.
 
-Sergio tiene una boda el sábado. Se corta en la primera barbería que encuentra abierta. Y le gusta.
+**Zona de bloqueo.** Si tu cliente no sabe contestar, le da igual ir a otra. Un detalle propio, siempre igual, lo cambia.
+*En pantalla:* Don Ramón calienta una toalla.
 
-Por suerte, Dani descansa. Por desgracia, Sergio descubre que hay más barberías en el barrio.
+**Paso 1.** Elige algo corto que puedas hacer con todos. Por ejemplo, una toalla templada en la nuca al terminar.
+*En pantalla:* Vapor saliendo de la toalla.
 
-Cerrar sin avisar es como cortar una carretera sin poner el desvío: la gente encuentra otro camino... y se acostumbra a él.
+**Paso 2.** Hazlo siempre, con todos los clientes, en el mismo momento.
+*En pantalla:* La misma toalla sobre tres clientes distintos.
 
-Al año siguiente, Dani avisa en junio: en el espejo, en el mostrador, en sus redes y con un mensaje a sus clientes. «Cerramos del 5 al 25 de agosto. Si quieres cortarte antes o justo a la vuelta, ya puedes reservar».
+**Paso 3.** Que dure poco: treinta segundos bastan.
+*En pantalla:* Un cronómetro marca 30 segundos.
 
-Sergio reserva el día 4. Y el 26.
+**Resultado.** Tu cliente reconoce tu barbería sin mirar el cartel. Y cuando recomiende, dirá: «Ve a la de la toalla».
+*En pantalla:* Raúl, en la oficina, le dice a un compañero: «La de la toalla».
 
-Dani se va de vacaciones tranquilo. Y vuelve con la agenda llena... y moreno.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="68"></a>
 
-### Visuales
+## 68. Pregunta qué cambiarían y cámbialo
 
-Persiana bajada bajo un sol de agosto; Sergio con el traje de boda en una percha → carretera cortada sin desvío; coches que se van por un camino de tierra → cartel de desvío hacia el calendario; Dani vuelve en bañador con la agenda brillando.
+**Objetivo:** fidelizar · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~36 s (90 palabras)
 
-## 65. El cliente que heredó Leo
+**Gancho.** Tus clientes saben qué falla en tu barbería. Solo hay que preguntarles bien.
+*En pantalla:* Raúl, en la sala de espera, busca un enchufe para cargar el móvil y no lo encuentra. Texto: «Ellos saben qué falla». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-**Consejo:** avisar al cliente antes de pasarle a otro barbero y presentárselo en persona.
+**Zona de bloqueo.** Pregunta, cambia una cosa y cuéntalo. Así ven que su opinión cuenta.
+*En pantalla:* Raúl deja una tarjeta en una cajita.
 
-### Locución
+**Paso 1.** Deja una tarjeta en la sala de espera: «¿Qué cambiarías de la barbería?».
+*En pantalla:* Clientes que escriben en las tarjetas.
 
-Javier entra para su corte con Álvaro. Y se lo encuentra atendiendo a otro. «Hoy te atiende Leo», le dicen. Javier no conoce a Leo.
+**Paso 2.** Elige lo que más se repita y sea fácil de cambiar: un cargador, el wifi o un café recién hecho.
+*En pantalla:* Las tarjetas se ordenan en montones.
 
-Leo lo hace bien. Pero Javier pasa cuarenta minutos tenso, mirando el espejo como quien vigila a un conductor en prácticas. Al mes siguiente no vuelve.
+**Paso 3.** Cámbialo y pon un cartelito: «Lo pedisteis, lo hemos cambiado».
+*En pantalla:* El cartelito se enciende como un neón.
 
-Por suerte, el corte salió bien. Por desgracia, a Javier le sentó mal la sorpresa.
+**Resultado.** Tus clientes ven que su opinión cuenta. Y quien siente que le escuchas, vuelve.
+*En pantalla:* Raúl se sienta, conecta el móvil y se pone a charlar.
 
-Cambiar de barbero a un cliente sin avisar es como cambiar de piloto en mitad del vuelo sin decir nada por megafonía.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Álvaro cambia la forma de hacerlo. Si un cliente va a pasar a Leo, se lo dice al reservar. Ese día se lo presenta, le cuenta a Leo delante del cliente lo que pone en su ficha y se acerca a ver el resultado al final.
+<a id="69"></a>
 
-Javier se sienta con Leo. Ya sabe quién es. Y sabe que Álvaro está cerca.
+## 69. Trata al adolescente como a un cliente de verdad
 
-La vez siguiente, Javier reserva directamente con Leo. Y Álvaro, por primera vez, siente un poco de celos.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #15) · **Duración:** ~30 s (76 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Atender rápido al chaval de catorce años puede costarte un cliente de treinta años.
+*En pantalla:* Zoom out desde Nico, con catorce años, en el sillón hasta Nico adulto en el mismo sillón. Texto: «14 años hoy, 30 de cliente». *Audio:* entrada limpia de música, por debajo de la voz.
 
-### Visuales
+**Zona de bloqueo.** Ese chaval elige barbería ahora. Si le tratas como a un cliente de verdad, se queda.
+*En pantalla:* Leo escucha a Nico con atención.
 
-Javier aferrado a los reposabrazos como en un avión con turbulencias → cabina de avión con un piloto nuevo sin presentación → Álvaro presenta a Leo con un apretón de manos; despegue suave.
+**Paso 1.** Pregúntale qué corte quiere y dónde lo ha visto. Escúchale como a cualquiera.
+*En pantalla:* Nico enseña la foto de un futbolista.
 
-## 66. El grupo que todos silenciaban
+**Paso 2.** Explícale qué número usas y cómo peinarse para clase.
+*En pantalla:* Leo le enseña la máquina.
 
-**Consejo:** enviar como mucho un mensaje a la semana a quien se apuntó, y que sea siempre útil.
+**Paso 3.** Despídele como a cualquier cliente. Con su nombre.
+*En pantalla:* Leo le choca la mano: «Hasta la próxima, Nico».
 
-### Locución
+**Resultado.** Ese chaval vuelve. Y vuelve con sus amigos.
+*En pantalla:* Una semilla crece hasta un árbol; Nico entra con dos amigos.
 
-Moha crea un canal de mensajes con sus clientes. En una semana, envía doce mensajes. A la segunda semana, la mitad lo ha silenciado.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Ofertas, fotos, chistes, buenos días. Todo con buena intención. Pero en el móvil de Kofi, Moha compite con su familia, su jefe y su equipo de fútbol.
+<a id="70"></a>
 
-Por suerte, Moha tiene ganas de comunicarse. Por desgracia, sus clientes tienen ganas de silencio.
+## 70. Cobra lo mismo, te corte quien te corte
 
-Un canal de mensajes es como una tienda con altavoz en la puerta: si anuncia algo cada cinco minutos, la gente cruza de acera.
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~37 s (92 palabras)
 
-Moha cambia las normas: como mucho un mensaje a la semana, siempre útil. Huecos que se liberan, un consejo de peinado para el verano, el aviso de las fiestas. Y solo para quien se ha apuntado.
+**Gancho.** Si el mismo corte cuesta doce con uno y quince con otro, desconfían.
+*En pantalla:* Dos tickets lado a lado, doce euros con Leo y quince con otro barbero; Iván los compara. Texto: «Mismo corte, distinto precio». *Audio:* efecto de golpe seco al juntarse los tickets.
 
-Kofi, que lo tenía silenciado, ve un aviso: hueco libre el jueves a las seis. Reserva.
+**Zona de bloqueo.** Tu cliente empieza a pensar que le cobras a ojo. Se ordena con una carta.
+*En pantalla:* Leo cuelga una carta única en la pared.
 
-El canal vuelve a funcionar. Los chistes de Moha se han quedado sin público.
+**Paso 1.** Mismos servicios y mismos precios para todo el equipo.
+*En pantalla:* Una sola lista de precios.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Si quieres cobrar distinto por un barbero sénior, ponlo por escrito y que se vea al reservar.
+*En pantalla:* Dos columnas: «Sénior» y «Júnior».
 
-### Visuales
+**Paso 3.** Nada de regalos sueltos: un lavado gratis solo si está en una promoción para todos.
+*En pantalla:* Leo guarda la toalla de los lavados gratis.
 
-Móvil de Kofi que vibra hasta caerse de la mesa → tienda con un altavoz enorme y gente cruzando de acera → un único mensaje cae suave como una hoja; Kofi lo atrapa y reserva.
+**Resultado.** Tu cliente sabe lo que va a pagar antes de sentarse. Y confía en ti.
+*En pantalla:* El ticket de Iván coincide con la carta con un «clinc».
 
-## 67. La toalla de Don Ramón
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** crear un pequeño ritual propio que el cliente reconozca y solo encuentre en tu barbería.
+<a id="71"></a>
 
-### Locución
+## 71. Pregunta al cliente que dejó de venir
 
-Raúl prueba tres barberías en un mes. Al final no recuerda cuál era cuál.
+**Objetivo:** fidelizar · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~41 s (103 palabras)
 
-Las tres cortan bien. Las tres tienen sillones negros y música de fondo. Las tres le despiden con un «hasta la próxima».
+**Gancho.** ¿Por qué dejó de venir aquel cliente de cada mes? No lo adivines.
+*En pantalla:* Dani mira la agenda con el nombre de Sergio tachado y un sillón vacío. Texto: «¿Por qué dejó de venir?». *Audio:* medio segundo de silencio seco tras la frase.
 
-Por suerte, todas hacen bien su trabajo. Por desgracia, ninguna se le queda en la cabeza.
+**Zona de bloqueo.** Pregúntaselo con un mensaje humilde. La respuesta puede arreglar un fallo que te está costando más clientes.
+*En pantalla:* Dani coge el móvil.
 
-Una barbería sin un detalle propio es como una canción sin estribillo: puede sonar bien, pero no la tarareas al salir.
+**Paso 1.** Escríbele sin reproches: «Te echo de menos por aquí. No quiero convencerte de nada, solo saber si hice algo mal».
+*En pantalla:* Dani escribe con calma.
 
-Don Ramón decide tener su estribillo. Al terminar cada corte, pone una toalla templada en la nuca, un toque de colonia fresca y le enseña al cliente la parte de atrás con el espejo de mano. Siempre igual. Treinta segundos.
+**Paso 2.** Lee la respuesta sin defenderte. Por ejemplo: «Los sábados siempre esperaba más de media hora».
+*En pantalla:* La respuesta de Sergio en pantalla.
 
-Raúl vuelve a probar. Al sentir la toalla en la nuca, piensa: «Ah, es aquí».
+**Paso 3.** Arréglalo, dale las gracias y dile que la puerta está abierta.
+*En pantalla:* El reloj del sábado se reorganiza.
 
-Ya no prueba más barberías. Y en la oficina, cuando alguien pregunta dónde cortarse, contesta: «En la de la toalla».
+**Resultado.** Puede que vuelva o puede que no. Pero has arreglado un fallo que les pasaba también a otros clientes.
+*En pantalla:* Sergio cruza de vuelta a la barbería de Dani.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="72"></a>
 
-Tres barberías idénticas que se superponen y se confunden → partitura sin estribillo con notas que se caen → vapor de la toalla templada con notas musicales; Raúl cierra los ojos y sonríe.
+## 72. Guarda huecos para tus clientes de siempre
 
-## 68. El enchufe de Raúl
+**Objetivo:** fidelizar · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~35 s (87 palabras)
 
-**Consejo:** preguntar a los clientes qué cambiarían, aplicar algo y contar que lo has cambiado.
+**Gancho.** La reserva online puede llenar tu sábado y dejar fuera a los de siempre.
+*En pantalla:* Paco gira el móvil hacia cámara: «Sábado: completo». Texto: «Sábado lleno. Sin sitio para Paco». *Audio:* efecto de golpe seco al aparecer «completo».
 
-### Locución
+**Zona de bloqueo.** Se evita guardando unos pocos huecos para tus habituales, con fecha límite.
+*En pantalla:* Paco guarda el móvil, decepcionado.
 
-Raúl siempre llega con el móvil al cinco por ciento. Y siempre pregunta lo mismo: «¿Tienes un enchufe?».
+**Paso 1.** Reserva unos pocos huecos de tus días fuertes para tus habituales.
+*En pantalla:* Casillas doradas con candado.
 
-Dani le señala uno detrás del lavacabezas. Raúl pasa la espera de pie, junto a la pared, vigilando el cable.
+**Paso 2.** Ponles una fecha límite. Si el jueves por la tarde nadie los ha pedido, ábrelos a todos.
+*En pantalla:* El candado se abre el jueves por la tarde.
 
-Por suerte, el enchufe existe. Por desgracia, está en el peor sitio del local.
+**Paso 3.** Díselo a tus habituales: «Si quieres el sábado, pídemelo antes del jueves».
+*En pantalla:* Paco llama el jueves.
 
-Una sugerencia que se repite es como una piedra en el zapato: puedes seguir andando, pero cada paso te la recuerda.
+**Resultado.** El sábado sigue lleno. Y tus clientes de siempre siguen teniendo su hueco.
+*En pantalla:* Paco se sienta en el hueco de las diez.
 
-Dani pone un cargador en la zona de espera. Y deja una tarjeta para los clientes: «¿Qué cambiarías de la barbería?». Las respuestas: wifi, revistas de este año y que el café no sea de hace tres horas.
-
-Dani cambia las tres cosas y pone un cartelito: «Lo pedisteis, lo hemos cambiado».
-
-Raúl se sienta y conecta. Por primera vez, deja el móvil para hablar.
-
-Ahora todos se quedan más rato en la sala de espera. Y vuelven.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Batería de móvil al 5 % parpadeando en rojo → Raúl en cuclillas junto al lavacabezas con un cable tenso → cargador en la mesa, café humeante, revistas nuevas; el cartelito se enciende como un neón.
-
-## 69. El primer degradado de Nico
-
-**Consejo:** tratar al cliente adolescente como a cualquier otro; puede ser tu cliente durante décadas.
-
-### Locución
-
-Nico tiene catorce años y entra solo por primera vez en una barbería. Leo le atiende rápido y sin mirarle mucho, porque detrás espera un cliente «de verdad».
-
-Nico sale con un degradado correcto y la sensación de que molestaba. El mes siguiente se va con sus amigos a otra barbería.
-
-Por suerte, Nico pagó como cualquiera. Por desgracia, no le trataron como a cualquiera.
-
-Un cliente adolescente es como una semilla: parece poca cosa, pero lo que plantas hoy da sombra durante treinta años.
-
-Leo cambia el trato. Le pregunta a Nico qué corte quiere y dónde lo ha visto. Le explica qué número usa y cómo peinarse para clase. Le atiende como a cualquier cliente.
-
-Nico vuelve el mes siguiente. Con dos amigos.
-
-Leo tiene tres clientes nuevos. Y un problema: ahora todos quieren el corte de un futbolista distinto cada semana.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Nico diminuto en un sillón gigante → semilla en una maceta que se convierte en árbol con la cara de Nico adulto → Leo le enseña el espejo; entran Nico y dos amigos con fotos de futbolistas en el móvil.
-
-## 70. El precio que cambiaba según el barbero
-
-**Consejo:** tener una carta con los mismos precios y servicios sea quien sea el barbero, o diferencias por escrito.
-
-### Locución
-
-Iván paga doce euros cuando le corta Leo y quince cuando le corta Álvaro. Por el mismo corte.
-
-A veces Leo le hace el lavado gratis. A veces Álvaro se lo cobra. Iván ya no sabe cuánto va a pagar. Y empieza a sentir que le cobran a ojo.
-
-Por suerte, a veces paga menos. Por desgracia, nunca sabe cuándo.
-
-Un precio que cambia sin explicación es como una báscula que cada día marca una cosa: aunque acierte, ya no te la crees.
-
-Álvaro hace una carta clara: mismos servicios, mismo precio, sea quien sea el barbero. Si algún día quiere distinguir entre barbero sénior y júnior, lo pondrá por escrito y se verá al reservar.
-
-Iván mira la carta y elige. Paga lo que pone. Sin sorpresas.
-
-Iván vuelve a confiar. Leo ya no puede regalar lavados a los amigos.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Dos cajas registradoras que escupen tickets distintos para el mismo corte → báscula que salta de número en número → carta enmarcada; el ticket de Iván coincide con la carta con un «clinc».
-
-## 71. Sergio se fue a la de enfrente
-
-**Consejo:** escribir con humildad al cliente que dejó de venir y preguntar qué falló.
-
-### Locución
-
-Sergio se cortó con Dani cada mes durante tres años. Ahora pasa por delante de su barbería... camino de la de enfrente.
-
-Dani lo ve cada mes por el cristal. Se enfada. Lo comenta con Leo. Pero nunca le pregunta nada.
-
-Por suerte, Sergio no ha dejado de cortarse. Por desgracia, ya no lo hace con Dani.
-
-Perder a un cliente sin preguntarle es como suspender un examen y no mirar la corrección: vuelves a fallar lo mismo en el siguiente.
-
-Dani le escribe un mensaje corto: «Sergio, te echo de menos por aquí. No quiero convencerte de nada. Solo saber si hice algo mal». Sergio contesta: los sábados siempre tenía que esperar más de media hora.
-
-Dani cambia cómo organiza los sábados. Le da las gracias. Y le dice que la puerta está abierta.
-
-Sergio no vuelve al mes siguiente. Vuelve al otro.
-
-Dani ha arreglado algo que le pasaba a más clientes. Ahora es la barbería de enfrente la que mira por el cristal.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Sergio cruza la calle mientras Dani le mira tras el cristal con los brazos cruzados → examen suspendido arrugado en una papelera → Dani escribe el mensaje; el reloj de los sábados se reorganiza; Sergio cruza de vuelta.
-
-## 72. Los huecos de los de siempre
-
-**Consejo:** guardar unos pocos huecos de los días punta para los habituales y liberarlos si no los piden.
-
-### Locución
-
-Paco lleva veinte años cortándose los sábados con Don Ramón. Desde que hay reserva online, el sábado se llena en dos horas. Con clientes que Paco no conoce.
-
-Paco no reserva con el móvil. Llama el jueves. Para entonces, no queda nada.
-
-Por suerte, el sábado está lleno. Por desgracia, Paco se ha quedado fuera de su propio sábado.
-
-Dejar sin sitio a los clientes de toda la vida es como dar la llave de casa a todo el barrio y quedarte tú en la puerta.
-
-Ramón guarda unos pocos huecos del sábado para sus habituales. Si el jueves por la tarde nadie los ha pedido, los abre para todos.
-
-Paco llama el jueves. «Tu hueco de las diez, Paco». Paco cuelga feliz.
-
-El sábado sigue lleno. Y Paco le cuenta a todo el bar que tiene «sitio reservado de por vida».
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Paco ante la barbería con la puerta cerrada mientras desconocidos entran con móviles como llaves → llavero enorme repartido por todo el barrio → agenda del sábado con dos huecos dorados; Paco se sienta en el de las diez.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
 <a id="bloque-5"></a>
 
-# Bloque 5 · Más tiempo libre sin perder dinero
+# Bloque 5 · Marketing para atraer clientes
 
-## 73. Menos cabezas, misma caja
+<a id="73"></a>
 
-**Consejo:** hacer la cuenta antes de subir el precio: a veces, con menos clientes se ingresa lo mismo trabajando menos horas.
+## 73. Graba el antes y el después
 
-### Locución
+**Objetivo:** marketing · **Gancho:** Prueba y comparación (`hooks-video-corto` #45) · **Duración:** ~40 s (101 palabras)
 
-Dani corta cuarenta clientes a la semana a quince euros. Seiscientos euros. Y trabaja cincuenta horas.
+**Gancho.** Así entró. Así salió. Es el vídeo que más clientes puede traerte.
+*En pantalla:* Pablo con el corte terminado y, de golpe, Pablo antes de entrar. Texto: «Así entró / así salió». *Audio:* efecto de whoosh en el cambio de plano.
 
-Cada vez que quiere tomarse una tarde libre, hace la cuenta y se le quitan las ganas: menos clientes, menos dinero.
+**Zona de bloqueo.** Se graba en un minuto si sigues tres reglas. La primera, antes de encender la cámara.
+*En pantalla:* Dani levanta el móvil para grabar.
 
-Por suerte, a Dani no le faltan clientes. Por desgracia, tampoco le sobra ni un minuto.
+**Paso 1.** Pide permiso al cliente antes de empezar. Si dice que no, no se graba.
+*En pantalla:* Pablo levanta el pulgar.
 
-Un día hace otra cuenta. Si cobra dieciocho, con treinta y cuatro clientes ingresa seiscientos doce euros. Seis cortes menos. Casi una tarde entera.
+**Paso 2.** Graba el antes y el después desde el mismo sitio, con la misma luz y el mismo ángulo.
+*En pantalla:* Dos marcas en el suelo para el trípode.
 
-Trabajar barato para tener más clientes es como correr más deprisa en una cinta: sudas más, pero no llegas a ningún sitio.
+**Paso 3.** Empieza el vídeo por el resultado y luego enseña el antes. Lo bueno, primero.
+*En pantalla:* El vídeo empieza con el degradado y salta al pelo largo.
 
-Dani compara precios del barrio, se asegura de que su trabajo lo vale y sube el precio con un mes de aviso. Algunos clientes se van. La mayoría se queda.
+**Resultado.** Quien lo ve entiende en dos segundos lo que sabes hacer. Y eso es lo que le hace reservar.
+*En pantalla:* Un móvil ajeno ve el vídeo y pulsa «Reservar».
 
-El viernes, Dani cierra a las cinco. Por primera vez en años.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-La caja no lo nota. Dani, sí: no sabe qué hacer un viernes por la tarde.
+<a id="74"></a>
 
-Gestiona tus citas y tu peluquería con Trimfy.
+## 74. Sal tú en tus vídeos
 
-### Visuales
+**Objetivo:** marketing · **Gancho:** Contraintuitivo (`hooks-video-corto` #21) · **Duración:** ~34 s (86 palabras)
 
-Dani corre en una cinta hecha de cabezas que pasan → pizarra con 40 × 15 y 34 × 18 escritos con tiza → la cinta se para; Dani sale a la calle bajo un sol de viernes y mira a los lados, perdido.
+**Gancho.** Tus clientes no eligen unas tijeras. Eligen a una persona.
+*En pantalla:* Moha entra en plano ya hablando y aparta unas tijeras gigantes que ocupan la pantalla. Texto: «Te eligen a ti». *Audio:* el audio arranca en la primera sílaba, sin respiración.
 
-## 74. Las tareas que Leo podía hacer
+**Zona de bloqueo.** Si en tus redes solo salen cortes, nadie sabe quién eres. Deja que te conozcan.
+*En pantalla:* Kofi ve a Moha en su móvil y sonríe.
 
-**Consejo:** separar lo que solo puedes hacer tú de lo que puede hacer otro, y delegarlo.
+**Paso 1.** Sal en algunos vídeos hablando a cámara: quién eres y qué cortes te gustan.
+*En pantalla:* Moha habla delante del espejo.
 
-### Locución
+**Paso 2.** Enseña cómo trabajas: cómo saludas, cómo preguntas al cliente y cómo explicas.
+*En pantalla:* Moha charla con Kofi mientras le corta.
 
-Álvaro es el dueño, el barbero más rápido... y también el que lava, barre, cobra, contesta y repone el papel.
+**Paso 3.** No hace falta ser actor. Habla como hablas en el sillón.
+*En pantalla:* Moha se ríe de una toma fallida.
 
-Cada cliente le ocupa cuarenta minutos. Solo veinticinco son de corte. El resto, tareas que podría hacer otro.
+**Resultado.** Cuando un cliente nuevo entra, siente que ya te conoce. Y entrar le cuesta mucho menos.
+*En pantalla:* Un cliente nuevo saluda a Moha por su nombre.
 
-Mientras tanto, Leo, el aprendiz, espera a que le dejen hacer algo.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Por suerte, Álvaro sabe hacerlo todo. Por desgracia, lo hace todo.
+<a id="75"></a>
 
-Hacerlo todo tú es como ser el delantero de un equipo y sacar también los saques de banda: llegas al área sin aire.
+## 75. Que tu escaparate se entienda en tres segundos
 
-Álvaro hace una lista: qué solo puede hacer él y qué puede aprender Leo. Leo lava, prepara al cliente, cobra y limpia el puesto. Álvaro corta.
+**Objetivo:** marketing · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~29 s (73 palabras)
 
-Ahora Álvaro hace los mismos cortes en menos horas. Y el viernes se va antes a casa.
+**Gancho.** El que pasa por tu calle mira tu escaparate unos tres segundos.
+*En pantalla:* Sergio pasa caminando ante el escaparate de Álvaro; un cronómetro marca tres segundos. Texto: «3 segundos para entenderte». *Audio:* efecto de tic de cronómetro.
 
-Leo aprende más rápido de lo que esperaba. Tanto, que ya quiere hacer también los cortes.
+**Zona de bloqueo.** En ese tiempo tiene que entender qué haces. Tres cosas, y nada más.
+*En pantalla:* El escaparate se llena de carteles y Sergio sigue de largo.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 1.** Qué eres, en letras grandes: «Barbería».
+*En pantalla:* Rótulo grande en el cristal.
 
-### Visuales
+**Paso 2.** Una foto de un corte, a la altura de los ojos.
+*En pantalla:* Una sola foto de un degradado.
 
-Álvaro con ocho brazos: escoba, toalla, teléfono, datáfono, máquina... → campo de fútbol con el delantero sacando de banda, agotado → lista partida en dos columnas; Leo recoge la escoba y la toalla; Álvaro sale con la chaqueta al hombro.
+**Paso 3.** El precio del corte y un código para reservar.
+*En pantalla:* «Corte 15 €» y el código debajo.
 
-## 75. El corte de treinta que duraba cuarenta
+**Resultado.** El que pasa lo entiende sin pararse. Y el que necesita un corte entra.
+*En pantalla:* Sergio se para, lee y entra.
 
-**Consejo:** cronometrar la duración real de cada servicio y ajustar la agenda para cerrar a tu hora.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Locución
+<a id="76"></a>
 
-En la agenda de Moha, un corte dura treinta minutos. En la vida real, cuarenta. Por eso Moha cierra cada día a las nueve y media en vez de a las ocho.
+## 76. Enseña tus precios
 
-Diez minutos por cliente. Nueve clientes. Hora y media que se arrastra por todo el día. El último cliente siempre espera. Moha siempre llega tarde a cenar.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~31 s (77 palabras)
 
-Por suerte, todos los clientes se cortan. Por desgracia, Moha lo paga con su tiempo.
+**Gancho.** Si tus precios no se ven, hay gente que no entra por miedo.
+*En pantalla:* Javier, ante la puerta sin precios, se lleva la mano a la cartera, duda y se va. Texto: «¿Será caro? Mejor no entro». *Audio:* medio segundo de silencio seco tras la frase.
 
-Una agenda con tiempos falsos es como un navegador que no cuenta los semáforos: siempre llegas más tarde de lo que te dijo.
+**Zona de bloqueo.** Creen que será caro aunque no lo sea. Ponlos donde los busquen.
+*En pantalla:* Javier, desde lejos, mira atrás.
 
-Moha cronometra sus servicios durante una semana y pone en la agenda lo que de verdad dura cada uno. Al hacerlo, descubre otra cosa: abre a las diez, pero no da citas hasta las once porque «a esa hora nadie viene». Abre esa hora en la agenda.
+**Paso 1.** En la puerta o el escaparate, con los tres servicios más pedidos.
+*En pantalla:* Lista corta pegada en el cristal.
 
-Mismos nueve clientes. Misma caja. Y a las ocho, persiana abajo.
+**Paso 2.** En tus redes y en tu ficha de Google.
+*En pantalla:* Los precios en el perfil.
 
-Moha llega a cenar. La cena todavía está caliente.
+**Paso 3.** Con el precio exacto. Nada de «consultar».
+*En pantalla:* La palabra «consultar» se tacha y aparece «15 €».
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Resultado.** El que tenía dudas sabe lo que va a pagar antes de entrar. Y entra tranquilo.
+*En pantalla:* Javier abre la puerta.
 
-### Visuales
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Agenda con bloques que se estiran como chicle → coche parado en un semáforo tras otro con un navegador mintiendo → cronómetro sobre la encimera; la persiana baja a las 20:00 y un plato humea en casa.
+<a id="77"></a>
 
-## 76. La cita con su hijo
+## 77. Enseña el corte terminado en el primer segundo
 
-**Consejo:** bloquear en la agenda tu tiempo personal igual que si fuera la cita de un cliente.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~30 s (74 palabras)
 
-### Locución
+**Gancho.** Si tu vídeo empieza barriendo pelo, la gente desliza antes de ver tu trabajo.
+*En pantalla:* Un dedo desliza un vídeo de Leo barriendo; luego aparece el corte terminado de Iván. Texto: «Primero, el resultado». *Audio:* efecto de sonido de deslizar.
 
-El hijo de Álvaro juega su primer partido el jueves a las seis. Álvaro se lo promete. A las cinco, un cliente pide el hueco de las seis. Y Álvaro dice que sí.
+**Zona de bloqueo.** Basta con cambiar el orden: lo mejor, primero.
+*En pantalla:* El vídeo se reordena.
 
-No es la primera vez. El dentista, el gimnasio, la comida con su hermano: todo se mueve cuando aparece un cliente.
+**Paso 1.** Primer segundo: el corte terminado, de cerca y con buena luz.
+*En pantalla:* Primer plano del degradado de Iván.
 
-Por suerte, el negocio va bien. Por desgracia, la vida de Álvaro va en los huecos que sobran.
+**Paso 2.** Luego, el proceso en pasos rápidos.
+*En pantalla:* Cortes rápidos de la máquina y la tijera.
 
-Un tiempo personal que no está en la agenda es como un plato sin tapa en una cocina llena: cualquiera mete la cuchara.
+**Paso 3.** Al final, otra vez el resultado y dónde reservar.
+*En pantalla:* Iván gira la cabeza; aparece el enlace.
 
-Álvaro bloquea en la agenda el jueves a las seis igual que bloquea a un cliente. Y la comida con su hermano. Y el dentista. Esas horas no aparecen como libres.
+**Resultado.** Lo que mejor sabes hacer se ve antes de que deslicen. Y se quedan a ver el resto.
+*En pantalla:* El dedo se detiene sobre el vídeo de Leo.
 
-El jueves a las cinco, alguien busca hueco a las seis. La agenda le ofrece las siete y media. Y lo acepta.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-A las seis, Álvaro está en la grada. Su hijo marca. Y el cliente se corta igual, una hora y media más tarde.
+<a id="78"></a>
 
-Gestiona tus citas y tu peluquería con Trimfy.
+## 78. Publica poco, pero cada semana
 
-### Visuales
+**Objetivo:** marketing · **Gancho:** Contraintuitivo (`hooks-video-corto` #22) · **Duración:** ~32 s (81 palabras)
 
-Agenda con un hueco amarillo de «partido» que se llena de clientes → cucharas que entran en un plato sin tapa → candado sobre el bloque del jueves; grada con Álvaro celebrando un gol.
+**Gancho.** No necesitas publicar todos los días. Lo que funciona es no desaparecer.
+*En pantalla:* El calendario de Dani: rachas de publicaciones y semanas enteras vacías. Texto: «Poco, pero cada semana». *Audio:* medio segundo de silencio seco tras la frase.
 
-## 77. Las veinte llamadas de cada tarde
+**Zona de bloqueo.** Un ritmo que puedas mantener cada semana vale más que una racha que abandonas.
+*En pantalla:* Pablo busca a Dani en redes y no encuentra nada reciente.
 
-**Consejo:** automatizar los recordatorios y las confirmaciones en vez de llamar uno a uno.
+**Paso 1.** Elige cuántos vídeos puedes hacer a la semana sin agobiarte. Por ejemplo, dos.
+*En pantalla:* Dos marcas por semana.
 
-### Locución
+**Paso 2.** Elige días fijos. Por ejemplo, martes y viernes.
+*En pantalla:* Martes y viernes iluminados.
 
-Cada tarde, al cerrar, Don Ramón hace veinte llamadas. Una por cada cita del día siguiente.
+**Paso 3.** Graba de una vez varios en un día tranquilo y déjalos preparados.
+*En pantalla:* Dani graba varios vídeos seguidos un lunes por la mañana.
 
-La mitad no lo coge. A la otra mitad le pilla conduciendo. Ramón deja mensajes, vuelve a llamar y apunta respuestas. Una hora cada día, después de cerrar.
+**Resultado.** Tus vecinos te ven cada semana. Y cuando necesitan un corte, piensan en ti.
+*En pantalla:* Pablo ve el vídeo del viernes y reserva.
 
-Por suerte, sus clientes se acuerdan de la cita. Por desgracia, Ramón se olvida de cenar.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Llamar uno por uno es como regar el jardín con un vaso: llega a todas las plantas, pero te pasas la tarde yendo y viniendo.
+<a id="79"></a>
 
-Ramón activa los recordatorios automáticos: cada cliente recibe un mensaje el día antes con su hora y un botón para confirmar o cambiar la cita. Ramón solo llama a quien no responde.
+## 79. Di tu barrio en cada publicación
 
-La primera tarde, de veinte clientes, confirman dieciocho. Ramón hace dos llamadas.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~34 s (86 palabras)
 
-Cinco horas libres a la semana. Las mismas citas. Y una cena a su hora.
+**Gancho.** Si publicas cortes sin decir dónde estás, le gustas a gente que nunca vendrá.
+*En pantalla:* Zoom out desde el móvil de Álvaro hasta un mapa con corazones en otra ciudad. Texto: «Likes de otra ciudad». *Audio:* efecto de «pop» de cada corazón.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Zona de bloqueo.** Los que pueden reservar viven cerca. Hay que hablarles a ellos.
+*En pantalla:* El mapa se acerca al barrio de Álvaro.
 
-### Visuales
+**Paso 1.** Pon la ubicación en cada publicación.
+*En pantalla:* Etiqueta de ubicación sobre el vídeo.
 
-Ramón con un teléfono en cada oreja y una lista que llega al suelo → jardín regado con un vaso que va y viene → aspersor que riega todo a la vez; Ramón cena tranquilo.
+**Paso 2.** Di el nombre de tu barrio en el texto y en voz alta: «Barbería en el centro de…».
+*En pantalla:* Álvaro dice el nombre del barrio a cámara.
 
-## 78. La hora de contar monedas
+**Paso 3.** Graba de vez en cuando en tu calle, para que te reconozcan al pasar.
+*En pantalla:* Álvaro graba en la puerta, con la panadería de al lado.
 
-**Consejo:** aceptar pago con tarjeta y móvil para cerrar la caja en minutos.
+**Resultado.** Te ve gente que vive cerca. Que es la gente que de verdad puede reservar.
+*En pantalla:* Un vecino reconoce la fachada y entra.
 
-### Locución
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Cada noche, Dani pasa una hora contando monedas. Y cada semana, otra hora en la cola del banco.
+<a id="80"></a>
 
-Cuenta, recuenta, se equivoca, vuelve a empezar. Monedas de veinte, de diez, billetes doblados. Cuando cuadra, ya es noche cerrada.
+## 80. Contesta a todas tus reseñas
 
-Por suerte, la caja casi siempre cuadra. Por desgracia, cuadrarla le lleva una hora.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~36 s (90 palabras)
 
-Cobrar solo en efectivo es como fregar a mano en una casa con lavavajillas: funciona, pero te roba la tarde.
+**Gancho.** Una reseña mala sin respuesta la leen todos los que te buscan.
+*En pantalla:* Raúl gira el móvil: una reseña de una estrella sin respuesta. Texto: «1 estrella sin respuesta». *Audio:* efecto de golpe seco al aparecer la estrella.
 
-Dani acepta tarjeta y pago con el móvil, y ve el resumen del día en una pantalla. Sigue aceptando efectivo, pero ahora es una parte pequeña de la caja.
+**Zona de bloqueo.** Y lo que más miran es cómo contestas. Hay una forma para las buenas y otra para las malas.
+*En pantalla:* Don Ramón se pone las gafas para leerla.
 
-Esa noche cuenta las pocas monedas en cinco minutos. Comprueba el resumen en dos.
+**Paso 1.** A las buenas: gracias, con el nombre del cliente.
+*En pantalla:* «Gracias, Raúl, nos vemos pronto».
 
-Sale a la calle con una hora de más. Y no echa de menos la cola del banco.
+**Paso 2.** A las malas: con calma, sin discutir. Pide perdón por lo que falló y ofrece arreglarlo en persona.
+*En pantalla:* Ramón respira hondo antes de escribir.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 3.** Contesta en pocos días, no en meses.
+*En pantalla:* Un calendario con la respuesta al día siguiente.
 
-### Visuales
+**Resultado.** Quien lee tus reseñas ve a alguien que cuida a sus clientes, incluso cuando algo sale mal.
+*En pantalla:* Un futuro cliente lee la respuesta y asiente.
 
-Torres de monedas que se derrumban cada vez que Dani se equivoca → fregadero lleno junto a un lavavajillas apagado → datáfono que emite un pitido; Dani apaga la luz mientras el reloj marca una hora antes.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-## 79. La limpieza de las diez de la noche
+<a id="81"></a>
 
-**Consejo:** limpiar el puesto un poco entre cliente y cliente para no dejarlo todo para el cierre.
+## 81. Prepara un rincón para la foto del cliente
 
-### Locución
+**Objetivo:** marketing · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~32 s (81 palabras)
 
-Moha cierra a las nueve. Y sale de la barbería a las diez.
+**Gancho.** Tus clientes ya se hacen una foto al salir. Que salga tu nombre.
+*En pantalla:* Iván se hace un selfi en la puerta de Leo; detrás, una pared lisa sin nombre. Texto: «La foto ya la hacen». *Audio:* efecto de obturador de cámara.
 
-Una hora entera barriendo pelo, desinfectando peines, recogiendo toallas, limpiando espejos. Todo lo que se ha acumulado durante el día lo espera al final, como una montaña.
+**Zona de bloqueo.** Si tu nombre sale en esa foto, cada cliente te hace publicidad gratis.
+*En pantalla:* La foto de Iván llega al móvil de un amigo.
 
-Por suerte, al día siguiente la barbería brilla. Por desgracia, Moha llega a casa cuando todos duermen.
+**Paso 1.** Elige un rincón con buena luz, un espejo o una pared bonita.
+*En pantalla:* Rincón con un foco y un espejo.
 
-Dejar toda la limpieza para el final es como no fregar ningún plato hasta el domingo: el trabajo es el mismo, pero junto parece infinito.
+**Paso 2.** Pon tu nombre o tu logo donde salga en la foto.
+*En pantalla:* El logo de la barbería detrás del espejo.
 
-Moha cambia el método. Entre cliente y cliente, dos minutos: barre su puesto, guarda los peines en la desinfección, cambia la toalla. Al cierre solo quedan el suelo de la entrada y la caja.
+**Paso 3.** Pon tu usuario de redes al lado: «Si subes la foto, etiquétanos».
+*En pantalla:* Cartelito con el usuario.
 
-Ahora cierra a las nueve y sale a las nueve y cuarto.
+**Resultado.** Cada foto que sube un cliente lleva tu nombre a sus amigos.
+*En pantalla:* La foto de Iván con el logo aparece en los móviles de sus amigos.
 
-El trabajo es el mismo. Pero ahora la montaña nunca llega a crecer.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+<a id="82"></a>
 
-### Visuales
+## 82. Pon nombre a tus servicios
 
-Montaña de pelo que crece como una duna a lo largo del día → fregadero con una torre de platos que llega al techo → reloj de dos minutos entre clientes; la duna se queda en un montoncito; Moha sale a las 21:15.
+**Objetivo:** marketing · **Gancho:** Prueba y comparación (`hooks-video-corto` #46) · **Duración:** ~35 s (87 palabras)
 
-## 80. La carta de veintidós servicios
+**Gancho.** «Corte» o «Corte ejecutivo en 30 minutos». Mismo servicio. Uno se vende solo.
+*En pantalla:* La carta de Álvaro dice «Corte» y gira a «Corte ejecutivo · 30 min»; Javier la señala. Texto: «Mismo servicio, otro nombre». *Audio:* efecto de whoosh en el giro de la carta.
 
-**Consejo:** quitar los servicios que casi nadie pide y que exigen material, formación y tiempo.
+**Zona de bloqueo.** El segundo dice para quién es y cuánto dura. Así se nombra un servicio.
+*En pantalla:* Marcos y Pablo buscan en la carta su caso.
 
-### Locución
+**Paso 1.** Piensa para quién es: el que tiene prisa, el que va a una boda o el estudiante.
+*En pantalla:* Javier, Marcos y Pablo aparecen sobre la carta.
 
-La carta de Álvaro tiene veintidós servicios. Sus clientes piden cuatro.
+**Paso 2.** Ponle un nombre que lo diga: «Exprés de mediodía», «Corte de boda» o «Corte de estudiante».
+*En pantalla:* Los nombres aparecen en la carta.
 
-Para los otros dieciocho tiene productos que caducan, máquinas que casi no usa y explicaciones que tarda en dar. Cada cliente nuevo pasa cinco minutos leyendo la carta antes de pedir... lo de siempre.
+**Paso 3.** Al lado, qué incluye y cuánto dura.
+*En pantalla:* Iconos de reloj y de lo que incluye.
 
-Por suerte, Álvaro sabe hacer de todo. Por desgracia, también paga por tener de todo.
+**Resultado.** Tu cliente encuentra en la carta su caso. Y elige sin preguntar.
+*En pantalla:* Javier señala «Corte ejecutivo» al primer vistazo.
 
-Una carta demasiado larga es como un armario lleno de ropa que no te pones: ocupa sitio y aun así nunca encuentras nada.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Álvaro revisa cuánto le pide cada servicio y cuánto deja. Se queda con los ocho que de verdad funcionan y con los que le diferencian. Los demás, fuera.
+<a id="83"></a>
 
-El almacén se vacía. Los pedidos se simplifican. Los clientes eligen en segundos.
+## 83. Haz un sorteo que te traiga vecinos
 
-Y Álvaro recupera las horas que pasaba ordenando cosas que nadie le pedía.
+**Objetivo:** marketing · **Gancho:** Contraintuitivo (`hooks-video-corto` #21) · **Duración:** ~36 s (89 palabras)
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Gancho.** Sortear un móvil te trae seguidores que solo quieren el móvil.
+*En pantalla:* Una avalancha de seguidores de lejos persigue un móvil gigante y pasa de largo ante Dani. Texto: «Sorteas un móvil, no ganas nada». *Audio:* efecto de estampida.
 
-### Visuales
+**Zona de bloqueo.** Sortea un corte y te traerá vecinos que pueden venir.
+*En pantalla:* Dani cambia el móvil por un vale de corte.
 
-Carta que se despliega como un acordeón hasta el suelo → armario reventado de ropa con perchas cayendo → la carta se pliega a ocho líneas; estantería despejada y Álvaro con un café sentado.
+**Paso 1.** Sortea algo tuyo: un corte con lavado o un mes de cortes.
+*En pantalla:* Tarjeta: «Sorteo: un corte completo».
 
-## 81. El sábado de cada uno
+**Paso 2.** Pide que etiqueten a un amigo que necesite un corte.
+*En pantalla:* Comentarios con nombres etiquetados.
 
-**Consejo:** repartir los sábados por turnos con tu compañero sin cerrar la barbería.
+**Paso 3.** Explica las reglas claras: fecha del sorteo y cómo se elige al ganador. Y respeta las normas de la red.
+*En pantalla:* Reglas cortas en la publicación.
 
-### Locución
+**Resultado.** Llegas a amigos de tus clientes, que viven cerca. Y el que no gana muchas veces reserva igual.
+*En pantalla:* Varios comentaristas reservan después del sorteo.
 
-Dani y Leo trabajan todos los sábados. Los dos. Desde hace dos años.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Ninguno se atreve a pedir uno libre. El sábado es el día fuerte. Si falta uno, piensan, se pierde dinero.
+<a id="84"></a>
 
-Por suerte, el sábado se llena. Por desgracia, ninguno de los dos ha visto un partido de su equipo en directo desde hace dos años.
+## 84. Patrocina al equipo del barrio
 
-Hacer los dos el mismo turno siempre es como ir al cine y que los dos os quedéis haciendo cola para las palomitas: alguien podría ir sentándose.
+**Objetivo:** marketing · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #9) · **Duración:** ~38 s (95 palabras)
 
-Dani mira los números: hay sábados que se llenan hasta arriba y otros que no. Para los flojos, hacen turnos: un sábado cada uno, con la agenda ajustada para un barbero. En los sábados fuertes, siguen los dos.
+**Gancho.** Tu nombre delante de todas las familias del barrio, cada fin de semana.
+*En pantalla:* Zoom out desde el logo de Dani en la camiseta de Nico hasta un campo lleno de familias. Texto: «Tu nombre en el campo». *Audio:* efecto de silbato de árbitro.
 
-El primer sábado libre de Leo, Dani corta casi lo mismo que habrían cortado los dos.
+**Zona de bloqueo.** Es lo que consigues patrocinando al equipo del barrio. Y el acuerdo es sencillo.
+*En pantalla:* Sergio aplaude en la grada.
 
-Leo ve el partido en el estadio. Y el lunes vuelve con más ganas que nunca.
+**Paso 1.** Busca un equipo pequeño del barrio: alevines, juveniles o veteranos.
+*En pantalla:* Equipo de chavales entrenando.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 2.** Ofrece algo a cambio de tu nombre en las camisetas o en el campo: un poco de dinero, cortes para el equipo o un detalle para los jugadores.
+*En pantalla:* Camisetas con el nombre de la barbería.
 
-### Visuales
+**Paso 3.** Hazte fotos con el equipo y súbelas.
+*En pantalla:* Foto del equipo con Dani en el centro.
 
-Calendario lleno de sábados con dos caras siempre presentes → cola de cine con dos personas que nunca se sientan → calendario alterno con caras turnándose; Leo en la grada con bufanda.
+**Resultado.** Te conocen familias enteras que viven cerca. Y padres e hijos acaban en tu sillón.
+*En pantalla:* Sergio y Nico entran con la camiseta del equipo.
 
-## 82. El favor de las nueve y media
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-**Consejo:** si atiendes fuera de horario, cobrar un plus; si no lo compensa, decir que no.
+<a id="85"></a>
 
-### Locución
+## 85. Usa el mismo nombre y los mismos colores en todo
 
-Javier escribe a las ocho de la tarde: «¿Me puedes coger a las nueve y media? Mañana tengo una reunión importante». Don Ramón cierra a las nueve. Y dice que sí.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~35 s (88 palabras)
 
-Al mes siguiente, Javier vuelve a pedirlo. Y otro cliente. Y otro. Ramón ya cierra a las diez dos días por semana. Al mismo precio que a mediodía.
+**Gancho.** Si tu cartel, tus redes y tus tarjetas no se parecen, no te reconocen.
+*En pantalla:* Tres cortes rápidos: el cartel de un color, el perfil de otro y la tarjeta de otro; Kofi, confundido. Texto: «¿Es el mismo sitio?». *Audio:* efecto de clic en cada corte.
 
-Por suerte, Ramón es un buen tipo. Por desgracia, todos lo saben.
+**Zona de bloqueo.** Quien te ve en un vídeo no sabe que eres la barbería de su calle. Se arregla poniéndolo todo igual.
+*En pantalla:* Kofi pasa por delante de la barbería de Moha sin reconocerla.
 
-Atender fuera de horario sin cobrar más es como trabajar horas extra sin que te las paguen: te cansa igual, pero nadie lo nota.
+**Paso 1.** Elige un nombre y úsalo igual en todas partes.
+*En pantalla:* Un solo nombre en los tres.
 
-Ramón pone una norma: fuera de horario, solo con cita y con un recargo. Si no compensa, dice que no, con amabilidad, y ofrece el primer hueco del día siguiente.
+**Paso 2.** Elige dos colores y un logo sencillo.
+*En pantalla:* Paleta de dos colores y un logo.
 
-Javier lee el precio. Lo piensa. Y elige las nueve de la mañana.
+**Paso 3.** Aplícalo al cartel, a tus redes, a las tarjetas y a tu ficha de Google.
+*En pantalla:* Los tres elementos cambian a la vez.
 
-Ramón cierra a las nueve. Y cuando abre más tarde, lo cobra.
+**Resultado.** Quien ve tu vídeo reconoce tu fachada. Y quien ve tu fachada encuentra tu perfil.
+*En pantalla:* Kofi ve el vídeo y luego reconoce la fachada en la calle.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Visuales
+<a id="86"></a>
 
-Luna que sale mientras Ramón sigue cortando y bosteza → fichador con horas extra sin firma → cartelito con «Fuera de horario: + recargo»; la persiana baja con la luna detrás.
+## 86. Cuenta por qué abriste tu barbería
 
-## 83. El viaje a la tienda de cada martes
+**Objetivo:** marketing · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #6) · **Duración:** ~34 s (85 palabras)
 
-**Consejo:** tener una lista de mínimos de material y hacer un pedido fijo cada dos semanas.
+**Gancho.** Hay un vídeo que solo puedes grabar tú: por qué abriste tu barbería.
+*En pantalla:* Don Ramón joven con sus primeras tijeras y, en un fundido, Don Ramón hoy en su local. Texto: «Por qué abrí mi barbería». *Audio:* tono de conversación, como contándoselo a un amigo.
 
-### Locución
+**Zona de bloqueo.** Ninguna otra barbería puede copiarlo. Y se cuenta en un minuto.
+*En pantalla:* Paco escucha desde el sillón.
 
-Cada martes, Leo pierde una hora yendo a la tienda de suministros. Siempre falta algo.
+**Paso 1.** Empieza por el principio: cuándo cogiste por primera vez unas tijeras.
+*En pantalla:* Un Ramón joven con unas tijeras enormes.
 
-Un martes son las cuchillas. Otro, la cera. Otro, el papel de cuello. Coge el coche, busca aparcamiento, hace la cola, vuelve. Y mientras tanto, la barbería tiene un sillón vacío.
+**Paso 2.** Cuenta un momento difícil y cómo saliste de él.
+*En pantalla:* La persiana a medio subir del primer año.
 
-Por suerte, la tienda está cerca. Por desgracia, Leo ya conoce de memoria todos sus pasillos.
+**Paso 3.** Termina con lo que quieres que sienta tu cliente al sentarse en tu sillón.
+*En pantalla:* Paco sentado, sonriendo.
 
-Comprar solo cuando se acaba algo es como ir al súper cada vez que te falta un ingrediente: cocinas, pero vives en el súper.
+**Resultado.** Hay muchas barberías, pero solo una tiene tu historia. Y la gente prefiere ir a un sitio que conoce.
+*En pantalla:* Comentarios con corazones; un cliente nuevo entra.
 
-Leo hace una lista con el mínimo de cada producto. Cuando la estantería llega a ese mínimo, lo apunta. Cada dos semanas, hace un solo pedido con entrega en la barbería.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-El martes siguiente, el repartidor deja la caja a las diez. Leo la coloca en diez minutos.
+<a id="87"></a>
 
-Y a las once ya está cortando a un cliente en el hueco que antes pasaba en el coche.
+## 87. Saluda en cinco segundos al que entra
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Objetivo:** marketing · **Gancho:** Brecha de curiosidad (`hooks-video-corto` #4) · **Duración:** ~36 s (89 palabras)
 
-### Visuales
+**Gancho.** Cuando alguien entra, tienes unos cinco segundos antes de que piense que molesta.
+*En pantalla:* Un cliente entra; Leo sigue cortando sin mirarle; un cronómetro corre en una esquina. Texto: «5 segundos para saludar». *Audio:* efecto de tic de cronómetro.
 
-Leo en el coche atrapado en un atasco con una sola cuchilla en el asiento → carrito de súper con un único ingrediente → estantería con marcas de mínimo; Kofi, de repartidor, deja una caja con un saludo.
+**Zona de bloqueo.** Si nadie le mira en ese tiempo, se va. Esto es lo que hay que hacer en esos segundos.
+*En pantalla:* El cliente da un paso atrás hacia la puerta.
 
-## 84. El trimestre de la caja de zapatos
+**Paso 1.** Mírale y salúdale, aunque estés cortando.
+*En pantalla:* Leo levanta la vista y sonríe.
 
-**Consejo:** dedicar quince minutos a la semana a ordenar tickets y números en vez de un fin de semana al trimestre.
+**Paso 2.** Dile cuánto tiene que esperar: «En diez minutos estoy contigo».
+*En pantalla:* Un reloj de diez minutos.
 
-### Locución
+**Paso 3.** Ofrécele sentarse o reservar para otra hora con el código.
+*En pantalla:* Leo señala la silla y el código del espejo.
 
-Cada tres meses, Álvaro pierde un fin de semana entero con una caja de zapatos llena de tickets.
+**Resultado.** El que entra se siente bienvenido y se queda. Y si no puede esperar, se va con una cita, no a otra barbería.
+*En pantalla:* El cliente se sienta tranquilo.
 
-Facturas arrugadas, recibos sin fecha, apuntes a lápiz. Su gestor le llama: falta esto, falta aquello. Álvaro busca, no encuentra y vuelve a buscar.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Por suerte, guarda todos los papeles. Por desgracia, los guarda todos juntos.
+<a id="88"></a>
 
-Dejar los números para el final del trimestre es como no abrir el buzón en tres meses: cuando lo abres, se te cae todo encima.
+## 88. Enseña el proceso, no solo el resultado
 
-Álvaro reserva quince minutos cada lunes por la mañana. Fotografía los tickets de la semana, los guarda en una carpeta por mes y apunta los ingresos. Si falta algo, lo busca cuando todavía se acuerda.
+**Objetivo:** marketing · **Gancho:** Contraintuitivo (`hooks-video-corto` #28) · **Duración:** ~30 s (75 palabras)
 
-Al final del trimestre, le envía la carpeta a su gestor en diez minutos.
+**Gancho.** Un corte terminado se olvida. Ver cómo lo haces demuestra que sabes.
+*En pantalla:* Primerísimo plano de la máquina dibujando un degradado y zoom out rápido hasta la cabeza completa. Texto: «El proceso convence». *Audio:* efecto de zumbido de la máquina.
 
-El fin de semana que antes se comía la caja de zapatos ahora es suyo. Y la caja, por fin, vuelve a tener zapatos.
+**Zona de bloqueo.** Tres planos bastan para que se vea tu oficio.
+*En pantalla:* El móvil, en un trípode, empieza a grabar.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Paso 1.** La máquina dibujando el degradado, de cerca y con su sonido.
+*En pantalla:* Primer plano de la máquina en la nuca.
 
-### Visuales
+**Paso 2.** La tijera trabajando arriba, en cámara lenta.
+*En pantalla:* La tijera abre y cierra a cámara lenta.
 
-Caja de zapatos que explota en un remolino de tickets → buzón que escupe tres meses de cartas → reloj de quince minutos cada lunes; Álvaro sale de excursión el sábado con zapatillas nuevas de la caja.
+**Paso 3.** El último detalle: la raya, la nuca o el peinado final.
+*En pantalla:* La cera repasa el peinado.
 
-## 85. Una tarde al mes para los vídeos
+**Resultado.** Quien lo ve entiende que detrás del corte hay oficio. Y eso es lo que quiere pagar.
+*En pantalla:* Comentarios: «¿Dónde está esta barbería?».
 
-**Consejo:** grabar en una sola sesión al mes los vídeos de todo el mes.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-### Locución
+<a id="89"></a>
 
-Moha intenta subir un vídeo cada día. Y cada día graba entre cliente y cliente, con prisas.
+## 89. Ten precios y horario en tu WhatsApp
 
-Busca la luz, pide permiso, repite la toma, la edita en el descanso de la comida. Pierde media hora diaria. Y los vídeos salen como salen.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~34 s (84 palabras)
 
-Por suerte, Moha es constante. Por desgracia, también está agotado.
+**Gancho.** Si respondes a mano «¿cuánto cuesta?» cada día, tu WhatsApp trabaja mal.
+*En pantalla:* Dani gira el móvil hacia cámara: cinco mensajes iguales que preguntan «¿Cuánto cuesta?». Texto: «Siempre la misma pregunta». *Audio:* efecto de vibraciones seguidas.
 
-Grabar un vídeo cada día es como cocinar cada noche un plato distinto con la cocina sin recoger: comes, pero no descansas nunca.
+**Zona de bloqueo.** Se deja preparado una vez y responde solo.
+*En pantalla:* Dani deja el móvil y vuelve a la máquina.
 
-Moha cambia el método. Reserva una tarde al mes para grabar. Prepara la luz una vez, cita a clientes que aceptan salir y graba ocho o diez vídeos seguidos. Luego los deja programados.
+**Paso 1.** Usa la versión para negocios de tu aplicación de mensajes y rellena el perfil: dirección, horario y enlace de reserva.
+*En pantalla:* Perfil de empresa completado.
 
-Durante el resto del mes, solo publica lo que ya está hecho y contesta comentarios.
+**Paso 2.** Pon tus servicios con precio en el catálogo.
+*En pantalla:* Lista de servicios con su precio.
 
-Recupera su media hora diaria. Y los vídeos, con calma, salen mejor.
+**Paso 3.** Deja un mensaje de bienvenida que envíe el enlace para reservar.
+*En pantalla:* Respuesta automática con el enlace.
 
-Gestiona tus citas y tu peluquería con Trimfy.
+**Resultado.** El cliente encuentra todo solo y reserva. Y tú no repites lo mismo cinco veces al día.
+*En pantalla:* Un cliente lee el catálogo y reserva.
 
-### Visuales
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.
 
-Moha graba con una mano y corta con la otra mientras un cliente espera → cocina con cazuelas sin fregar cada noche → plató en la barbería con focos; calendario que se rellena con iconos de vídeo.
+<a id="90"></a>
 
-## 86. Las tres horas de siesta sin clientes
+## 90. Pregunta a cada cliente nuevo cómo te conoció
 
-**Consejo:** revisar a qué horas no entra nadie y ajustar el horario para no estar abierto sin trabajo.
+**Objetivo:** marketing · **Gancho:** Errores y aversión a la pérdida (`hooks-video-corto` #12) · **Duración:** ~31 s (77 palabras)
 
-### Locución
+**Gancho.** Si no sabes qué te trae clientes, estás gastando a ciegas.
+*En pantalla:* Álvaro, con los ojos vendados, lanza billetes hacia cuatro carteles: Instagram, Google, cartel y amigo. Texto: «¿Qué te trae clientes?». *Audio:* efecto de golpe seco por cada billete.
 
-Cada tarde, de tres a seis, Don Ramón espera. La barbería está abierta, las luces encendidas y nadie entra.
+**Zona de bloqueo.** Instagram, Google, el cartel o un amigo: una pregunta te dice cuál funciona.
+*En pantalla:* Álvaro se quita la venda.
 
-Ramón lee el periódico dos veces. Limpia un espejo limpio. Mira la calle. Y a las nueve, cuando por fin se vacía la sala, todavía le queda cerrar.
+**Paso 1.** A cada cliente nuevo: «¿Cómo nos has conocido?».
+*En pantalla:* Un cliente nuevo responde: «Por Google».
 
-Por suerte, Ramón está disponible. Por desgracia, nadie lo necesita a esas horas.
+**Paso 2.** Apunta la respuesta con una rayita en cuatro columnas.
+*En pantalla:* Libreta con cuatro columnas y rayitas.
 
-Estar abierto sin clientes es como tener el coche en marcha en el garaje: gastas, pero no vas a ningún sitio.
+**Paso 3.** A final de mes, mira qué columna gana y pon ahí más tiempo y más dinero.
+*En pantalla:* La columna de Google es la más llena; Álvaro la rodea.
 
-Ramón revisa tres meses de citas. Entre las tres y las seis casi no entra nadie. Cambia el horario: abre una hora antes por la mañana, cierra de tres a cinco y abre de cinco a ocho.
+**Resultado.** Dejas de adivinar. Inviertes en lo que de verdad te trae clientes.
+*En pantalla:* Álvaro cierra tres puertas y abre del todo la que funciona.
 
-Los clientes de la mañana lo agradecen. Los de la tarde siguen entrando a la misma hora.
-
-Ramón cobra lo mismo. Come en casa. Y a las ocho ya está cerrando.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Ramón lee un periódico que se hace cada vez más grande mientras un reloj da vueltas → coche en marcha dentro de un garaje cerrado → reloj del horario que se reordena; Ramón come en casa y la persiana baja a las 20:00.
-
-## 87. El miércoles de Álvaro
-
-**Consejo:** reservar una mañana fija a la semana para gestionar el negocio, en vez de hacerlo cada noche en casa.
-
-### Locución
-
-Cada noche, después de cerrar, Álvaro abre el portátil en la cocina. Pedidos, facturas, redes, horarios del equipo. Se acuesta a la una.
-
-Corta todo el día. Gestiona toda la noche. Y nunca termina ninguna de las dos cosas.
-
-Por suerte, el negocio no se para. Por desgracia, Álvaro tampoco.
-
-Gestionar a ratos es como pintar una pared a brochazos sueltos durante un mes: al final, está a medias y llena de manchas.
-
-Álvaro bloquea el miércoles por la mañana. No corta. Se sienta en la barbería con un café y hace en tres horas lo que antes repartía en siete noches.
-
-Los clientes del miércoles se reparten entre Leo y el resto de la semana. La caja ni lo nota.
-
-Las noches vuelven a ser suyas. Y el portátil se queda en la barbería.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Cocina de noche iluminada solo por el portátil; Álvaro con ojeras → pared con brochazos sueltos de colores distintos → miércoles por la mañana con café y luz de sol; el portátil se queda en el mostrador.
-
-## 88. El móvil de la cena
-
-**Consejo:** fijar un horario para contestar mensajes y dejar que los clientes reserven solos el resto del tiempo.
-
-### Locución
-
-Dani cena con su familia. Su móvil, también.
-
-«¿Tienes hueco mañana?». «¿A qué hora cierras el sábado?». «¿Cuánto cuesta el corte?». Dani contesta entre plato y plato. A las once, todavía escribe.
-
-Por suerte, Dani es atento. Por desgracia, solo con quien está al otro lado de la pantalla.
-
-Contestar a todas horas es como dejar la puerta de la barbería abierta por la noche: alguien acabará entrando.
-
-Dani pone horario a los mensajes: los contesta en los descansos y al cerrar. Fuera de ese horario, una respuesta automática envía el enlace para reservar, los precios y el horario.
-
-Esa noche llega un mensaje: «¿Tienes hueco mañana?». La respuesta automática lo resuelve. El cliente reserva solo.
-
-Dani no se entera hasta la mañana. Esa noche cenó sin el móvil en la mesa.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Mesa familiar con un plato extra para el móvil, que no para de vibrar → barbería abierta de noche con gente entrando en pijama → el móvil boca abajo en un cajón; la agenda se rellena sola mientras la familia ríe.
-
-## 89. Los huecos de veinte minutos
-
-**Consejo:** ofrecer citas seguidas para no partir el día en huecos sueltos que no sirven para nada.
-
-### Locución
-
-La agenda de Leo está llena. Y aun así pasa el día esperando.
-
-Un cliente a las diez. Otro a las diez y cincuenta. Otro a las doce. Entre medias, huecos de veinte minutos: demasiado cortos para un corte, demasiado largos para no hacer nada.
-
-Al final del día, ha esperado casi dos horas en trocitos.
-
-Por suerte, la agenda parece llena. Por desgracia, está llena de agujeros.
-
-Una agenda con huecos sueltos es como una caja de mudanza mal llenada: cabe la mitad de lo que podría caber.
-
-Leo cambia cómo ofrece las citas: primero los huecos pegados a otra cita. Así no quedan trocitos sueltos entre medias.
-
-Los clientes eligen igual. Pero ahora las citas se encadenan.
-
-Mismo número de clientes. Leo termina casi dos horas antes. Y se va a casa en vez de esperar entre cortes.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Agenda como un queso lleno de agujeros; Leo se asoma por uno → caja de mudanza con objetos mal colocados → piezas de agenda que encajan como un tetris; Leo sale de la barbería a media tarde.
-
-## 90. El cliente del descuento eterno
-
-**Consejo:** dejar de regalar tiempo y descuentos al cliente que siempre regatea y llevarlo a tu precio y tus condiciones.
-
-### Locución
-
-Cada mes, Rober pide un descuento. Y cada mes, Moha se lo hace.
-
-«Que soy de la casa». «Que te traje a un amigo hace dos años». «Que solo es sanear». Y ese «solo sanear» acaba siendo cuarenta minutos de melena, al precio de quince.
-
-Por suerte, Rober nunca falla. Por desgracia, nunca paga lo que vale su cita.
-
-Un descuento que se vuelve costumbre es como un préstamo que nunca se devuelve: lo das una vez, y al final ya es suyo.
-
-Moha habla con Rober, con calma: «Me encanta que vengas, pero tu servicio dura cuarenta minutos. Este es su precio». Y le enseña la carta.
-
-Rober se lo piensa. Paga.
-
-Y si un día no lo hubiera hecho, Moha habría ganado cuarenta minutos para otro cliente o para irse antes a casa.
-
-Rober sigue viniendo. Ya no regatea. Solo comenta el precio de las entradas de los conciertos.
-
-Gestiona tus citas y tu peluquería con Trimfy.
-
-### Visuales
-
-Rober con una lista enrollada de excusas que llega al suelo → hucha que se vacía cada vez que Moha asiente → la carta se coloca entre los dos como un árbitro; Rober paga y suena un acorde de guitarra.
+**CTA.** Gestiona tus citas y tu peluquería con Trimfy.
+*En pantalla:* Móvil 3D con la app Trimfy.

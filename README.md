@@ -6,9 +6,9 @@ Basta con abrir el repositorio con tu agente y pedirle: **«Haz un TikTok»**. L
 
 ## Qué hace el agente cuando le pides un TikTok
 
-1. **Tema.** Consulta [`REGISTRO-TIKTOKS.md`](REGISTRO-TIKTOKS.md) para no repetir y elige un guion de [`90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md`](90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md) (consejos para ganar más, reservas, cancelaciones, fidelización y tiempo libre), el único banco que se usa salvo que pidas otro. Nada de barbas.
+1. **Tema.** Consulta [`REGISTRO-TIKTOKS.md`](REGISTRO-TIKTOKS.md) para no repetir y elige un guion de [`90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md`](90-GUIONES-TIKTOK-CONSEJOS-NEGOCIO-BARBERIA.md) (consejos para ganar más, reservas, cancelaciones, fidelización y marketing), el único banco que se usa salvo que pidas otro. Nada de barbas.
 2. **Guion.** Lo adapta con la skill [`cartoon-3d-short`](.agents/skills/cartoon-3d-short/SKILL.md) siguiendo [`NORMAS-GUIONES.md`](NORMAS-GUIONES.md).
-3. **Hook.** Optimiza solo el gancho con `yt-script` (`.cache/youtube-agent-skill/skills/yt-script`).
+3. **Hook.** Optimiza solo el gancho con `hooks-video-corto` (`.agents/skills/hooks-video-corto`).
 4. **Título y descripción.** Los prepara con `yt-seo` y los guarda en `<slug>.txt`.
 5. **Voz.** ElevenLabs, voz «Javier Rojas - Cultural» (`RxPoOxDaJiOdJGnMMaql`), y alineación por palabra con Scribe (skills `text-to-speech` y `speech-to-text`).
 6. **Escena.** Escribe `outputs/<slug>/stage.js` (Three.js + Canvas 2D) con personajes, decorados y subtítulos nuevos, y `timeline.json` con planos y subtítulos.
@@ -58,6 +58,7 @@ docs/ejemplo-pieza/       Pieza de referencia (solo código y texto)
 outputs/                  Aquí se crea cada TikTok (no se versiona)
 .agents/skills/
   cartoon-3d-short/       Skill de producción (submódulo)
+  hooks-video-corto/      Skill de hooks (triple hook y biblioteca de 78 plantillas)
   text-to-speech/         ElevenLabs TTS
   speech-to-text/         ElevenLabs Scribe (tiempos por palabra)
   setup-api-key/          Configuración de la clave de ElevenLabs

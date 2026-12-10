@@ -23,6 +23,7 @@
 !/.agents/
 /.agents/skills/*
 !/.agents/skills/cartoon-3d-short
+!/.agents/skills/hooks-video-corto/
 !/.agents/skills/text-to-speech/
 !/.agents/skills/speech-to-text/
 !/.agents/skills/setup-api-key/

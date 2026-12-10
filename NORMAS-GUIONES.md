@@ -6,7 +6,7 @@ Estas normas se aplican a los guiones y vídeos nuevos o revisados de VoiceStudi
 
 - Usar `.agents/skills/cartoon-3d-short/SKILL.md` para preparar el guion y como marco para la producción del vídeo.
 - Seguir la skill paso a paso, desde la investigación y el guion hasta el render y el QA final. Aplicar su estructura narrativa, ritmo, enfoque visual y criterios de originalidad y verificación factual.
-- Una vez preparado el guion con `cartoon-3d-short`, usar la skill descargada en `.cache/youtube-agent-skill/skills/yt-script/SKILL.md` para optimizar el hook. Limitar esa revisión al hook; conservar el resto del guion y respetar su rigor factual, público, CTA y estructura.
+- Una vez preparado el guion con `cartoon-3d-short`, usar la skill `.agents/skills/hooks-video-corto/SKILL.md` para optimizar el hook: comparar cinco ángulos de su biblioteca, montar el ganador como triple hook (imagen, texto en pantalla y voz) y escribir su zona de bloqueo. Limitar esa revisión al hook y a la zona de bloqueo; conservar el resto del guion y respetar su rigor factual, público, CTA y estructura.
 - Después, usar `.cache/youtube-agent-skill/skills/yt-seo/SKILL.md` para preparar el título y la descripción de YouTube de esa pieza.
 - No usar otras skills para crear o reescribir el guion completo, ni recuperar por defecto reglas o plantillas editoriales locales anteriores. Las instrucciones explícitas del usuario para una pieza concreta prevalecen sobre los valores por defecto de las skills.
 
